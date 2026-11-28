@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faiskolai termesztés – Interaktív Feladatsorok és Vizsgafelkészítő (MATE)</title>
+  <meta name="description" content="Interaktív HTML tesztgyűjtemény a MATE Kertészmérnök III. félév Faiskolai termesztés tananyagához: 12 generált feladatsor, eredeti mintafeladatsor, ábrás felismerő feladatok, megoldókulcs és véletlen vizsgagenerátor." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" id="brand-home-btn" class="brand" aria-label="Vissza a feladatsorokhoz">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22v-9" />
+            <path d="M12 13C7 13 4 9.5 4 5c4.5 0 8 3 8 8Z" />
+            <path d="M12 11c5 0 8-3.5 8-8-4.5 0-8 3-8 8Z" />
+          </svg>
+        </span>
+        <span>
+          <span class="brand-title">Faiskolai termesztés</span>
+          <span class="brand-sub">MATE Kertészmérnök • III. félév • Tesztrendszer</span>
+        </span>
+      </button>
+
+      <div class="topbar-actions">
+        <button type="button" id="nav-back-btn" class="btn btn-sm hidden">
+          ← Feladatsorok
+        </button>
+        <button type="button" id="theme-toggle-btn" class="btn btn-icon" aria-label="Sötét / világos mód váltása" title="Sötét / világos mód">
+          <svg id="theme-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="theme-icon-sun" class="hidden" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== HOME / TEST LIBRARY VIEW ==================== -->
+    <section id="home-view" aria-label="Feladatsorok listája">
+      <div class="hero">
+        <div>
+          <h1>Faiskolai termesztés – Gyakorló feladatsorok</h1>
+          <p>
+            12 teljes, tematikus és komplex vizsgafeladatsor + az eredeti mintafeladatsor a teljes tananyag
+            (1–3. előadás, 51 vizsgatétel és az alanytáblázat) alapján. Minden feladatsor 20 kérdésből áll:
+            feleletválasztós, többválaszos, sorrendbe állítós, kakukktojás és ábrafelismerő feladatokkal.
+          </p>
+        </div>
+        <div class="stats-strip" aria-label="Összesített statisztika">
+          <div class="stat-item">
+            <div id="stat-total-sets" class="stat-value">13</div>
+            <div class="stat-label">Feladatsor (260 kérdés)</div>
+          </div>
+          <div class="stat-item">
+            <div id="stat-completed" class="stat-value">0 / 13</div>
+            <div class="stat-label">Teljesítve</div>
+          </div>
+          <div class="stat-item">
+            <div id="stat-average" class="stat-value">–</div>
+            <div class="stat-label">Átlageredmény</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Random Exam Generator -->
+      <div class="random-banner">
+        <div class="random-banner-text">
+          <h2>Véletlen vizsgasor generálása</h2>
+          <p>Állíts össze egy friss, 20 kérdéses próbavizsgát a teljes 260 kérdéses adatbázisból vagy egy választott témakörből.</p>
+        </div>
+        <div class="random-banner-controls">
+          <label for="random-scope-select" class="sr-only">Témakör választása</label>
+          <select id="random-scope-select" class="select-input">
+            <option value="all">Teljes tananyag (260 kérdés)</option>
+            <option value="basics">Alapok, magtermesztés, klón &amp; vírus</option>
+            <option value="veg">Dugványozás, bujtás, oltás &amp; szemzés</option>
+            <option value="rootstock">Alanytáblázat &amp; agrotechnika</option>
+          </select>
+          <button type="button" id="start-random-btn" class="btn btn-primary">
+            Új véletlen teszt indítása
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter & Reset Toolbar -->
+      <div class="library-toolbar">
+        <div class="filter-tabs" role="tablist" aria-label="Témakör szűrő">
+          <button type="button" class="filter-tab active" data-filter="all">Összes (13)</button>
+          <button type="button" class="filter-tab" data-filter="sample">Mintafeladatsor</button>
+          <button type="button" class="filter-tab" data-filter="basics">Alapok, mag &amp; vírus</button>
+          <button type="button" class="filter-tab" data-filter="veg">Dugvány, bujtás &amp; oltás</button>
+          <button type="button" class="filter-tab" data-filter="rootstock">Alanyok &amp; agrotechnika</button>
+        </div>
+        <button type="button" id="reset-progress-btn" class="btn btn-ghost btn-sm">
+          Haladás törlése
+        </button>
+      </div>
+
+      <div id="sets-grid" class="sets-grid"></div>
+    </section>
+
+    <!-- ==================== QUIZ WORKSPACE VIEW ==================== -->
+    <section id="quiz-view" class="quiz-layout hidden" aria-label="Aktív feladatsor">
+      <div class="quiz-header-card">
+        <div class="quiz-header-top">
+          <div>
+            <span id="quiz-badge" class="badge"></span>
+            <h1 id="quiz-title"></h1>
+            <p id="quiz-subtitle" class="quiz-subtitle"></p>
+          </div>
+        </div>
+
+        <div class="print-only-header">
+          <span>Név: _______________________________________</span>
+          <span>Dátum: _______________________</span>
+        </div>
+
+        <div class="quiz-controls-row">
+          <div class="mode-switch" role="group" aria-label="Kitöltési mód">
+            <button type="button" id="mode-exam-btn" class="mode-btn active">Vizsgamód</button>
+            <button type="button" id="mode-practice-btn" class="mode-btn">Gyakorlómód</button>
+          </div>
+
+          <div class="quiz-right-tools">
+            <span id="quiz-timer" class="timer-pill" aria-label="Eltelt idő">00:00</span>
+            <button type="button" id="toggle-key-btn" class="btn btn-sm">Megoldókulcs</button>
+            <button type="button" id="shuffle-opts-btn" class="btn btn-sm">Keverés</button>
+            <button type="button" id="print-btn" class="btn btn-sm">Nyomtatás / PDF</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sticky Question Progress Navigator -->
+      <div class="q-nav-wrap">
+        <div class="q-nav-bar">
+          <div id="q-dots" class="q-dots" aria-label="Kérdés navigátor"></div>
+          <div id="q-progress-text" class="q-progress-text">0 / 20</div>
+        </div>
+      </div>
+
+      <!-- Result Banner (shown after evaluation) -->
+      <div id="result-card" class="result-card hidden" role="status" aria-live="polite"></div>
+
+      <!-- Questions Container -->
+      <div id="questions-list" class="questions-list"></div>
+
+      <!-- Bottom Submit Bar -->
+      <div id="quiz-submit-bar" class="quiz-submit-bar">
+        <div id="submit-status-text" class="quiz-subtitle">Válaszolj a kérdésekre, majd értékeld ki a feladatsort.</div>
+        <div class="quiz-right-tools">
+          <button type="button" id="restart-quiz-btn" class="btn">Újrakezdés</button>
+          <button type="button" id="evaluate-quiz-btn" class="btn btn-primary">Feladatsor kiértékelése</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Faiskolai termesztés – MATE Kertészmérnök III. félév • Offline is működő HTML tesztalkalmazás</span>
+    <span>Források: 1–3. előadás, Faiskolai termesztés tételek (1–51), Alanytáblázat, Mintafeladatsor</span>
+  </footer>
+
+  <script defer src="js/diagrams.js"></script>
+  <script defer src="js/sets-part1.js"></script>
+  <script defer src="js/sets-part2.js"></script>
+  <script defer src="js/sets-part3.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
