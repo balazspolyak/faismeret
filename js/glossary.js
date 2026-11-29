@@ -610,5 +610,48 @@ window.FAISKOLA_GLOSSARY = [
     category: "agro",
     categoryLabel: "Agrotechnika & tárolás",
     definition: "Szabadgyökerű csemeték és oltványok ideiglenes vagy téli tárolóhelye, ahol az áru a talajszint felett részben takartan helyezkedik el (kitermelés után 1 órán belül ide kell vinni)."
+  },
+  {
+    term: "2× és 3× iskolázott díszfa",
+    category: "agro",
+    categoryLabel: "Agrotechnika & tárolás",
+    definition: "Az 5. évtől 5 évente földlabdával kitermelt és átültetett díszfák (2× iskolázott = 10 éves, 3× iskolázott = 15 éves). A gyökérmetszés kompakt, dúsan elágazó földlabdát ad, és minden átiskolázás megduplázza a fa árát."
+  },
+  {
+    term: "Geneva (G) almaalany-sorozat",
+    category: "oltas",
+    categoryLabel: "Oltás & szemzés",
+    definition: "Amerikai (USA) nemesítésű modern almaalany-sorozat, amely egyszerre rezisztens a vértetűvel és a tűzelhalással szemben."
+  },
+  {
+    term: "Papp-féle ernyőkorona",
+    category: "agro",
+    categoryLabel: "Agrotechnika & tárolás",
+    definition: "Kisugárzásos fagyveszélyes területeken kajszinál alkalmazott magas koronaforma, amely 180 cm fölé emeli a koronát, törzsképzője pedig a Brompton szilva."
+  },
+  {
+    term: "Prunoideae kompatibilitási csoportok",
+    category: "oltas",
+    categoryLabel: "Oltás & szemzés",
+    definition: "A csonthéjasok két nagy egymásra oltható kompatibilitási csoportja: (1) cseresznye, meggy, sajmeggy, csepleszmeggy; valamint (2) szilva, kajszi, őszibarack, mandula."
+  },
+  {
+    term: "Szabadföldi magastörzsű díszfa-oltás",
+    category: "oltas",
+    categoryLabel: "Oltás & szemzés",
+    definition: "Általában májusban, kihajtott alanyra hűtött/nyugalmi oltóvesszővel 220–250 cm magasságban végzett oltás (2–3 oltócsappal, táskás lapozással vagy kecskeláb-ékezéssel, hajtásválogatás nélkül)."
+  },
+  {
+    term: "Szabadorsó koronaforma",
+    category: "agro",
+    categoryLabel: "Agrotechnika & tárolás",
+    definition: "Modern, ma már szilvánál is terjedő intenzív koronaforma, amely földről szedhető, friss fogyasztásra szánt gyümölcsök előállítását teszi lehetővé."
+  },
+  {
+    term: "Vadalany",
+    category: "oltas",
+    categoryLabel: "Oltás & szemzés",
+    definition: "Alapfajok, vadfajok (pl. vadalma, vadkörte, vadcseresznye, vadkajszi) magról szaporított magoncai."
   }
 ];
+

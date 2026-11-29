@@ -4,7 +4,7 @@ Offline és GitHub Pages-en is azonnal futtatható, önálló HTML/CSS/JS tesztg
 
 **Élő oldal:** https://balazspolyak.github.io/faismeret/
 
-## Tartalom (14 feladatsor • 280 kérdés + 100 fogalom)
+## Tartalom (15 feladatsor • 300 kérdés + 107 fogalom)
 
 - **0. Mintafeladatsor (Eredeti)** – Szaporítási módok (a példafeladatsor 20 kérdése interaktívan)
 - **1. Feladatsor** – Faiskolai alapok, üzemtan és szabályozás
@@ -20,13 +20,14 @@ Offline és GitHub Pages-en is azonnal futtatható, önálló HTML/CSS/JS tesztg
 - **11. Feladatsor** – Koronanevelés, konténeres nevelés, kitermelés és ENA
 - **12. Feladatsor** – Talaj, tápanyag-gazdálkodás, térállás és öntözés technológiánként
 - **13. Feladatsor** – Komplex záróvizsga-szimuláció (Vegyes)
+- **14. Feladatsor** – Oltványnevelés, díszfa-oltás és alanyok (4. óra)
 
 ## Funkciók
 
 - **Vizsgamód és Gyakorlómód**: időmérés, 1–20 kérdésnavigátor, magyar egyetemi osztályzás (1–5), részletes magyarázat minden kérdéshez.
-- **Fogalomtár + Kikérdező mód**: 100 szakkifejezés témakör-szűréssel, ékezet-független kereséssel és önkikérdező (definíció-elrejtő) móddal.
+- **Fogalomtár + Kikérdező mód**: 107 szakkifejezés témakör-szűréssel, ékezet-független kereséssel és önkikérdező (definíció-elrejtő) móddal.
 - **Csak a hibásak újrapróbálása**: a kiértékelés után célzott ismétlés az elrontott kérdésekből.
-- **Véletlen vizsgasor generátor**: 20 kérdéses új próbavizsga a teljes 280 kérdéses bankból vagy választott témakörből.
+- **Véletlen vizsgasor generátor**: 20 kérdéses új próbavizsga a teljes 300 kérdéses bankból vagy választott témakörből.
 - **Ábrafelismerő feladatok**: 16 egyedi, feliratmentes sematikus botanikai SVG ábra.
 - **Megoldókulcs és Nyomtatás / PDF**: egy kattintással megjeleníthető megoldókulcs és nyomtatóbarát feladatlap-nézet.
 - **Helyi haladásmentés (`localStorage`)** és **világos / sötét téma**.
