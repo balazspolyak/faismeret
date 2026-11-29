@@ -18,7 +18,8 @@
     "set-9": "rootstock",
     "set-10": "rootstock",
     "set-11": "rootstock",
-    "set-12": "rootstock"
+    "set-12": "rootstock",
+    "set-13": "rootstock"
   };
 
   /* ------------------------------------------------------------------------
@@ -26,6 +27,11 @@
      ------------------------------------------------------------------------ */
   const state = {
     allSets: [],
+    glossary: [],
+    glossaryCat: "all",
+    glossaryQuery: "",
+    glossaryRecallMode: false,
+    glossaryRevealed: new Set(),
     filter: "all",
     progress: loadProgress(),
     activeSet: null,        // cloned working set object
@@ -44,12 +50,15 @@
      ------------------------------------------------------------------------ */
   const el = {
     homeView: document.getElementById("home-view"),
+    glossaryView: document.getElementById("glossary-view"),
     quizView: document.getElementById("quiz-view"),
     setsGrid: document.getElementById("sets-grid"),
     statTotalSets: document.getElementById("stat-total-sets"),
     statCompleted: document.getElementById("stat-completed"),
     statAverage: document.getElementById("stat-average"),
     brandHomeBtn: document.getElementById("brand-home-btn"),
+    navTestsBtn: document.getElementById("nav-tests-btn"),
+    navGlossaryBtn: document.getElementById("nav-glossary-btn"),
     navBackBtn: document.getElementById("nav-back-btn"),
     themeToggleBtn: document.getElementById("theme-toggle-btn"),
     themeIconMoon: document.getElementById("theme-icon-moon"),
@@ -57,7 +66,13 @@
     randomScopeSelect: document.getElementById("random-scope-select"),
     startRandomBtn: document.getElementById("start-random-btn"),
     resetProgressBtn: document.getElementById("reset-progress-btn"),
-    filterTabs: Array.from(document.querySelectorAll(".filter-tab")),
+    filterTabs: Array.from(document.querySelectorAll("#home-view .filter-tab")),
+
+    glossaryCount: document.getElementById("glossary-count"),
+    glossarySearch: document.getElementById("glossary-search"),
+    glossaryRecallBtn: document.getElementById("glossary-recall-btn"),
+    glossaryCatTabs: Array.from(document.querySelectorAll("#glossary-cat-tabs .filter-tab")),
+    glossaryGrid: document.getElementById("glossary-grid"),
 
     quizBadge: document.getElementById("quiz-badge"),
     quizTitle: document.getElementById("quiz-title"),
@@ -278,14 +293,85 @@
       .join("");
   }
 
+  function normalizeText(str) {
+    return String(str)
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
+  }
+
+  function renderGlossary() {
+    const q = normalizeText(state.glossaryQuery.trim());
+    const filtered = state.glossary.filter((item) => {
+      if (state.glossaryCat !== "all" && item.category !== state.glossaryCat) return false;
+      if (!q) return true;
+      return (
+        normalizeText(item.term).includes(q) ||
+        normalizeText(item.definition).includes(q) ||
+        normalizeText(item.categoryLabel).includes(q)
+      );
+    });
+
+    el.glossaryCount.textContent = String(filtered.length);
+    el.glossaryRecallBtn.textContent = state.glossaryRecallMode
+      ? "Kikérdező mód: BE"
+      : "Kikérdező mód: KI";
+    el.glossaryRecallBtn.classList.toggle("btn-primary", state.glossaryRecallMode);
+    el.glossaryRecallBtn.classList.toggle("btn-soft", !state.glossaryRecallMode);
+
+    if (filtered.length === 0) {
+      el.glossaryGrid.innerHTML = `
+        <div class="glossary-empty">
+          Nincs a keresésnek megfelelő fogalom. Próbálj másik kulcsszót vagy válts az „Összes” témakörre!
+        </div>
+      `;
+      return;
+    }
+
+    el.glossaryGrid.innerHTML = filtered
+      .map((item) => {
+        const isHidden = state.glossaryRecallMode && !state.glossaryRevealed.has(item.term);
+        const bodyHtml = isHidden
+          ? `<button type="button" class="btn btn-soft btn-sm glossary-reveal-btn" data-reveal-term="${escapeHtml(item.term)}">Definíció megmutatása</button>`
+          : `<p class="glossary-def">${escapeHtml(item.definition)}</p>`;
+
+        return `
+          <article class="glossary-card">
+            <div class="glossary-card-head">
+              <h2 class="glossary-term">${escapeHtml(item.term)}</h2>
+              <span class="badge">${escapeHtml(item.categoryLabel)}</span>
+            </div>
+            ${bodyHtml}
+          </article>
+        `;
+      })
+      .join("");
+  }
+
   function showHomeView() {
     stopTimer();
     state.activeSet = null;
     el.quizView.classList.add("hidden");
+    el.glossaryView.classList.add("hidden");
     el.navBackBtn.classList.add("hidden");
     el.homeView.classList.remove("hidden");
+    el.navTestsBtn.classList.add("active");
+    el.navGlossaryBtn.classList.remove("active");
     renderHomeStats();
     renderSetsGrid();
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  function showGlossaryView() {
+    stopTimer();
+    state.activeSet = null;
+    el.quizView.classList.add("hidden");
+    el.homeView.classList.add("hidden");
+    el.navBackBtn.classList.add("hidden");
+    el.glossaryView.classList.remove("hidden");
+    el.navTestsBtn.classList.remove("active");
+    el.navGlossaryBtn.classList.add("active");
+    renderGlossary();
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
@@ -311,8 +397,11 @@
     };
 
     el.homeView.classList.add("hidden");
+    el.glossaryView.classList.add("hidden");
     el.quizView.classList.remove("hidden");
     el.navBackBtn.classList.remove("hidden");
+    el.navTestsBtn.classList.add("active");
+    el.navGlossaryBtn.classList.remove("active");
 
     renderQuizHeader();
     renderQuizWorkspace();
@@ -743,6 +832,8 @@
      ------------------------------------------------------------------------ */
   function bindEvents() {
     el.brandHomeBtn.addEventListener("click", showHomeView);
+    el.navTestsBtn.addEventListener("click", showHomeView);
+    el.navGlossaryBtn.addEventListener("click", showGlossaryView);
     el.navBackBtn.addEventListener("click", showHomeView);
 
     el.themeToggleBtn.addEventListener("click", () => {
@@ -756,6 +847,32 @@
         el.filterTabs.forEach((t) => t.classList.toggle("active", t === tab));
         renderSetsGrid();
       });
+    });
+
+    el.glossarySearch.addEventListener("input", (evt) => {
+      state.glossaryQuery = evt.target.value || "";
+      renderGlossary();
+    });
+
+    el.glossaryRecallBtn.addEventListener("click", () => {
+      state.glossaryRecallMode = !state.glossaryRecallMode;
+      state.glossaryRevealed = new Set();
+      renderGlossary();
+    });
+
+    el.glossaryCatTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        state.glossaryCat = tab.getAttribute("data-gcat") || "all";
+        el.glossaryCatTabs.forEach((t) => t.classList.toggle("active", t === tab));
+        renderGlossary();
+      });
+    });
+
+    el.glossaryGrid.addEventListener("click", (evt) => {
+      const btn = evt.target.closest("[data-reveal-term]");
+      if (!btn) return;
+      state.glossaryRevealed.add(btn.getAttribute("data-reveal-term"));
+      renderGlossary();
     });
 
     el.setsGrid.addEventListener("click", (evt) => {
@@ -864,6 +981,9 @@
   function init() {
     initTheme();
     state.allSets = (window.FAISKOLA_TEST_SETS || []).slice().sort((a, b) => a.number - b.number);
+    state.glossary = (window.FAISKOLA_GLOSSARY || [])
+      .slice()
+      .sort((a, b) => a.term.localeCompare(b.term, "hu"));
     bindEvents();
     showHomeView();
   }

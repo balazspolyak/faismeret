@@ -15,255 +15,255 @@ window.FAISKOLA_TEST_SETS.push(
       {
         id: "s9q1",
         type: "single",
-        prompt: "Melyik alany-nemes kölcsönhatási alapelv igaz a többkomponensű oltványokra?",
+        prompt: "Melyik alapelv igaz az alany-nemes kölcsönhatásra többkomponensű oltványokban?",
         options: [
-          "Az oltás során az alany és a nemes genomja összeolvad egy új hibrid genommá",
-          "Az oltási komponensek genomja nem változik, de anyagcseréjük kölcsönhatásban módosul, így a nemes fenotípusában előnyös és hátrányos módosulások is megjelenhetnek",
-          "Csak az alany hat a nemesre, a nemesnek nincs hatása az alany gyökérzetére",
-          "Az alany csak a törzs magasságát befolyásolja, a gyümölcsminőséget és télállóságot nem"
+          "Az alany és a nemes genomja összeolvad egy új hibriddé",
+          "A genomok változatlanok, de az anyagcsere kölcsönösen módosul",
+          "Kizárólag az alany hat a nemesre, a nemes az alanyra nem",
+          "Az alany csak a törzsvastagságra hat, a minőségre nem"
         ],
         correct: [1],
-        explanation: "A komponensek genomja változatlan marad, de kölcsönösen hatnak egymás anyagcseréjére: a nemes is hat az alany gyökérzetének méretére, dinamikájára és hidegtűrésére."
+        explanation: "Az oltási komponensek genomja nem változik, de kölcsönösen befolyásolják egymás anyagcseréjét (a nemes is hat az alany gyökérzetének méretére, dinamikájára és hidegtűrésére)."
       },
       {
         id: "s9q2",
         type: "order",
         prompt: "Állítsa növekvő növekedési erély (vigor) szerinti sorrendbe az alábbi almaalanyokat (fent a leggyengébb növekedésű):",
         options: [
-          ["M.9 (törpe)", "M.27 (igen törpe)", "M.26 (féltörpe)", "MM.106 (középerős)", "M.4 (erős)"],
-          ["M.27 (igen törpe)", "M.9 (törpe)", "M.26 (féltörpe)", "MM.106 (középerős)", "M.4 (erős)"],
-          ["M.4 (erős)", "MM.106 (középerős)", "M.26 (féltörpe)", "M.9 (törpe)", "M.27 (igen törpe)"]
+          ["M.27", "M.9", "M.26", "MM.106", "M.4"],
+          ["M.9", "M.27", "M.26", "MM.106", "M.4"],
+          ["M.4", "MM.106", "M.26", "M.9", "M.27"]
         ],
-        correct: [1],
-        explanation: "Az alanytáblázat szerint: M.27 = igen törpe, M.9 = törpe (támrendszert igényel), M.26 = féltörpe, MM.106 = középerős, M.4 = erős növekedésű."
+        correct: [0],
+        explanation: "Az alanytáblázat szerint: M.27 (igen törpe) < M.9 (törpe) < M.26 (féltörpe) < MM.106 (középerős) < M.4 (erős)."
       },
       {
         id: "s9q3",
         type: "single",
-        prompt: "Melyik két tulajdonság jellemzi leginkább az M.9 almaalanyt?",
+        prompt: "Melyik jellemzés illik az M.9 almaalanyra?",
         options: [
-          "Erős növekedésű magoncalany, támrendszert nem igényel",
-          "Törpe növekedésű klónalany, gyenge növekedésű, támrendszert igényel",
-          "Középerős orosz klónalany, kiváló szárazságtűréssel",
-          "Igen erős díszalma magonc"
+          "Erős növekedésű magoncalany, támrendszer nélkül",
+          "Középerős orosz klónalany, fokozott hidegtűréssel",
+          "Törpe klónalany, amely támrendszert igényel",
+          "Féltörpe angol klónalany, vértetű-rezisztenciával"
         ],
-        correct: [1],
+        correct: [2],
         explanation: "Az M.9 törpe klónalany: gyenge növekedésű, intenzív ültetvények alapja, és támrendszert igényel."
       },
       {
         id: "s9q4",
         type: "multi",
-        prompt: "Mely angol nemesítésű, középerős almaalanyok rendelkeznek vértetű-rezisztenciával és jó szárazságtűréssel?",
+        prompt: "Mely angol eredetű almaalanyok rendelkeznek vértetű-rezisztenciával és jó szárazságtűréssel?",
         hint: "Két jó válasz lehetséges",
-        options: ["MM.106", "MM.111", "M.27", "M.9", "M.4"],
-        correct: [0, 1],
-        explanation: "Az MM.106 és az MM.111 angol klónalanyok középerős növekedésűek, vértetű-rezisztensek és szárazságtűrők (az MM.111 emellett tűzelhalásra sem fogékony)."
+        options: ["M.27", "MM.106", "M.9", "MM.111", "M.4"],
+        correct: [1, 3],
+        explanation: "Az MM.106 és az MM.111 angol eredetű középerős klónalanyok vértetű-rezisztensek és szárazságtűrők (az MM.111 emellett tűzelhalásra sem fogékony)."
       },
       {
         id: "s9q5",
         type: "multi",
-        prompt: "Mely orosz eredetű (B-sorozatú) almaalanyok fő erőssége a fokozott hidegtűrés?",
+        prompt: "Mely orosz eredetű almaalanyok fő erőssége a fokozott hidegtűrés?",
         hint: "Három jó válasz lehetséges",
-        options: ["B.9 (törpe)", "B.491 (törpe)", "B.118 (középerős)", "EM-C (törpe)", "Pyrodwarf (törpe)"],
-        correct: [0, 1, 2],
-        explanation: "A B.9 (törpe), B.491 (törpe, könnyen szaporítható) és B.118 (középerős, könnyen szaporítható) orosz klónalanyok kiemelkedő hidegtűréssel rendelkeznek."
+        options: ["B.9", "M.26", "B.491", "EM-C", "B.118"],
+        correct: [0, 2, 4],
+        explanation: "A B.9 (törpe), B.491 (törpe, könnyen szaporítható) és B.118 (középerős, könnyen szaporítható) orosz klónalanyok kiemelkedő hidegtűréssel bírnak."
       },
       {
         id: "s9q6",
         type: "multi",
-        prompt: "Mely MAGONC alanyokat használják az alanytáblázat szerint díszalmák alanyaként?",
+        prompt: "Mely MAGONC alanyokat alkalmazzák az alanytáblázat szerint díszalmák alanyaként?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Malus sylvestris",
-          "Malus prunifolia",
           "M.27",
+          "Malus sylvestris",
           "Pyrus betulifolia",
+          "Malus prunifolia",
           "BA 29"
         ],
-        correct: [0, 1],
-        explanation: "Díszalmáknál erős növekedésű magoncalanyként Malus sylvestris és Malus prunifolia (valamint klónként MM.106, MM.111) szerepel az alanytáblázatban."
+        correct: [1, 3],
+        explanation: "Díszalmáknál erős növekedésű magoncalanyként Malus sylvestris és Malus prunifolia (klónként pedig MM.106 és MM.111) szerepel az alanytáblázatban."
       },
       {
         id: "s9q7",
         type: "single",
-        prompt: "Melyik körtealany ismert arról, hogy törpe klónalany, minden fajtával összefér, valamint jól bírja a meszet és a szárazságot?",
+        prompt: "Melyik törpe körte klónalany fér össze minden fajtával, és bírja jól a meszet és a szárazságot?",
         options: [
           "EM-C",
-          "Pyrodwarf",
           "Pyrus betulifolia",
-          "Vadkörte (Egervár I.)"
+          "Vadkörte (Egervár I.)",
+          "Pyrodwarf"
         ],
-        correct: [1],
-        explanation: "A Pyrodwarf törpe körte klónalany, amely minden körtefajtával jól összefér, és jó mész- és szárazságtűréssel bír."
+        correct: [3],
+        explanation: "A Pyrodwarf törpe körte klónalany minden körtefajtával összefér, és jól bírja a meszes talajt és a szárazságot."
       },
       {
         id: "s9q8",
         type: "single",
-        prompt: "Melyik olasz eredetű körtealany féltörpe növekedésű, jól tűri a meszes talajt (nem klorotizál), kiváló affinitású és erősen rögzül?",
-        options: ["Fox 11", "Brokmal (OH×F 333)", "EM-A", "M.26"],
+        prompt: "Melyik olasz féltörpe körte klónalany jellemzője a kiváló mésztűrés (nem klorotizál), a jó affinitás és az erős rögzítődés?",
+        options: ["Fox 11", "Fox 16", "EM-A", "Brokmal"],
         correct: [0],
-        explanation: "A Fox 11 olasz féltörpe klónalany kiváló mésztűréssel (nem klorotizál), jó affinitással és erős rögzítődéssel (a Fox 16 középerős olasz klónalany)."
+        explanation: "A Fox 11 féltörpe olasz klónalany kiváló mésztűréssel, affinitással és erős rögzítődéssel (a Fox 16 középerős olasz klón)."
       },
       {
         id: "s9q9",
         type: "single",
-        prompt: "Melyik USA eredetű középerős körte klónalany kiemelkedő tulajdonsága az Erwinia (tűzelhalás) rezisztencia?",
+        prompt: "Melyik USA eredetű középerős körte klónalany kiemelkedő tulajdonsága az Erwinia-rezisztencia?",
         options: [
-          "Brokmal (OH × F 333)",
           "EM-C",
-          "Vadkörte Egervár II.",
-          "Pyrus betulifolia"
+          "Brokmal (OH × F 333)",
+          "Pyrus betulifolia",
+          "Vadkörte (Egervár II.)"
         ],
-        correct: [0],
-        explanation: "A Brokmal (OH × F 333) amerikai középerős körte klónalany Erwinia-rezisztens. A többi OH×F klón (Daygon/40, Daynir/69, Daytor/87, Dayre/282) szintén kiváló affinitású és ellenálló."
+        correct: [1],
+        explanation: "A Brokmal (OH × F 333) amerikai középerős körte klónalany Erwinia-rezisztens. A többi OH×F klón (Daygon, Daynir, Daytor, Dayre) szintén kiváló ellenállóságú."
       },
       {
         id: "s9q10",
         type: "single",
-        prompt: "Elsősorban milyen körték alanya a Pyrus betulifolia magonc, és mi a fő ökológiai erőssége?",
+        prompt: "Mely fajok alanya főleg a Pyrus betulifolia, és mi a fő ökológiai tulajdonsága?",
         options: [
-          "Birs fajták alanya, fagyérzékeny",
-          "Főleg Nashi körték alanya; erős növekedésű, extrém szárazság- és hőtűrő",
-          "Törpe körte ültetvények alanya, pangó vízre",
-          "Díszalmák alanya, vértetű-rezisztens"
+          "Birs fajták törpe alanya, kifejezetten mészérzékeny",
+          "Díszalmák középerős alanya, vértetű-rezisztens",
+          "Nashi körték erős alanya, extrém szárazság- és hőtűrő",
+          "Európai körték féltörpe alanya, pangó vízre ajánlott"
         ],
-        correct: [1],
-        explanation: "A Pyrus betulifolia erős növekedésű magoncalany, főként Nashi körtékhez használják, extrém szárazság- és hőtűréssel."
+        correct: [2],
+        explanation: "A Pyrus betulifolia erős növekedésű magoncalany, főleg Nashi körték alanya, extrém szárazság- és hőtűréssel."
       },
       {
         id: "s9q11",
         type: "single",
-        prompt: "Hogyan viszonyul a BA 29 birsalany az EM-C birsalanyhoz képest?",
+        prompt: "Miben tér el a BA 29 birsalany az EM-C birsalanytól?",
         options: [
-          "Az EM-C féltörpe és mésztűrő, a BA 29 mészérzékeny",
-          "Az EM-C törpe, korán termőre fordul és nagy gyümölcsöt ad, de mészérzékeny; a BA 29 féltörpe, jobban tűri a meszes talajt, a szárazságot és a hideget",
-          "Mindkettő erős növekedésű magoncalany",
-          "Egyik sem alkalmas körte alanyának"
+          "A BA 29 törpe és mészérzékeny, az EM-C erős magonc",
+          "A BA 29 féltörpe, jobban tűri a meszet és szárazságot",
+          "Az EM-C féltörpe és szárazságtűrő, a BA 29 igen törpe",
+          "Mindkettő erős magoncalany, csak eredetükben térnek el"
         ],
         correct: [1],
-        explanation: "Birs alanyok: EM-C (törpe, korai termőre fordulás, nagy gyümölcs, mészérzékeny), EM-A (törpe), BA 29 (féltörpe, jobb mész-, szárazság- és hidegtűrés)."
+        explanation: "Az EM-C törpe, korai termőre fordulású, de mészérzékeny; a BA 29 féltörpe klónalany, amely jobban tűri a meszes talajt, a szárazságot és a hideget."
       },
       {
         id: "s9q12",
         type: "single",
-        prompt: "Melyik dióalany jellemzője az erős növekedés és a kései termőre fordulás (CLSV hiperszenzitivitás nélkül)?",
+        prompt: "Melyik dióalany jellemzője az erős növekedés és a kései termőre fordulás?",
         options: [
-          "Juglans regia",
           "Juglans nigra",
           "Juglans hindsii",
-          "Pterocarya fraxinifolia"
+          "Pterocarya fraxinifolia",
+          "Juglans regia"
         ],
-        correct: [0],
-        explanation: "A Juglans regia magonc erős növekedésű és később fordul termőre, míg a J. nigra, J. hindsii és Paradox hibridek középerősek/korábban termőre fordulnak, de CLSV-re hiperszenzitívek."
+        correct: [3],
+        explanation: "A Juglans regia magonc erős növekedésű és kései termőre fordulású, míg a J. nigra és J. hindsii középerős és korábban fordul termőre (viszont CLSV-re hiperszenzitív)."
       },
       {
         id: "s9q13",
         type: "multi",
-        prompt: "Mely dióalanyok hiperszenzitívek a CLSV (Cherry Leafroll Virus / feketevonal-betegség) vírusra?",
+        prompt: "Mely dióalanyok hiperszenzitívek a CLSV vírusra?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Juglans nigra",
-          "Juglans hindsii",
           "Juglans regia",
-          "Sorbus × intermedia",
-          "Crataegus monogyna"
+          "Juglans nigra",
+          "Crataegus monogyna",
+          "Juglans hindsii",
+          "Sorbus × intermedia"
         ],
-        correct: [0, 1],
+        correct: [1, 3],
         explanation: "A Juglans nigra, a Juglans hindsii és a Paradox hibridek (J. hindsii × J. regia) hiperszenzitívek CLSV-re."
       },
       {
         id: "s9q14",
         type: "single",
-        prompt: "Milyen tapasztalat fűződik a Pterocarya fraxinifolia (kaukázusi szárnyasdió) dióalanyként való használatához?",
+        prompt: "Mi a fő probléma a Pterocarya fraxinifolia dióalanyként való alkalmazásával?",
         options: [
-          "Törpítő, kiválóan kompatibilis alany",
           "Inkompatibilitás lép fel vele",
-          "A leggyakoribb magyar klónalany dióhoz",
-          "Kiválóan ellenáll a fagyoknak és minden diófajtával összefér"
+          "Túl korai termőre fordulást okoz",
+          "Csak 5 mm alatti gyökérnyakat fejleszt",
+          "Kizárólag mészmentes talajon marad életben"
         ],
-        correct: [1],
-        explanation: "Mind az alanytáblázat, mind a 38. tétel kifejezetten kiemeli: a Pterocarya fraxinifolia inkompatibilis dióval!"
+        correct: [0],
+        explanation: "Az alanytáblázat és a 38. tétel szerint a Pterocarya fraxinifolia inkompatibilis dióval."
       },
       {
         id: "s9q15",
         type: "single",
-        prompt: "Melyik alany ideális a hazai berkenye fajták számára, és jól erednek rajta a Sorbus aucuparia fajták is?",
+        prompt: "Melyik alany ideális a hazai berkenye fajták számára?",
         options: [
-          "Sorbus × intermedia",
           "Crataegus monogyna",
-          "Malus prunifolia",
-          "Pyrus pyraster"
+          "Pyrus pyraster",
+          "Sorbus × intermedia",
+          "Malus prunifolia"
         ],
-        correct: [0],
-        explanation: "A 38. tétel szerint a Sorbus × intermedia ideális alanya a hazai berkenye fajtáknak, és a S. aucuparia fajták is jól erednek rajta (a S. aucuparia magoncok pedig szárnyalt levelű Sorbus fajták – kivéve S. domestica –, Cotoneaster és Amelanchier alanyai)."
+        correct: [2],
+        explanation: "A Sorbus × intermedia ideális alanya a hazai berkenye fajtáknak, és a S. aucuparia fajták is jól erednek rajta."
       },
       {
         id: "s9q16",
         type: "single",
-        prompt: "Melyik a kakukktojás a származás (Magonc vs. Klón) szempontjából az alábbi alanyok közül?",
+        prompt: "Melyik a kakukktojás a származás (Magonc vs. Klón) szempontjából?",
         options: [
-          "Vadkörte (Egervár I., Egervár II.)",
+          "Vadkörte (Egervár I.)",
           "Pyrus betulifolia",
+          "Pyrodwarf",
           "Juglans regia",
-          "Malus sylvestris",
-          "Pyrodwarf"
+          "Malus sylvestris"
         ],
-        correct: [4],
-        explanation: "A Vadkörte (Egervár I–II), Pyrus betulifolia, Juglans regia és Malus sylvestris magoncalanyok, míg a Pyrodwarf klónalany."
+        correct: [2],
+        explanation: "A Vadkörte (Egervár I.), Pyrus betulifolia, Juglans regia és Malus sylvestris magoncalanyok, míg a Pyrodwarf klónalany."
       },
       {
         id: "s9q17",
         type: "single",
-        prompt: "Melyik tulajdonság jellemzi a Vadkörte (Egervár I., Egervár II.) alanyt az alanytáblázat alapján?",
+        prompt: "Melyik tulajdonságpár jellemzi a Vadkörte (Egervár I., Egervár II.) alanyt?",
         options: [
-          "Törpe növekedés, sekély gyökérzet",
-          "Erős növekedésű magoncalany, szárazságtűrő, karógyökérzettel",
-          "Féltörpe olasz klónalany",
-          "Inkompatibilis a legtöbb nemes körtével"
+          "Törpe növekedés, sekély bojtos gyökérzet",
+          "Féltörpe klón, kifejezett mészérzékenység",
+          "Középerős klón, Erwinia-rezisztencia",
+          "Erős magonc, szárazságtűrés és karógyökérzet"
         ],
-        correct: [1],
-        explanation: "A Vadkörte (Egervár I., Egervár II.) erős növekedésű, szárazságtűrő, mély karógyökérzetű magoncalany."
+        correct: [3],
+        explanation: "A Vadkörte (Egervár I., Egervár II.) erős növekedésű, szárazságtűrő, karógyökérzetű magoncalany."
       },
       {
         id: "s9q18",
         type: "single",
-        prompt: "Melyik állítás NEM igaz az alanyok morfológiai és ökológiai csoportosítására?",
+        prompt: "Melyik állítás NEM igaz az alanyok és nemesek növekedési jellemzőire?",
         options: [
-          "Az alanytulajdonságok 3 fő csoportja: morfológiai jellemzők, alkalmazkodóképesség, valamint tolerancia/rezisztencia",
-          "Almatermésűeknél 6 növekedési kategóriát (igen törpe – igen erős) különböztetünk meg",
-          "A virágzóképesség növekedése önmagában mindig automatikusan egyenes arányú termésnövekedést jelent",
-          "Intenzív gyümölcsültetvényekben jellemzően a törpe növekedésű alanyokat keresik"
+          "Almatermésűeknél 6 növekedési fokozatot különböztetnek meg",
+          "A növekedési intenzitást növekedési erélynek (vigornak) nevezzük",
+          "A nagyobb virágzóképesség mindig arányos termésnövekedést ad",
+          "Intenzív ültetvényekben jellemzően a törpe alanyokat keresik"
         ],
         correct: [2],
-        explanation: "A 31. tétel hangsúlyozza: a virágzóképesség növekedése még nem jelent automatikusan termésnövekedést (a termékenyülés és kötődés is meghatározó)."
+        explanation: "A 31. tétel kiemeli: a virágzóképesség növekedése önmagában még nem jelent automatikus termésnövekedést."
       },
       {
         id: "s9q19",
         type: "single",
-        prompt: "Milyen oltványnevelési megoldást mutat a rajz, amelyet például almaalanyoknál (M.9, M.26) széles szögállású, korán termő fák előállítására alkalmaznak?",
+        prompt: "Melyik, intenzív almaültetvényeknél népszerű oltványnevelési eljárás látható a rajzon?",
         diagram: "knipp_fa",
         options: [
-          "Knipp-fa (törzsmegújított elágazott oltvány)",
+          "Knipp-fa nevelése",
           "Légbujtás",
           "Közönséges bujtás",
           "Fejbujtás"
         ],
         correct: [0],
-        explanation: "A Knipp-fa (törzsmegújított oltvány) különösen almaültetvényekben (karcsú orsó) elterjedt a vízszinteshez közeli szögállású elágazások és a korai termőre fordulás miatt."
+        explanation: "A rajz a törzsmegújított (Knipp-) fa nevelését mutatja, amely szélesebb szögállású oldalágakat és korai termőre fordulást ad."
       },
       {
         id: "s9q20",
         type: "single",
-        prompt: "Melyik, klónalanyok (pl. M.9, MM.106, birs) tömeges faiskolai előállítására használt módszer látható az ábrán?",
+        prompt: "Melyik, alma- és birs-klónalanyok tömeges szaporítására használt eljárást mutatja az ábra?",
         diagram: "feltolteses_bujtas",
         options: [
-          "Feltöltéses bujtás",
           "Angolnyelves párosítás",
+          "Feltöltéses bujtás",
           "Héj alá oltás",
           "Rétegezőgödör"
         ],
-        correct: [0],
-        explanation: "Az alma- és birs klónalanyok (M.9, MM.106, EM-A stb.) tömeges szaporításának leggyakoribb, gépesíthető módja a feltöltéses bujtás."
+        correct: [1],
+        explanation: "Az alma- és birs-klónalanyok (pl. M.9, MM.106, EM-A) tömeges faiskolai előállításának leggyakoribb, gépesíthető módja a feltöltéses bujtás."
       }
     ]
   },
@@ -282,800 +282,1074 @@ window.FAISKOLA_TEST_SETS.push(
       {
         id: "s10q1",
         type: "single",
-        prompt: "Melyik cseresznye klónalany féltörpe–törpe növekedésű, de vízigényes, talajigényes és hőstressz-érzékeny?",
-        options: ["Cema (C500)", "P-HL-A", "Bogdány", "Korponay"],
-        correct: [1],
-        explanation: "A P-HL-A féltörpe–törpe cseresznye klónalany, amely vízigényes, talajigényes és hőstresszre érzékeny."
+        prompt: "Melyik cseresznye klónalany féltörpe–törpe növekedésű, ugyanakkor vízigényes, talajigényes és hőstressz-érzékeny?",
+        options: ["Cema (C500)", "Bogdány", "P-HL-A", "Korponay"],
+        correct: [2],
+        explanation: "A P-HL-A féltörpe–törpe cseresznye klónalany vízigényes, talajigényes és hőstresszre érzékeny."
       },
       {
         id: "s10q2",
         type: "multi",
-        prompt: "Mely sajmeggy (Prunus mahaleb) magoncalanyok jellemzője a kiváló szárazság- és mésztűrés cseresznyénél?",
+        prompt: "Mely sajmeggy magoncalanyok jellemzője a kiváló szárazság- és mésztűrés cseresznyénél?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Cema (C500)",
-          "Cemany (C2753)",
           "Colt",
+          "Cema (C500)",
           "GiSelA 5",
-          "P-HL-A"
+          "P-HL-A",
+          "Cemany (C2753)"
         ],
-        correct: [0, 1],
-        explanation: "A Cema (C500) és a Cemany (C2753) erős növekedésű sajmeggy magoncalanyok kiváló szárazság- és mésztűréssel (a Korponay pedig öntermékeny sajmeggy magonc)."
+        correct: [1, 4],
+        explanation: "A Cema (C500) és a Cemany (C2753) erős növekedésű sajmeggy magoncalanyok kiváló szárazság- és mésztűréssel."
       },
       {
         id: "s10q3",
         type: "single",
-        prompt: "Melyik cseresznye klónalany középerős, jól dugványozható, de kifejezetten NEM szereti a pangó vizes területeket?",
+        prompt: "Melyik cseresznye klónalany jól dugványozható, de kifejezetten nem tűri a pangó vizes területeket?",
         options: ["SL 64", "CAB 6P", "Weiroot 13", "Myrobalan B"],
         correct: [0],
-        explanation: "Az SL 64 (Sainte Lucie 64) középerős sajmeggy klónalany: jól dugványozható, de a pangó vizes, levegőtlen talajt nem tűri."
+        explanation: "Az SL 64 középerős sajmeggy klónalany jól dugványozható, de pangó vizes területen kipusztul."
       },
       {
         id: "s10q4",
         type: "single",
         prompt: "Melyik cseresznye klónalany féltörpe növekedésű és mésztűrő az alanytáblázat szerint?",
-        options: ["Magyar", "Colt", "Cemany", "Pi-Ku-1"],
-        correct: [0],
-        explanation: "Az alanytáblázatban a 'Magyar' féltörpe, mésztűrő cseresznye klónalany (a Bogdány és Egervár középerős, jó szárazságtűrő klónok)."
+        options: ["Colt", "Magyar", "Pi-Ku-1", "Cemany"],
+        correct: [1],
+        explanation: "A 'Magyar' féltörpe, mésztűrő cseresznye klónalany (a Bogdány és Egervár középerős, jó szárazságtűrő klónok)."
       },
       {
         id: "s10q5",
         type: "single",
-        prompt: "Mit tudunk a Brokforest (MxM 14) cseresznye klónalanyról?",
+        prompt: "Melyik jellemzés igaz a Brokforest (MxM 14) cseresznyealanyra?",
         options: [
-          "Igen törpe, csak öntözött, kiváló talajra való",
-          "Középerős klónalany, korai termőre fordulással, gyenge talajon is jól teljesít",
-          "Erős növekedésű magoncalany",
-          "Kizárólag szilva alanya"
+          "Igen törpe klón, kizárólag öntözött, kiváló talajra való",
+          "Erős növekedésű magonc, rendkívül kései termőre fordulással",
+          "Középerős klón, korai termőre fordulással, gyenge talajon is jó",
+          "Féltörpe szilvaalany, pangó vizes területekre"
         ],
-        correct: [1],
-        explanation: "A Brokforest (MaxMa Delbard 14® / MxM 14) középerős sajmeggy × vadcseresznye klónalany, korán termőre fordul és gyengébb talajon is megállja a helyét."
+        correct: [2],
+        explanation: "A Brokforest (MxM 14 / MaxMa Delbard 14®) középerős klónalany korai termőre fordulással, amely gyenge talajon is jól teljesít."
       },
       {
         id: "s10q6",
         type: "single",
-        prompt: "Milyen különbség van a német nemesítésű GiSelA 5 és GiSelA 6 alanyok között?",
+        prompt: "Miben tér el a GiSelA 6 a GiSelA 5 alanytól?",
         options: [
-          "A GiSelA 5 erős növekedésű, a GiSelA 6 törpe",
-          "A GiSelA 5 féltörpe–törpe és csak kiváló termőhelyre való; a GiSelA 6 középerős és gyengébb termőhelyen is korai termőre fordulást ad",
-          "Mindkettő erős magoncalany",
-          "A GiSelA 5 őszibarack-, a GiSelA 6 dióalany"
+          "A GiSelA 6 törpébb és kizárólag kiváló termőhelyre való",
+          "A GiSelA 6 középerős, gyengébb termőhelyen is korán termőre fordul",
+          "A GiSelA 6 erős magoncalany, a GiSelA 5 pedig szilva klónalany",
+          "A GiSelA 6 csak ipari rázógépes dióültetvényekben használható"
         ],
         correct: [1],
-        explanation: "Az alanytáblázat alapján: GiSelA 5 = féltörpe–törpe, csak kiváló termőhelyre; GiSelA 6 = középerős, gyengébb termőhelyen is korán termőre fordul (GiSelA 7 = féltörpe–középerős)."
+        explanation: "A GiSelA 5 féltörpe–törpe és csak kiváló termőhelyre való; a GiSelA 6 középerős, és gyengébb termőhelyen is korai termőre fordulást ad."
       },
       {
         id: "s10q7",
         type: "multi",
-        prompt: "Mely meggyalanyok tűrik jól a nedvesebb vagy kötöttebb talajokat is az alanytáblázat szerint?",
+        prompt: "Mely meggyalanyok tűrik jól a nedvesebb vagy kötöttebb talajokat is?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "CAB 6P (középerős klón)",
-          "Weiroot 13 (erős klón)",
           "SL 64",
           "GiSelA 5",
-          "Weiroot 158"
+          "CAB 6P",
+          "Weiroot 158",
+          "Weiroot 13"
         ],
-        correct: [0, 1],
-        explanation: "A CAB 6P jól tűri a nedves, kötöttebb talajt, a Weiroot 13 pedig jó téltűrésű és jól alkalmazkodik a kötöttebb talajokhoz (míg a Weiroot 158 csak jó talajra való)."
+        correct: [2, 4],
+        explanation: "A CAB 6P jól tűri a nedves, kötöttebb talajt, a Weiroot 13 pedig jó téltűrésű és alkalmazkodik a kötöttebb talajokhoz (míg a Weiroot 158 és GiSelA 5 jó talajra való)."
       },
       {
         id: "s10q8",
         type: "single",
-        prompt: "Milyen speciális alanyigénye van az IPARI feldolgozásra (rázógépes betakarításra) termesztett meggynek és cseresznyének a kézi szedésű ültetvényekkel szemben?",
+        prompt: "Milyen növekedésű és rögzülésű alany szükséges ipari (rázógépes) meggy- és cseresznyeültetvényhez?",
         options: [
-          "Igen törpe növekedés és támrendszer szükséges",
-          "Közepes–erős növekedés, hosszú élettartam és kellő rögzítés a talajban a rázógép használatához",
-          "Sekély gyökérzet és alacsony törzs",
-          "Csak GiSelA 5 alany használható hozzá"
+          "Igen törpe növekedésű, támrendszert igénylő klónalany",
+          "Sekély gyökérzetű, rövid élettartamú, féltörpe alany",
+          "Gyenge növekedésű, vízigényes, hőstressz-érzékeny klón",
+          "Közepes–erős, stabilan rögzülő alany"
         ],
-        correct: [1],
-        explanation: "Ipari rázógépes betakarításhoz közepes–erős növekedésű, stabilan rögzülő, hosszú élettartamú, kiváló kompatibilitású alany szükséges."
+        correct: [3],
+        explanation: "Ipari rázógépes betakarításhoz közepes–erős növekedés, kellő talajbeli rögzítés, kiváló kompatibilitás és hosszú élettartam szükséges."
       },
       {
         id: "s10q9",
         type: "single",
         prompt: "Melyik szilvaalany TÖRPE növekedésű klónalany az alanytáblázatban?",
         options: [
+          "Pixy",
           "Myrobalan B",
           "Marianna GF 8-1",
-          "Pixy",
           "C 162"
         ],
-        correct: [2],
-        explanation: "A Pixy törpe növekedésű szilva klónalany. Ezzel szemben a Myrobalan B és a Marianna GF 8-1 igen erős klónalanyok, a C 162 pedig erős magonc."
+        correct: [0],
+        explanation: "A Pixy törpe szilva klónalany (míg a Myrobalan B és Marianna GF 8-1 igen erős klónalanyok, a C 162 pedig erős magonc)."
       },
       {
         id: "s10q10",
         type: "order",
         prompt: "Állítsa növekvő növekedési erély szerinti sorrendbe az alábbi szilvaalanyokat (fent a leggyengébb):",
         options: [
-          ["St. Julien A (középerős)", "Pixy (törpe)", "C 162 (erős)", "Myrobalan B (igen erős)"],
-          ["Pixy (törpe)", "St. Julien A (középerős)", "C 162 (erős)", "Myrobalan B (igen erős)"],
-          ["Myrobalan B (igen erős)", "C 162 (erős)", "St. Julien A (középerős)", "Pixy (törpe)"]
+          ["St. Julien A", "Pixy", "C 162", "Myrobalan B"],
+          ["Myrobalan B", "C 162", "St. Julien A", "Pixy"],
+          ["Pixy", "St. Julien A", "C 162", "Myrobalan B"]
         ],
-        correct: [1],
-        explanation: "Az alanytáblázat szerint: Pixy (törpe klón) → St. Julien A (középerős klón) → C 162 / C 174 / C 359 / C 679 (erős magonc) → Myrobalan B / Marianna GF 8-1 (igen erős klón)."
+        correct: [2],
+        explanation: "Növekvő vigor sorrend: Pixy (törpe) < St. Julien A (középerős) < C 162 (erős) < Myrobalan B (igen erős)."
       },
       {
         id: "s10q11",
         type: "multi",
-        prompt: "Mely alanyok szerepelnek a KAJSZI féltörpe alanyai között az alanytáblázatban?",
+        prompt: "Mely alanyok adnak FÉLTÖRPE növekedést kajszinál az alanytáblázat szerint?",
         hint: "Három jó válasz lehetséges",
         options: [
-          "St. Julien GF 655/2",
-          "Kisnánai lószemű",
-          "Kökényszilva C 83",
           "Vadkajszi",
-          "Mirobalán"
+          "St. Julien GF 655/2",
+          "Mirobalán",
+          "Kisnánai lószemű",
+          "Kökényszilva C 83"
         ],
-        correct: [0, 1, 2],
-        explanation: "Kajszinál az alanytáblázatban a St. Julien GF 655/2, a Kisnánai lószemű és a Kökényszilva C 83 féltörpe növekedést ad, míg a Vadkajszi és a Mirobalán erős növekedésűek."
+        correct: [1, 3, 4],
+        explanation: "Kajszinál a St. Julien GF 655/2, a Kisnánai lószemű és a Kökényszilva C 83 féltörpe növekedést ad; a Vadkajszi és a Mirobalán erős növekedésű."
       },
       {
         id: "s10q12",
         type: "single",
-        prompt: "Mi a fő jellemzője a Vadkajszi magoncalanynak (pl. C1300, C1301, C1650, C1652)?",
+        prompt: "Mi a fő jellemzője a Vadkajszi magoncalanynak?",
         options: [
-          "Törpe növekedésű, rövid életű",
+          "Törpe növekedésű, rövid élettartamú",
           "Erős növekedésű, szívós, hosszú életű fákat ad",
-          "Kizárólag őszibarack klónalanya",
-          "Pangó vízre kifejezetten ajánlott"
+          "Kizárólag őszibarackhoz alkalmazott klónalany",
+          "Pangó vízre kifejezetten ajánlott féltörpe alany"
         ],
         correct: [1],
-        explanation: "A Vadkajszi erős növekedésű magoncalany, amely szívós, hosszú életű fákat ad."
+        explanation: "A Vadkajszi (pl. C1300, C1301, C1650, C1652) erős növekedésű magoncalany, amely szívós, hosszú életű fákat ad."
       },
       {
         id: "s10q13",
         type: "multi",
-        prompt: "Mely igen erős növekedésű mandulabarack-hibrid KLÓNALANYOK szerepelnek az őszibarack alanyai között?",
+        prompt: "Mely igen erős növekedésű klónalanyok szerepelnek az őszibarack alanyai között?",
         hint: "Három jó válasz lehetséges",
         options: [
           "GF 677",
+          "Elberta",
           "Cadaman",
-          "PE-DA (és PE-MA)",
           "St. Julien GF 655/2",
-          "Elberta"
+          "PE-DA"
         ],
-        correct: [0, 1, 2],
-        explanation: "Őszibaracknál a GF 677, Cadaman, PE-DA és PE-MA igen erős mandulabarack klónalanyok; a St. Julien GF 655/2 féltörpe szilva klón, az Elberta középerős magonc."
+        correct: [0, 2, 4],
+        explanation: "Az őszibarack igen erős mandulabarack klónalanyai: Cadaman, GF 677, PE-DA, PE-MA. Az Elberta középerős magonc, a St. Julien GF 655/2 féltörpe klón."
       },
       {
         id: "s10q14",
         type: "single",
-        prompt: "Melyik vöröslevelű vadőszibarack magoncalany szerepel az őszibarack alanyai között (amely a 2. előadáson is példaként szerepelt a homozigóta anyanövény homogén populációjára)?",
-        options: ["Rubira", "Cadaman", "Pixy", "Colt"],
-        correct: [0],
-        explanation: "A Rubira (és a Titan) vöröslevelű vadőszibarack magoncalany (középerős növekedésű); vörös levélszíne miatt az alany és a nemes hajtásai is könnyen elkülöníthetők."
+        prompt: "Melyik vöröslevelű őszibarack magoncalany szerepel az alanytáblázatban?",
+        options: ["Cadaman", "Pixy", "Colt", "Rubira"],
+        correct: [3],
+        explanation: "A Rubira (valamint a Titan) vöröslevelű vadőszibarack magoncalany, középerős növekedéssel."
       },
       {
         id: "s10q15",
         type: "single",
-        prompt: "Melyik alany használható FÉLTÖRPE klónalanyként őszibarackhoz, kajszihoz és szilvához egyaránt?",
+        prompt: "Melyik klónalany használható szilvához, kajszihoz és őszibarackhoz is (utóbbi kettőnél féltörpe növekedéssel)?",
         options: [
           "St. Julien GF 655/2",
-          "M.9",
           "Colt",
+          "M.26",
           "Juglans nigra"
         ],
         correct: [0],
-        explanation: "A St. Julien GF 655/2 szilva/kökényszilva klónalany mindhárom faj (szilva, kajszi, őszibarack) alanytáblázatában szerepel (kajszinál és őszibaracknál féltörpe növekedéssel)."
+        explanation: "A St. Julien GF 655/2 klónalany mindhárom faj alanytáblázatában szerepel, kajszinál és őszibaracknál féltörpe növekedést adva."
       },
       {
         id: "s10q16",
         type: "single",
-        prompt: "Melyik a kakukktojás a cigánymeggy és meggy alanyok eredete (Magonc vs. Klón) szempontjából?",
+        prompt: "Melyik a kakukktojás a meggyalanyok eredete (Magonc vs. Klón) szempontjából?",
         options: [
           "CAB 6P",
+          "Cigánymeggy",
           "CAB 11E",
           "Weiroot 10",
-          "Weiroot 154",
-          "Cigánymeggy (C. 404 és C. 219)"
+          "Weiroot 154"
         ],
-        correct: [4],
-        explanation: "A CAB 6P, CAB 11E és a Weiroot sorozat tagjai klónalanyok, míg a Cigánymeggy C. 404 és C. 219 erős növekedésű magoncalanyok."
+        correct: [1],
+        explanation: "A CAB és Weiroot alanyok klónalanyok, míg a Cigánymeggy (C. 404 és C. 219) erős növekedésű magoncalany."
       },
       {
         id: "s10q17",
         type: "single",
-        prompt: "Melyik állítás NEM igaz az alábbi csonthéjas alanyokra az alanytáblázat alapján?",
+        prompt: "Melyik állítás NEM igaz az alábbi csonthéjas alanyokra?",
         options: [
-          "A Korponay öntermékeny, jó szárazságtűrésű, korán termőre forduló cseresznyealany",
+          "A Korponay öntermékeny, szárazságtűrő cseresznyealany",
           "A Colt erős növekedésű, vízigényes cseresznye klónalany",
-          "A Cepe és a GF 305 erős növekedésű őszibarack magoncalanyok",
-          "A Weiroot 154 és a Pi-Ku-1 nagyon kései termőre fordulásukról ismertek"
+          "A Cepe és a GF 305 erős őszibarack magoncalanyok",
+          "A Weiroot 154 és a Pi-Ku-1 kései termőre fordulásúak"
         ],
         correct: [3],
-        explanation: "Éppen ellenkezőleg: a Weiroot 154 nagyon korai, a Pi-Ku-1 pedig korai termőre fordulásáról és jó terméshozamáról ismert!"
+        explanation: "A Weiroot 154 nagyon korai, a Pi-Ku-1 pedig korai termőre fordulásáról és jó terméshozamáról ismert."
       },
       {
         id: "s10q18",
         type: "single",
-        prompt: "Milyen magasságban végzik gyakran a kajszi és a szilva magas szemzését az ökológiai tűrőképesség (fagy, hideg, nehéz talaj) növelésére?",
+        prompt: "Milyen magasságban végzik a kajszi és szilva magas szemzését az ökológiai tűrőképesség növelésére?",
         options: [
-          "2–5 cm (gyökérnyakban)",
+          "5–10 cm",
+          "15–20 cm",
           "60–100 cm",
-          "220–250 cm",
-          "10 cm alatt"
+          "220–250 cm"
         ],
-        correct: [1],
-        explanation: "A 28. tétel szerint csonthéjasoknál általában 15–20 cm, kajszinál és szilvánál viszont akár 60–100 cm-es magas szemzést is alkalmaznak a fagy- és talajtűrés fokozására."
+        correct: [2],
+        explanation: "A 28. tétel szerint kajszinál és szilvánál 60–100 cm-es magas szemzést is alkalmaznak a fagy-, hideg- és talajtűrés fokozására."
       },
       {
         id: "s10q19",
         type: "single",
-        prompt: "Melyik, csonthéjas alanyoknál (pl. őszibarack, szilva, sajmeggy) nyár végén leggyakrabban alkalmazott szaporítási mód látható az ábrán?",
+        prompt: "Melyik, csonthéjas alanyokon nyár végén leggyakrabban alkalmazott eljárást ábrázolja a rajz?",
         diagram: "t_szemzes",
         options: [
-          "T-szemzés (nyári alvószemzés)",
           "Fás dugványozás",
+          "T-szemzés",
           "Fejbujtás",
           "Légbujtás"
         ],
-        correct: [0],
-        explanation: "A csonthéjas oltványok többségét nyári alvószemzéssel (T-szemzéssel) állítják elő (pl. őszibarack, mirobalán, sajmeggy alanyokon)."
+        correct: [1],
+        explanation: "A csonthéjas oltványok többségét nyári alvószemzéssel (T-szemzéssel) állítják elő."
       },
       {
         id: "s10q20",
         type: "single",
-        prompt: "Melyik oltásmódot mutatja a rajz, amelyet például cseresznye és meggy koronába oltásánál tavasszal (megindult nedvkeringéskor) is alkalmaznak?",
+        prompt: "Melyik, cseresznye és meggy tavaszi koronába oltásánál is alkalmazott eljárás látható az ábrán?",
         diagram: "hej_ala_oltas",
         options: [
-          "Héj alá oltás",
           "Chip-szemzés",
           "Közönséges bujtás",
-          "Vesszőfektetés"
+          "Vesszőfektetés",
+          "Héj alá oltás"
         ],
-        correct: [0],
-        explanation: "Koronába oltáskor (cseresznye, meggy) a kívánt törzsmagasságban párosítással, lapozással, kecskeláb-ékezéssel vagy megindult nedvkeringéskor héj alá oltással végzik az oltást."
+        correct: [3],
+        explanation: "Koronába oltáskor megindult nedvkeringés mellett gyakran héj alá oltást (illetve párosítást, lapozást, kecskeláb-ékezést) alkalmaznak."
       }
     ]
   },
 
   /* =========================================================================
-     11. FELADATSOR – Oltványiskolai agrotechnika, koronanevelés, konténer és ENA
+     11. FELADATSOR – Koronanevelés, konténeres nevelés, kitermelés és ENA
      ========================================================================= */
   {
     id: "set-11",
     number: 11,
     badge: "11. feladatsor",
-    title: "Agrotechnika, koronanevelés, konténer és kitermelés",
-    subtitle: "Talajuntság, vetésforgó, tápanyag- és öntözés, koronaalakítás, konténeres nevelés, lombtalanítás, ENA szabvány",
-    sources: ["1. óra", "Tételek 40–42, 46–51"],
+    title: "Koronanevelés, konténeres nevelés, kitermelés és ENA",
+    subtitle: "Talajuntság, koronaalakítási eljárások, konténeres telep, lombtalanítás, gépi kitermelés és tárolás",
+    sources: ["1. óra", "Tételek 41, 46, 48–51"],
     questions: [
       {
         id: "s11q1",
         type: "single",
-        prompt: "Legalább hány éves vetésforgóra van szükség az oltványiskolákban a talajuntság elkerülése érdekében?",
-        options: ["2–3 éves", "4 éves", "Minimum 8 éves (8–10 éves)", "Nincs szükség vetésforgóra"],
+        prompt: "Legalább hány éves vetésforgó szükséges az oltványiskolákban a talajuntság megelőzésére?",
+        options: ["2–3 éves", "4–5 éves", "Minimum 8 éves", "15–20 éves"],
         correct: [2],
-        explanation: "A talajuntság megelőzése érdekében az oltványiskolákban és magiskolákban legalább 8 (8–10) éves vetésforgó szükséges."
+        explanation: "A talajuntság (Specific Replant Disease és komplex okok) elkerülésére legalább 8 (8–10) éves vetésforgó szükséges."
       },
       {
         id: "s11q2",
         type: "multi",
-        prompt: "Mely tényezők tartoznak a talajuntság okai közé a tananyag szerint?",
+        prompt: "Mely tényezők szerepelnek a talajuntság okai között?",
         hint: "Három jó válasz lehetséges",
         options: [
-          "Egyoldalú tápelem-kihasználtság és talajszerkezet-leromlás",
-          "Káros anyagok kiválasztása, felhalmozódása (allelopátia)",
-          "Kártevők/kórokozók (nematódák) és specifikus sugárgombák (Specific Replant Disease) felszaporodása",
-          "Kalászos gabona elővetemény alkalmazása"
+          "Egyoldalú tápelem-kihasználtság",
+          "Káros anyagok felhalmozódása (allelopátia)",
+          "Kalászos gabona elővetemény használata",
+          "Nematódák és fajspecifikus sugárgombák felszaporodása",
+          "Kukorica utóvetemény alkalmazása"
         ],
-        correct: [0, 1, 2],
-        explanation: "A talajuntság komplex jelenség: szerkezetromlás, egyoldalú tápanyag-kihasználás, allelopátia, nematódák/terricol kártevők és fajspecifikus sugárgombák okozzák; tünetei a rövidszártagúság, rozettásodás, gyenge növekedés."
+        correct: [0, 1, 3],
+        explanation: "A talajuntságot szerkezetromlás, egyoldalú tápanyag-kihasználás, allelopátia, nematódák/terricol kártevők és fajspecifikus sugárgombák okozzák."
       },
       {
         id: "s11q3",
         type: "single",
-        prompt: "Melyik szántóföldi növény célszerű UTÓVETEMÉNYKÉNT a kétéves oltványiskolai szakasz után, és miért?",
+        prompt: "Melyik szántóföldi kultúra a legalkalmasabb UTÓVETEMÉNY a kétéves oltványiskola után?",
         options: [
-          "Kukorica, mert nem okoz gondot számára a talajban visszamaradó faiskolai gyomirtószer",
-          "Szamóca, mert meggyógyítja a talajuntságot",
-          "Újabb alma-oltványiskola közvetlenül",
-          "Cukorrépa, mert nem igényel vizet"
+          "Kukorica",
+          "Szamóca",
+          "Cukorrépa",
+          "Őszi káposztarepce"
         ],
         correct: [0],
-        explanation: "Az oltványiskola ideális előveteménye a kalászos gabona, utóveteménye pedig a kukorica, mivel a visszamaradó faiskolai gyomirtó szerek nem károsítják."
+        explanation: "A kétéves oltványiskolai szakaszt kukorica követi, mert számára nem okoz gondot a talajban visszamaradó faiskolai gyomirtószer."
       },
       {
         id: "s11q4",
         type: "order",
-        prompt: "Állítsa időrendbe az oltványiskola talaj-előkészítésének lépéseit (0. év nyarától az 1. év tavaszáig):",
+        prompt: "Állítsa időrendi sorrendbe a szabadgyökerű áru őszi kitermelésének és értékesítésének fő lépéseit (fent az első):",
         options: [
-          ["Mélyszántás (ősz)", "Tarlóhántás és tömörítés (nyár)", "Sekély szántás és tápanyag (ősz)", "Tárcsázás, simítózás/kombinátorozás (tavasz)"],
-          ["Tarlóhántás és tömörítés (0. év nyár)", "Tápanyag-utánpótlás és sekély szántás (ősz)", "Talajfertőtlenítés, mélyszántás és tározó öntözés (ősz)", "Tárcsázás, simítózás vagy kombinátorozás (1. év tavasz)"],
-          ["Tározó öntözés (nyár)", "Kombinátorozás (ősz)", "Tarlóhántás (tavasz)", "Mélyszántás (tavasz)"]
+          ["Kitermelés ekével", "Minősítés és címkézés", "Lombtalanítás", "Vermelés / hűtőtárolás"],
+          ["Minősítés, leltár és címkézés", "Lombtalanítás", "Kitermelés és kötegelés", "Vermelés vagy hűtőtárolás"],
+          ["Lombtalanítás", "Vermelés", "Minősítés és leltár", "Kitermelés és kötegelés"]
         ],
         correct: [1],
-        explanation: "0. évben az elővetemény (kalászos gabona, alá legalább 40 t/ha érett szervestrágya) betakarítása után: nyári tarlóhántás/tömörítés → őszi sekély szántás + tápanyag → őszi mélyszántás (+ szükség esetén fertőtlenítés) és 80–100 mm tározó öntözés → 1. év tavaszán tárcsázás, simítózás/kombinátorozás."
+        explanation: "A kitermelés előkészítése: csapvágás/törzstisztogatás, minősítés, címkézés, készáru-leltár (NÉBIH útlevelek), lombtalanítás, majd kitermelés, kötegelés és 1 órán belüli vermelés/tárolás."
       },
       {
         id: "s11q5",
         type: "single",
-        prompt: "Melyik állítás igaz az oltványiskola tápanyag-gazdálkodására és optimális talaj-pH-jára?",
+        prompt: "Milyen különbség van a koronába csípés és a csúcsi levelek becsípése (princírozás) eredménye között?",
         options: [
-          "A nitrogént az elővetemény alá, a foszfort és káliumot csak lombtrágyaként adjuk",
-          "A szerves és mésztrágyát az elővetemény alá, a P-t és K-t telepítés előtt talaj-előkészítéskor, a N-t fejtrágyaként/lombtrágyaként adjuk; az optimális pH 6,5–7,5",
-          "Minél nagyobb adagú nitrogéntrágyázás annál jobb, túladagolási tünet nem létezik",
-          "Az optimális talaj-pH 4,0–4,8"
+          "A koronába csípés hegyesszögű, a levélbecsípés közel vízszintes oldalhajtást ad",
+          "A levélbecsípés eltávolítja a csúcsrügyet, a koronába csípés meghagyja azt",
+          "A koronába csípés vízszintes, a levélbecsípés meredek oldalágakat eredményez",
+          "Mindkét műveletet tél végén, nyugalmi állapotban végzik metszőollóval"
         ],
-        correct: [1],
-        explanation: "Optimális pH: 6,5–7,5 (6,6–7,5). Szerves/mésztrágya → elővetemény alá; P és K → telepítés előtti talaj-előkészítéskor; N → fej- vagy lombtrágyaként (a tápanyag-túladagolás leggyakrabban nitrogén miatt jelentkezik)."
+        correct: [0],
+        explanation: "Koronába csípéskor a hajtáscsúcsot távolítják el (hegyesszögű oldalhajtások); levélbecsípéskor (princírozás) csak a primer leveleket csípik ki, a csúcsrügy megmarad, így közel vízszintes oldalágak fejlődnek."
       },
       {
         id: "s11q6",
         type: "single",
-        prompt: "Mi a célja a szemzés előtti öntözésnek az oltványiskolában?",
+        prompt: "Mekkora az ergonómiai és fényellátási szempontból optimális korona-rádiusz kézi szedésű gyümölcsfánál?",
         options: [
-          "A talaj lehűtése és a növekedés leállítása",
-          "A növekedés javítása és a héj felválásának (adja a héját) időszakának meghosszabbítása a rugalmasabb szemzésszervezésért",
-          "A levelek lemosása lombtalanítás céljából",
-          "A fagyvédelem télen"
+          "30–40 cm",
+          "70–80 cm",
+          "140–160 cm",
+          "220–250 cm"
         ],
         correct: [1],
-        explanation: "A telepítés utáni öntözés (beiszapolás) az eredést javítja; a szemzés előtti öntözés nyújtja meg a héj felválásának időszakát; a tározó öntözés száraz nyár után pótolja a vízkészletet."
+        explanation: "A karnyújtásnyi 70–80 cm-es korona-rádiusz kb. 30% fénybejutást enged a korona belsejébe, ami kedvez a termésképzésnek és a kézi szedésnek."
       },
       {
         id: "s11q7",
         type: "single",
-        prompt: "Milyen különbség van a 'koronába csípés' és a 'csúcsi levelek becsípése (princírozás)' eredménye között egyéves koronás oltvány nevelésekor?",
+        prompt: "Mi a különbség az edényes (konténeres) és a földlabdás faiskolai áru között?",
         options: [
-          "Koronába csípéskor a hajtáscsúcsot csípik ki, ami hegyesszögű oldalhajtásokat ad; a csúcsi (primer) levelek becsípésekor a csúcsrügy megmarad, csökken az auxintermelés, és közel vízszintes, kedvezőbb szögállású másodrendű hajtások képződnek",
-          "A levélbecsípésnél a csúcsrügyet is eltávolítják, így nem nő tovább a sudár",
-          "A koronába csípés mindig vízszintes, a princírozás hegyesszögű ágakat ad",
-          "Mindkét műveletet télen, lombtalan állapotban végzik"
+          "Az edényes áru szabadföldön, a földlabdás cserépben nevelkedik",
+          "Az edényest cserépben, a földlabdást szabadföldből nevelik",
+          "A földlabdás áru 100%-os eredési garanciát ad, az edényes nem",
+          "Az edényes áru gyökérzetét kitermeléskor 25 cm-nél alávágják"
         ],
-        correct: [0],
-        explanation: "Koronába csípés (hajtáscsúcs kicsípése, jún. közepe) → hegyesszögű oldalágak; levélbecsípés/princírozás (csak a primer levelek eltávolítása, rügy marad) → közel vízszintes másodrendű hajtások, ami intenzív ültetvényben előnyösebb."
+        correct: [1],
+        explanation: "Edényes (konténeres) áru = edényben nevelt, azzal együtt értékesített termék; földlabdás áru = szabadföldön nevelt, majd földlabdával kitermelt termék."
       },
       {
         id: "s11q8",
         type: "single",
-        prompt: "Mekkora az optimális, ergonómiai és fényellátási szempontból kedvező korona-rádiusz kézi szedésű gyümölcsfánál?",
+        prompt: "Mi a túl korai lombtalanítás fő élettani hátránya kitermelés előtt?",
         options: [
-          "20–30 cm (10% fénybejutás)",
-          "70–80 cm (karnyújtásnyi, kb. 30% fénybejutás a korona belsejébe)",
-          "200–250 cm",
-          "300 cm felett"
+          "Növeli a gyökérzet elágazódási sűrűségét",
+          "Fokozza a fagyállóságot a vesszők csúcsában",
+          "Csökkenti a tartalék tápanyagok felhalmozódását",
+          "Gyorsítja a tavaszi rügyfakadást a vermelőben"
         ],
-        correct: [1],
-        explanation: "A 46. tétel szerint a karnyújtásnyi, 70–80 cm-es korona-rádiusz kb. 30% fénybejutást enged a korona belsejébe, ami elegendő a termésképzéshez és kényelmes kézi szedéshez."
+        correct: [2],
+        explanation: "Bár a lombtalanítás célja a párologtatás megszüntetése, túl korán elvégezve csökkenti a tartalék tápanyagok visszahúzódását és felhalmozódását."
       },
       {
         id: "s11q9",
-        type: "single",
-        prompt: "Mi a különbség az edényes (konténeres) áru és a földlabdás áru között?",
+        type: "multi",
+        prompt: "Mely lombtalanítási módokat alkalmazzák a faiskolai gyakorlatban?",
+        hint: "Két jó válasz lehetséges",
         options: [
-          "Az edényes árut edényben nevelik és azzal együtt értékesítik; a földlabdás árut szabadföldön nevelik, majd földlabdával termelik ki és értékesítik",
-          "A földlabdás árut mindig műanyag cserépben nevelik",
-          "Az edényes áru gyökérzetét kitermeléskor 25 cm-nél elvágják",
-          "Nincs különbség a két áruforma között"
+          "Verőszíjas gép (pl. rózsacsemeténél) és levélszívó",
+          "Oltóparaffinos bemártás 70 °C-on",
+          "Vegyszeres (deszikkáns, hormonhatású, réztartalmú) kezelés",
+          "Melegtalp-kezelés 18 °C-on",
+          "Köpenyhűtéses sokkfagyasztás"
         ],
-        correct: [0],
-        explanation: "Edényes (konténeres) = edényben nevelt és azzal együtt eladott (teljes gyökérzet, ~100% eredési garancia); földlabdás = szabadföldön nevelt, földlabdával kitermelt áru."
+        correct: [0, 2],
+        explanation: "Lombtalanítási módok: kézi, füllesztés (csak csemetéknél), gépi (verőszíjas, levélszívó) és vegyszeres (deszikkáns, hormonhatású, réztartalmú szerek)."
       },
       {
         id: "s11q10",
-        type: "multi",
-        prompt: "Mely technológiai elemek jellemzőek az edényes (konténeres) telepre?",
-        hint: "Két jó válasz lehetséges",
+        type: "single",
+        prompt: "Melyik géppel termelhető ki TETSZŐLEGES belső sor a faiskolai táblából?",
         options: [
-          "1–2%-os lejtésű talajon geotextil/agroszövet takarás és vízbegyűjtő aknák (a kifolyt víz visszagyűjtése, tisztítása)",
-          "Többnyire csepegtető öntözés, szél elleni hálók, bambusz karós támrendszer",
-          "U alakú kitermelő ekével történő gyökérelvágás ősszel",
-          "Kötelező 100%-os nitrogén-túladagolás"
+          "Külpontos kitermelőgéppel",
+          "Ágyáskitermelő ekével",
+          "U alakú függesztett ekével",
+          "Hidas traktorral"
         ],
-        correct: [0, 1],
-        explanation: "Konténertelepen 1–2% lejtés, geotextil/agroszövet, vízbegyűjtés és -tisztítás, csepegtető öntözés (vagy betonágyásos felszívatás), szélfogó háló, árnyékoló (örökzöldekhez) és bambusz karó jellemző."
+        correct: [3],
+        explanation: "Külpontos gépekkel csak a szélső sor szedhető ki; tetszőleges belső sorok gépi kitermelésére hidas traktor szükséges."
       },
       {
         id: "s11q11",
         type: "single",
-        prompt: "Mi a célja a lombtalanításnak szabadgyökerű áru kitermelése előtt, és mi a túl korai lombtalanítás kockázata?",
+        prompt: "Mi különbözteti meg az ENA szabvány szerinti 'Piramis alakú fát' a 'Bokorfától'?",
         options: [
-          "Célja a párologtatás megszüntetése; a túl korai lombtalanítás viszont csökkenti a tartalék tápanyagok felhalmozódását",
-          "Célja a fotoszintézis fokozása; túl korán végezve megnő a gyökértömeg",
-          "Célja a gyökérzet megerősítése; semmilyen hátránya nincs",
-          "Csak a rózsáknál van jelentősége"
+          "A piramis fának van központi tengelye, a bokorfának nincs",
+          "A bokorfa egyéves suháng, a piramis alakú fa legalább ötéves",
+          "A piramis alakú fa csak örökzöld, a bokorfa csak gyümölcsfa lehet",
+          "A bokorfa konténerben, a piramis alakú fa szabadföldön készül"
         ],
         correct: [0],
-        explanation: "A lombtalanítás megakadályozza a kitermelés utáni párologtatást (kiszáradást), de ha túl korán végzik, elmarad a tartalék tápanyagok visszahúzódása a fás részekbe."
+        explanation: "Az ENA szabvány szerint mindkettő 2 vagy többéves, de a piramis alakú fának van domináns központi tengelye (főágak oltási hely felett 30 cm-től), míg a bokorfának nincs."
       },
       {
         id: "s11q12",
-        type: "multi",
-        prompt: "Mely lombtalanítási módok léteznek a faiskolai gyakorlatban?",
-        hint: "Két jó válasz lehetséges",
+        type: "single",
+        prompt: "Melyik tárolási hőmérséklet tartja fenn megbízhatóan a kitermelt csemeték és ültetvényanyagok nyugalmi állapotát hűtőteremben?",
         options: [
-          "Gépi lombtalanítás (pl. verőszíjas gép rózsacsemeténél, levélszívó)",
-          "Vegyszeres lombtalanítás (deszikkáns, hormonhatású vagy réztartalmú szerek) és füllesztés (csak csemetéknél)",
-          "65–75 °C-os viaszba mártás",
-          "Köpenyhűtéses fagyasztás -20 °C-on"
+          "-6 – -4 °C",
+          "0 – 2 °C",
+          "8 – 10 °C",
+          "12 – 15 °C"
         ],
-        correct: [0, 1],
-        explanation: "Lombtalanítás végezhető kézzel, füllesztéssel (csak csemetéknél), géppel (verőszíjas, levélszívó) vagy vegyszerrel (deszikkáns, hormonhatású, réztartalmú szerek)."
+        correct: [1],
+        explanation: "A csemeték és ültetvényanyagok tartós hűtőtárolásakor 0–2 °C körüli hőmérséklet és magas relatív páratartalom szükséges."
       },
       {
         id: "s11q13",
         type: "single",
-        prompt: "Milyen géppel lehetséges a TETSZŐLEGES (belső) sorok kitermelése a faiskolai táblából anélkül, hogy mindig a külső sorról haladnánk befelé?",
+        prompt: "Melyik a legkorszerűbb, munkaerőt és térkihasználást is javító áruelhelyezési rendszer a faiskolai hűtőtárolóban?",
         options: [
-          "Külpontos kitermelőgéppel",
-          "Hidas traktorral",
-          "Ágyáskitermelővel",
-          "Körfűrésszel"
+          "Alacsony prizmában való tárolás",
+          "Kazalban való szabad halmozás",
+          "Merev polcrendszer",
+          "Gördíthető polcrendszer"
         ],
-        correct: [1],
-        explanation: "Külpontos gépekkel mindig csak a szélső sor termelhető ki (és a következő menetig fel kell szedni az árut); tetszőleges sorok kitermelésére a hidas traktor alkalmas."
+        correct: [3],
+        explanation: "A prizmás/kazlas tárolás nagy kézimunka-igényű és rossz térkihasználású, a merev polcrendszer csökkenti a kapacitást; a gördíthető polcrendszer javítja a kihasználhatóságot és munkaerőt takarít meg."
       },
       {
         id: "s11q14",
         type: "single",
-        prompt: "Mi a különbség az ENA szabvány szerinti 'Piramis alakú fa' és 'Bokorfa' között?",
+        prompt: "Melyik a kakukktojás az ENA szabvány szerinti ALAKFÁK csoportjában?",
         options: [
-          "A piramis alakú fa egyéves suháng, a bokorfa ötéves",
-          "A piramis alakú fának van domináns központi tengelye (sudara), a bokorfának nincs domináns központi tengelye",
-          "A bokorfa csak konténerben nevelhető",
-          "A piramis alakú fa csak fenyő lehet"
+          "Horizontális kordon",
+          "Palmetta",
+          "Egyéves suháng",
+          "Dupla U",
+          "Legyező"
         ],
-        correct: [1],
-        explanation: "Az ENA szabvány szerint mindkettő 2 vagy többéves, de a piramis alakú fának van domináns központi tengelye (főágak oltási hely felett 30 cm-től), míg a bokorfának nincs."
+        correct: [2],
+        explanation: "Az alakfák: horizontális kordon, palmetta, egyes/dupla/kétszintes U, horizontális redélyfa (sövény), legyező. Az egyéves suháng önálló alap-oltványkategória."
       },
       {
         id: "s11q15",
         type: "single",
-        prompt: "Milyen hőmérsékleten és milyen modern áruelhelyezéssel tárolják a faiskolai csemetéket és oltványokat hűtőteremben?",
-        options: [
-          "10–12 °C-on, köpenyhűtéssel és alacsony prizmákban",
-          "0–2 °C körül (nyugalmi állapot fenntartása), direkt hűtéssel és helytakarékos gördíthető polcrendszerrel / tartályládákkal",
-          "-5 °C-on száraz levegőn",
-          "15 °C-on, merev polcrendszeren"
-        ],
+        prompt: "Milyen mélyen vágja el a gyökereket az U alakú kitermelő eke a szabadgyökerű oltványok kitermelésekor?",
+        options: ["10 cm", "25 cm", "45 cm", "60 cm"],
         correct: [1],
-        explanation: "Csemeték/ültetvényanyagok tartós tárolásához 0–2 °C körüli hőmérséklet és magas páratartalom kell; a direkt hűtés korszerűbb a köpenyhűtésnél, a gördíthető polcrendszer pedig javítja a térkihasználást."
+        explanation: "Az 1. előadás alapján az U alakú eke a külső soron haladva kb. 25 cm mélyen elvágja a gyökérzetet."
       },
       {
         id: "s11q16",
-        type: "single",
-        prompt: "Melyik a kakukktojás az ENA szabvány szerinti ALAKFÁK felsorolásában?",
+        type: "multi",
+        prompt: "Melyek a konténerrel szembeni alapvető faiskolai követelmények?",
+        hint: "Két jó válasz lehetséges",
         options: [
-          "Horizontális kordon",
-          "Palmetta",
-          "Egyes vagy dupla U",
-          "Legyező",
-          "Egyéves suháng"
+          "Ne legyen toxikus a növényre, és alul legyenek vízelvezető lyukak",
+          "Teljesen zárt, vízelvezetés nélküli aljjal rendelkezzen",
+          "Illeszkedjen a cserepező gépekhez és szállítóeszközökhöz",
+          "Legalább 20 évig bírja ki sérülés nélkül a szabadföldi fagyokat"
         ],
-        correct: [4],
-        explanation: "Alakfák: horizontális kordon, palmetta, egyes/dupla/kétszintes U, horizontális redélyfa (sövény), legyező. Az egyéves suháng nem alakfa, hanem önálló alap-oltványkategória."
+        correct: [0, 2],
+        explanation: "A konténer ne legyen toxikus, legyen értékarányos, rendelkezzen alsó vízelvezető lyukakkal, tartós legyen a tenyészidőre, és illeszkedjen a cserepező és szállító eszközökhöz."
       },
       {
         id: "s11q17",
         type: "single",
-        prompt: "Mekkora a hazai oltványiskolákban leginkább elterjedt sortávolság, és mekkora a koronás oltvány optimális tőtávolsága?",
+        prompt: "Melyik hűtési technológiát tartja a tananyag elavultnak és drágának a faiskolai tárolóépületeknél?",
         options: [
-          "30 cm sortáv, 5 cm tőtáv",
-          "90 cm sortáv (ikersorosnál 1,4–1,5 + 0,4–0,5 m), koronás oltvány tőtávolsága 20–35 cm",
-          "300 cm sortáv, 150 cm tőtáv",
-          "50 cm sortáv, 80 cm tőtáv"
+          "Köpenyhűtés",
+          "Direkt hűtés",
+          "Párásított légkeverés",
+          "Szabályozott légterű hűtés"
         ],
-        correct: [1],
-        explanation: "A 40. tétel alapján a 90 cm-es sortáv terjedt el (fényigény, gépi művelés), koronás oltványnál 20–35 cm tőtávolsággal (suhángnál kisebb is lehet; ikersorosnál cseresznye/meggy jól fejlődik, szilva/kajszi kevésbé)."
+        correct: [0],
+        explanation: "Az 51. tétel alapján a hűtőtárolóknál a köpenyhűtés elavult és drága, ma a direkt hűtés elterjedtebb."
       },
       {
         id: "s11q18",
         type: "single",
-        prompt: "Milyen mélyen vágja el a gyökereket az U alakú kitermelő eke a szabadgyökerű oltványok kitermelésekor?",
-        options: ["5 cm mélyen", "Kb. 25 cm mélyen", "70 cm mélyen", "Nem vágja el a gyökeret"],
-        correct: [1],
-        explanation: "Az 1. előadás alapján az U alakú eke a külső soron haladva kb. 25 cm mélyen elvágja a gyökérzetet; utána kötegelés (suháng 10-esével, koronás 5-ösével) és 1 órán belül vermelőbe szállítás következik."
+        prompt: "Milyen fajtájú koronavesszőket vár el a szabvány koronamegújított oltvány értékesítésekor?",
+        options: [
+          "Kétéves, elágazott koronavesszőket",
+          "Hároméves, termőrügyes koronavesszőket",
+          "Egyéves koronavesszőket",
+          "Teljesen koronavessző nélküli törzset"
+        ],
+        correct: [2],
+        explanation: "A 43. tétel szerint ha az egyéves koronás oltványt tovább nevelik, visszametszéssel koronamegújítást végeznek, mert értékesítéskor a koronavesszőknek egyévesnek kell lenniük."
       },
       {
         id: "s11q19",
         type: "single",
-        prompt: "Melyik ENA szabványban is nevesített elágazott oltványtípus ('Knipboom' / törzsmegújítás) látható az ábrán?",
+        prompt: "Melyik, az ENA szabványban is szereplő oltványnevelési eljárást ábrázolja a rajz?",
         diagram: "knipp_fa",
         options: [
-          "Knipp-fa (elágazott, törzsmegújított oltvány)",
           "Közönséges bujtás",
+          "Knipp-fa",
           "Chip-szemzés",
           "Fás dugványozás"
         ],
-        correct: [0],
-        explanation: "Az ENA szabványban is szereplő elágazott oltvány (Knipboom / Knipp-fa) az egyéves oltvány talaj feletti (min. 40 cm / 50–70 cm) visszavágásával nevelt, vízszintesebb elágazású oltvány."
+        correct: [1],
+        explanation: "A rajz a törzsmegújított (Knipp-fa / Knipboom) oltvány nevelését mutatja: az egyéves oltvány visszavágásával vízszintesebb szögállású oldalágak nevelhetők."
       },
       {
         id: "s11q20",
         type: "single",
-        prompt: "Melyik bogyósgyümölcs-szaporítási eljárás látható az ábrán?",
+        prompt: "Melyik bogyósgyümölcs-szaporítási eljárást ábrázolja a következő séma?",
         diagram: "fejbujtas",
         options: [
-          "Fejbujtás",
           "Feltöltéses bujtás",
           "Héj alá oltás",
+          "Fejbujtás",
           "Angolnyelves párosítás"
         ],
-        correct: [0],
-        explanation: "A rajz a fejbujtást ábrázolja: a hajtáscsúcsot 10–15 cm-es árokba hajlítva gyökereztetik meg (elsősorban szedrek és gyengén sarjadzó málnafajták szaporításánál)."
+        correct: [2],
+        explanation: "A rajz a fejbujtást ábrázolja, ahol a leívelő hajtás csúcsát 10–15 cm-es árokba hajlítva gyökereztetik meg."
       }
     ]
   },
 
   /* =========================================================================
-     12. FELADATSOR – Komplex záróvizsga-szimuláció (Vegyes nagyteszt)
+     12. FELADATSOR – Talaj, tápanyag-gazdálkodás, térállás és öntözés (ÚJ!)
      ========================================================================= */
   {
     id: "set-12",
     number: 12,
     badge: "12. feladatsor",
+    title: "Talaj, tápanyag-gazdálkodás, térállás és öntözés",
+    subtitle: "Technológiánkénti talajigény, vetésforgó, trágyázás, sor- és tőtávolságok, valamint öntözési eljárások",
+    sources: ["1–3. óra", "Tételek 3, 12–20, 40, 44, 47–48"],
+    questions: [
+      {
+        id: "s12q1",
+        type: "single",
+        prompt: "Milyen talajtípus a legalkalmasabb fásdugvány-iskola és bujtvány-anyatelep létesítésére?",
+        options: [
+          "Kötött, lassan melegedő réti agyagtalaj",
+          "Laza szerkezetű, levegős, humuszos homoktalaj",
+          "Sekély termőrétegű, köves váztalaj",
+          "Magas talajvízállású, tőzeges láptalaj"
+        ],
+        correct: [1],
+        explanation: "A 16. és 19. tétel szerint mind a fásdugvány-iskola, mind a bujtvány-anyatelep morzsalékos, laza szerkezetű, levegős, könnyen felmelegedő, jó vízgazdálkodású humuszos homoktalajt igényel."
+      },
+      {
+        id: "s12q2",
+        type: "single",
+        prompt: "Milyen talajtípus, pH-tartomány és kitettség ideális az oltványiskola számára?",
+        options: [
+          "Kötött agyag, pH 4,5–5,5, északi kitettség",
+          "Tiszta futóhomok, pH 8,0–8,8, keleti kitettség",
+          "Homokos vályog, pH 6,6–7,5, D–DNy fekvés",
+          "Láptalaj, pH 5,0–5,8, mély völgyi fekvés"
+        ],
+        correct: [2],
+        explanation: "A 40. és 47. tétel szerint az oltványiskola ideális területe sík (max. 2–3% lejtés), D–DNy kitettségű, középkötött (homokos vályog), morzsalékos, pH 6,5–7,5 közötti talaj."
+      },
+      {
+        id: "s12q3",
+        type: "single",
+        prompt: "Melyik megkötés szerepel kifejezetten a szabadföldi magiskola talajával kapcsolatban?",
+        options: [
+          "Tápdús és jó humusztartalmú legyen, de NE frissen trágyázott",
+          "Vetés előtt közvetlenül 60 t/ha friss istállótrágyát kell bedolgozni",
+          "Lehetőleg 5–8%-os északi lejtőre kell telepíteni",
+          "A talaj pH-ja 5,0 alatt legyen a palántadőlés ellen"
+        ],
+        correct: [0],
+        explanation: "A 15. tétel kiemeli: a szabadföldi magiskola talaja legyen középkötött, morzsalékos, tápdús, de nem frissen trágyázott (a szerves trágya az elővetemény alá kerüljön)."
+      },
+      {
+        id: "s12q4",
+        type: "single",
+        prompt: "Milyen talaj-előkészítés és lejtés jellemzi a korszerű edényes (konténeres) telepet?",
+        options: [
+          "5–8% lejtésű szántott talaj, takarás nélkül",
+          "1–2% lejtés, geotextil takarás és vízbegyűjtés",
+          "Teljesen vízszintes, mélyszántott agyagágyás drénezés nélkül",
+          "10% lejtésű füvesített lejtő, sorközműveléssel"
+        ],
+        correct: [1],
+        explanation: "Az 1. óra és 48. tétel szerint konténertelepen 1–2% lejtésű egyengetett talajra geotextil/agroszövet (esetleg kavicsborítás vagy betonágyás) kerül, vízbegyűjtő aknákkal."
+      },
+      {
+        id: "s12q5",
+        type: "order",
+        prompt: "Állítsa helyes sorrendbe a faiskolai vetésforgó elemeit (fent a kiinduló, lent a záró kultúra):",
+        options: [
+          ["Faiskolai termesztés", "Zöldtrágyanövények", "Szántóföldi kultúrák", "Istállótrágyázott zöldségek"],
+          ["Istállótrágyázott zöldségnövények", "Műtrágyázott szántóföldi kultúrák", "Zöldtrágyanövények", "Faiskolai termesztés"],
+          ["Zöldtrágyanövények", "Istállótrágyázott zöldségnövények", "Faiskolai termesztés", "Szántóföldi kultúrák"]
+        ],
+        correct: [1],
+        explanation: "A 3. tétel szerinti vetésforgó: istállótrágyázott zöldségnövények → műtrágyázott szántóföldi kultúrák → szerves anyagot visszaadó zöldtrágyanövények → faiskolai termesztés."
+      },
+      {
+        id: "s12q6",
+        type: "single",
+        prompt: "Mikor és mennyi érett szervestrágyát célszerű kijuttatni az oltványiskola terület-előkészítése során?",
+        options: [
+          "Az 1. év nyarán fejtrágyaként, 10 t/ha adagban",
+          "A 0. évben az elővetemény alá, legalább 40 t/ha adagban",
+          "A 2. év tavaszán a szemre metszés után, 20 t/ha adagban",
+          "Közvetlenül az alanyok ültetése után, 80 t/ha adagban"
+        ],
+        correct: [1],
+        explanation: "A 40. és 47. tétel szerint a szerves trágyát (legalább 40 t/ha érett szervestrágya) és a mésztrágyát lehetőleg a 0. évben, az elővetemény (korai kalászos gabona) alá kell kijuttatni."
+      },
+      {
+        id: "s12q7",
+        type: "single",
+        prompt: "Hogyan ütemezzük a foszfor-, kálium- és nitrogén-műtrágyák kijuttatását az oltványiskolában?",
+        options: [
+          "A nitrogént az őszi mélyszántás alá, a P-t és K-t csak nyáron lombtrágyaként",
+          "A P-t és K-t telepítés előtt talaj-előkészítéskor, a N-t fej- vagy lombtrágyaként",
+          "Mindhárom tápelemet kizárólag a János-napi leállás után adjuk ki",
+          "A P-t, K-t és N-t egyszerre, a kitermelés előtti ősszel szórjuk ki"
+        ],
+        correct: [1],
+        explanation: "A 47. tétel szerint: P és K telepítés előtt a talaj-előkészítéskor; N fejtrágyaként vagy lombtrágyaként (János-napi leállásig; túladagolási tünetek általában N miatt lépnek fel)."
+      },
+      {
+        id: "s12q8",
+        type: "single",
+        prompt: "Mekkora hajtásmagasságnál kezdik meg a hajtásdugványok lombtrágyázását a szaporítóberendezésben?",
+        options: [
+          "2–3 cm-es hajtásmagasságnál",
+          "8–10 cm-es hajtásmagasságnál",
+          "25–30 cm-es hajtásmagasságnál",
+          "40–50 cm-es hajtásmagasságnál"
+        ],
+        correct: [1],
+        explanation: "A 3. óra és a 18. tétel szerint a hajtásdugványok lombtrágyázása 8–10 cm-es hajtásmagasságnál történik."
+      },
+      {
+        id: "s12q9",
+        type: "single",
+        prompt: "Milyen tápelem-ellátással javítható a dugvány-anyanövények gyökeresedési hajlama (magas CH/N arány)?",
+        options: [
+          "Erős őszi nitrogén-fejtrágyázással",
+          "Kálium- és foszforellátás fokozásával",
+          "Nátrium-kloridos lombtrágyázással",
+          "A tápanyag-utánpótlás teljes elhagyásával"
+        ],
+        correct: [1],
+        explanation: "A 20. tétel alapján a túlzott N csökkenti a gyökérkezdemények kialakulását; a megoldás a K–P ellátás fokozása és a sűrű ültetés (valamint Zn és B megfelelő szintje)."
+      },
+      {
+        id: "s12q10",
+        type: "single",
+        prompt: "Mekkora a szabadföldi magiskola soros, illetve ikersoros vetésének ajánlott sortávolsága?",
+        options: [
+          "Soros: 10–15 cm; ikersoros: 20 + 5 cm",
+          "Soros: min. 30–40 cm; ikersoros: 40–60 cm + 15–20 cm",
+          "Soros: 90 cm; ikersoros: 140–150 cm + 40–50 cm",
+          "Soros: 160 cm; ikersoros: 200 + 80 cm"
+        ],
+        correct: [1],
+        explanation: "A 15. tétel szerint a magiskolában a soros vetés min. 30–40 cm sortávú, az ikersoros pedig 40–60 cm (gépi) + 15–20 cm (kézi). Ágyásos szórva vetésnél 120 cm az ágyásszélesség."
+      },
+      {
+        id: "s12q11",
+        type: "single",
+        prompt: "Mekkora térállásban dugványozzák a hajtásdugványokat a szaporítóberendezésben?",
+        options: [
+          "5–8 cm × 8–10 cm",
+          "20–25 cm × 30–40 cm",
+          "50 cm × 90 cm",
+          "15 cm × 160 cm"
+        ],
+        correct: [0],
+        explanation: "A 3. óra és 18. tétel szerint a hajtásdugványozás sűrű térállása 5–8 cm × 8–10 cm."
+      },
+      {
+        id: "s12q12",
+        type: "single",
+        prompt: "Mekkora a hazai oltványiskolákban elterjedt sortávolság és a koronás oltvány optimális tőtávolsága?",
+        options: [
+          "30–40 cm sortáv, 5–8 cm tőtáv",
+          "90 cm sortáv, 20–35 cm tőtáv",
+          "50 cm sortáv, 60–80 cm tőtáv",
+          "250 cm sortáv, 100 cm tőtáv"
+        ],
+        correct: [1],
+        explanation: "A 40. tétel szerint hazánkban a 90 cm-es sortáv terjedt el, koronás oltványnál 20–35 cm tőtávolsággal (szélesebb gépi művelésnél az 1. óra 1,6 m sortávot és 10–15 cm tőtávot is említ)."
+      },
+      {
+        id: "s12q13",
+        type: "multi",
+        prompt: "Mely gyümölcsfajok fejlődnek JÓL az ikersoros (1,4–1,5 m + 0,4–0,5 m) oltványiskolai elrendezésben?",
+        hint: "Két jó válasz lehetséges",
+        options: ["Szilva", "Cseresznye", "Kajszi", "Meggy", "Dió"],
+        correct: [1, 3],
+        explanation: "A 40. tétel kifejezetten kiemeli: az ikersoros (1,4–1,5 + 0,4–0,5 m) elrendezésben a cseresznye és a meggy jól fejlődik, míg a szilva és a kajszi kevésbé jó."
+      },
+      {
+        id: "s12q14",
+        type: "single",
+        prompt: "Mekkora tőtávolságra telepítik a téli kézben oltott oltványokat suhángneveléshez, illetve kétéves koronás oltványhoz?",
+        options: [
+          "Suháng: 5 cm; kétéves koronás: 10 cm",
+          "Suháng: 15 cm; kétéves koronás: 20–25 cm",
+          "Suháng: 40 cm; kétéves koronás: 60 cm",
+          "Suháng: 35 cm; kétéves koronás: 15 cm"
+        ],
+        correct: [1],
+        explanation: "A 44. tétel alapján téli kézben oltásnál kora tavaszi kézi telepítéskor az egyéves suháng tőtávolsága 15 cm, a kétéves koronás oltványé 20–25 cm."
+      },
+      {
+        id: "s12q15",
+        type: "single",
+        prompt: "Melyik öntözési eljárás a legelterjedtebb a szabadföldi oltványiskolában, illetve az edényes (konténeres) telepen?",
+        options: [
+          "Oltványiskola: csepegtető; konténertelep: árasztó öntözés",
+          "Oltványiskola: esőztető; konténertelep: csepegtető",
+          "Oltványiskola: ködképzés; konténertelep: esőztető öntözés",
+          "Mindkét helyen kizárólag barázdás öntözést alkalmaznak"
+        ],
+        correct: [1],
+        explanation: "A 47. tétel szerint a faiskolában (oltványiskolában) általában esőztető öntözést alkalmaznak, míg a konténertelepen (1. óra, 48. tétel) többnyire csepegtető öntözés (vagy betonágyásos felszívatás) működik, a kifolyt víz visszagyűjtésével."
+      },
+      {
+        id: "s12q16",
+        type: "single",
+        prompt: "Mekkora vízmennyiséget juttatnak ki az oltványiskola 0. évi őszi tározó öntözésekor?",
+        options: [
+          "10–20 mm",
+          "30–40 mm",
+          "80–100 mm",
+          "200–250 mm"
+        ],
+        correct: [2],
+        explanation: "A 40. tétel szerint a 0. év őszi mélyszántása után 80–100 mm tározó öntözést alkalmaznak."
+      },
+      {
+        id: "s12q17",
+        type: "single",
+        prompt: "Mi a fő célja a 'beiszapoló öntözésnek' és a 'szemzés előtti öntözésnek' az oltványiskolában?",
+        options: [
+          "Beiszapolás: gyomirtás; szemzés előtti: növekedés leállítása",
+          "Beiszapolás: eredés javítása; szemzés előtti: héj felválása",
+          "Beiszapolás: fagyvédelem; szemzés előtti: lombhullás siettetése",
+          "Mindkettő kizárólag a foszfor-műtrágya bemosására szolgál"
+        ],
+        correct: [1],
+        explanation: "A telepítés utáni beiszapolás a gyökerek körüli föld tömörítésével javítja az eredést; a szemzés előtti öntözés meghosszabbítja a héj felválásának időszakát."
+      },
+      {
+        id: "s12q18",
+        type: "multi",
+        prompt: "Mely állítások igazak a hajtásdugványozás párásítására és öntözésére?",
+        hint: "Két jó válasz lehetséges",
+        options: [
+          "Gyökeresedésig 80–90% körüli páratartalmat biztosítanak ködpermetezéssel",
+          "Gyökeresedés előtt ritkán, hosszú ideig célszerű permetezni",
+          "Gyökeresedés után ritkán, hosszú ideig permeteznek/öntöznek",
+          "Gyökeresedésig nagy vízadaggal hűtik le a gyökérzónát"
+        ],
+        correct: [0, 2],
+        explanation: "Hajtásdugványoknál gyökeresedésig 80–90% páratartalom (gyakori, rövid ködpermetezés a levélhűtéshez, a közeg lehűtése nélkül), gyökeresedés után pedig ritkán, hosszú ideig."
+      },
+      {
+        id: "s12q19",
+        type: "single",
+        prompt: "Milyen talajhőmérsékletnél telepítik tavasszal az alanycsemetéket az oltványiskolába (1. óra), illetve dugaszolják a fás dugványokat (3. óra)?",
+        options: [
+          "Oltványiskola: 2–4 °C; fás dugvány: 0–2 °C",
+          "Oltványiskola: 12–14 °C; fás dugvány: 10–12 °C",
+          "Oltványiskola: 22–25 °C; fás dugvány: 20–22 °C",
+          "Oltványiskola: 5–6 °C; fás dugvány: 18–20 °C"
+        ],
+        correct: [1],
+        explanation: "Az 1. óra szerint az alanycsemetéket áprilisban, tartósan 12–14 °C-os talajhőmérsékletnél telepítik (a 43. tétel levegőhőmérsékletre min. 2 °C-ot ír); fás dugványt 10–12 °C-os talajba dugványoznak."
+      },
+      {
+        id: "s12q20",
+        type: "single",
+        prompt: "Melyik szaporításmódnál juttatják ki a szervestrágyát a sorközökbe a bakhátak lebontása előtt?",
+        diagram: "feltolteses_bujtas",
+        options: [
+          "Feltöltéses bujtás",
+          "Közönséges bujtás",
+          "Hajtásdugványozás",
+          "Téli kézben oltás"
+        ],
+        correct: [0],
+        explanation: "Feltöltéses bujtásnál (amelyet az ábra is mutat) a szervestrágyát a sorközökbe a bakhátak lebontása előtt juttatják ki."
+      }
+    ]
+  },
+
+  /* =========================================================================
+     13. FELADATSOR – Komplex záróvizsga-szimuláció (Vegyes nagyteszt)
+     ========================================================================= */
+  {
+    id: "set-13",
+    number: 13,
+    badge: "13. feladatsor",
     title: "Komplex záróvizsga-szimuláció (Vegyes)",
     subtitle: "Minden tananyagegységet átfogó, vizsgaszintű 20 kérdéses nagyteszt az összes feladattípussal",
     sources: ["1–3. óra", "Tételek 1–51", "alanytáblázat.xlsx"],
     questions: [
       {
-        id: "s12q1",
+        id: "s13q1",
         type: "single",
-        prompt: "Melyik állítás IGAZ a vegetatív (ivartalan) szaporításra a generatív (ivaros) szaporítással szemben?",
+        prompt: "Melyik állítás IGAZ a vegetatív szaporításra a generatív szaporítással szemben?",
         options: [
-          "Meiózissal jön létre, az utódok heterogén populációt alkotnak",
-          "A szülő ontogéniája (egyedfejlődése) folytatódik, az utódok klónt alkotnak",
-          "A klón elaszticitása nagyobb, ezért a monokultúrás ültetvény kevésbé sebezhető",
+          "Meiózissal jön létre, az utódok populációt alkotnak",
+          "A szülő ontogéniája folytatódik, az utódok klónt alkotnak",
+          "A klón elaszticitása nagyobb a környezeti stresszel szemben",
           "Mindig kizárja a vírusok átvitelét az utódnövénybe"
         ],
         correct: [1],
-        explanation: "Vegetatív szaporításkor a szülő ontogéniája folytatódik és azonos genomú klón jön létre; hátránya viszont a kisebb elaszticitás és a vírusátvitel veszélye."
+        explanation: "Vegetatív szaporításnál a szülő ontogéniája folytatódik és azonos genomú klón jön létre; hátránya viszont a kisebb elaszticitás és a vírusátvitel veszélye."
       },
       {
-        id: "s12q2",
+        id: "s13q2",
         type: "multi",
         prompt: "Mely állítások igazak a vírusmentes gyümölcs-szaporítóanyag hazai rendszerére?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "A faiskolák a Bázis (üzemi) törzsültetvényből szerzik be a szaporítóanyagot, nem közvetlenül a Prebázis izolációs sátorból",
-          "A kék certifikációs címke NÉBIH által bevizsgált, vírusmentes árut tanúsít",
-          "Almatermésűeknél 100 m, csonthéjasoknál 200 m az izolációs távolság",
-          "Gyümölcsfáknál az áru-oltványokról korlátlan számú szaporulati fokban szedhető tovább oltóvessző"
+          "Almatermésűeknél 100 m, csonthéjasoknál 200 m az izoláció",
+          "A faiskolák a Bázis törzsültetvényből vásárolják a szaporítóanyagot",
+          "A kék címke NÉBIH által bevizsgált, vírusmentes árut tanúsít",
+          "Áru-oltványokról korlátlan számú szaporulati fok szedhető tovább"
         ],
-        correct: [0, 1],
-        explanation: "Prebázis → Bázis → Certifikált faiskola a sorrend; a kék címke vírusmentességet igazol. Az izolációs távolság almatermésűeknél 500 m, csonthéjasoknál 1000 m, a szaporulati fok pedig korlátozott."
+        correct: [1, 2],
+        explanation: "A faiskolák a Bázis ültetvényből vásárolnak (nem a Prebázisból), és a kék címke igazolja a bevizsgált vírusmentességet. Izoláció: 500 m / 1000 m; a szaporulati fok korlátozott."
       },
       {
-        id: "s12q3",
+        id: "s13q3",
         type: "order",
-        prompt: "Állítsa időrendi sorrendbe egy magonc-alanyból nyári alvószemzéssel előállított kétéves koronás oltvány életútját (fent a legkorábbi):",
+        prompt: "Állítsa időrendi sorrendbe egy magonc-alanyból nyári alvószemzéssel nevelt kétéves koronás oltvány útját (fent a legkorábbi):",
         options: [
-          ["Mag rétegezése és vetése (magiskola)", "Szemre metszés és suhángnevelés", "Alanycsemete telepítése és nyári alvószemzés", "Koronába metszés (2. tenyészidő)"],
-          ["Mag rétegezése és vetése (magiskola)", "Alanycsemete telepítése és nyári alvószemzés", "Szemre metszés, vadalás és suhángnevelés", "Koronába metszés (következő tavasz)"],
-          ["Alanycsemete telepítése és szemzés", "Mag rétegezése", "Koronába metszés", "Szemre metszés"]
+          ["Mag rétegezése és magiskola", "Szemre metszés és suhángnevelés", "Alanytelepítés és alvószemzés", "Koronába metszés"],
+          ["Alanytelepítés és alvószemzés", "Mag rétegezése és magiskola", "Koronába metszés", "Szemre metszés"],
+          ["Mag rétegezése és magiskola", "Alanytelepítés és alvószemzés", "Szemre metszés és suhángnevelés", "Koronába metszés"]
         ],
-        correct: [1],
-        explanation: "A folyamat: 1. Mag rétegezése és magcsemete nevelése, 2. Csemete kiültetése az oltványiskolába és nyár végi alvószemzés, 3. Következő tavaszi szemre metszés, vadalás, suhángnevelés, 4. Következő tavaszi koronába metszés."
+        correct: [2],
+        explanation: "Sorrend: 1. Rétegezés és magiskola → 2. Alanycsemete telepítése és nyári alvószemzés → 3. Következő tavaszi szemre metszés, vadalás, suhángnevelés → 4. Következő tavaszi koronába metszés."
       },
       {
-        id: "s12q4",
+        id: "s13q4",
         type: "single",
-        prompt: "Melyik magnyugalmi típusnál szükséges a kemény, vízzáró maghéj szkarifikálása, maratása vagy koptatása?",
+        prompt: "Melyik magnyugalmi típusnál szükséges a kemény, vízzáró maghéj szkarifikálása vagy maratása?",
         options: [
           "Fizikai magnyugalom",
           "Morfológiai magnyugalom",
           "Fiziológiai mélynyugalom",
-          "Inhibitorok kiváltotta nyugalom"
+          "Inhibitoros nyugalom"
         ],
         correct: [0],
-        explanation: "A víz- és gázát nem eresztő maghéj a fizikai magnyugalom oka, amely szkarifikálással, koptatással, maratással, forrázással oldható fel."
+        explanation: "A vízzáró maghéj okozta fizikai magnyugalom szkarifikálással, koptatással, maratással, forrázással oldható fel."
       },
       {
-        id: "s12q5",
+        id: "s13q5",
         type: "single",
-        prompt: "Melyik eljárás mutatja ki legbiztonságosabban fémzárolt vetőmag esetén a magvak élő szöveteinek biokémiai életképességét?",
+        prompt: "Melyik eljárás kötelező fémzárolt vetőmag kereskedelmi forgalomba hozatalánál az életképesség vizsgálatára?",
         options: [
           "Úsztatási próba",
-          "TTC-teszt",
+          "Shirofugen-teszt",
           "ELISA-teszt",
-          "Shirofugen-teszt"
+          "TTC-teszt"
         ],
-        correct: [1],
-        explanation: "A TTC-teszt a légzési enzimekhez kapcsolódó festési eljárás, amely vörösre színezi az élő szöveteket; fémzárolt vetőmag forgalomba hozatalánál elvégzendő."
+        correct: [3],
+        explanation: "A TTC-teszt biokémiai életképességi vizsgálat (élő szövetek vörös elszíneződése), amely fémzárolt vetőmag forgalomba hozatalánál elvégzendő."
       },
       {
-        id: "s12q6",
+        id: "s13q6",
         type: "single",
         prompt: "Melyik jelenséget nevezzük topofízisnek?",
         options: [
-          "A növény öregedésével bekövetkező, időbeli fázisváltozást",
-          "A növényen elfoglalt helyzettől függő eltérést a szaporítóanyag tulajdonságaiban (pl. fenyők csúcs- vs. oldalhajtása)",
-          "A talajuntság miatti gyenge növekedést",
-          "A lokalizált oltási inkompatibilitást"
+          "Az egyedfejlődés során fellépő időbeli fázisváltozást",
+          "A talajuntság miatti gyenge hajtásnövekedést",
+          "A növényen elfoglalt helytől függő eltérést",
+          "A lokalizált oltási inkompatibilitás megjelenését"
+        ],
+        correct: [2],
+        explanation: "Topofízis = helybeli eltérés (pl. fenyők csúcs- vs. oldalhajtása); ciklofízis = időbeli, kor szerinti változás."
+      },
+      {
+        id: "s13q7",
+        type: "single",
+        prompt: "Melyik IVS-koncentrációt használják könnyen, illetve nehezen gyökeresedő fajoknál?",
+        options: [
+          "0,2% könnyen, 0,4% nehezen gyökeresedő fajoknál",
+          "0,01% könnyen, 0,05% nehezen gyökeresedő fajoknál",
+          "1,0% könnyen, 2,0% nehezen gyökeresedő fajoknál",
+          "0,4% könnyen, 0,2% nehezen gyökeresedő fajoknál"
+        ],
+        correct: [0],
+        explanation: "Könnyen gyökeresedő fajoknál 0,2%-os, nehezen gyökeresedő fajoknál 0,4%-os IVS-t használnak (fenyőknél gyakran NES-t)."
+      },
+      {
+        id: "s13q8",
+        type: "single",
+        prompt: "Hogyan változik a hajtásdugványok permetezése a gyökeresedés megtörténte után?",
+        options: [
+          "Gyakran, rövid ideig permeteznek a közeg lehűtése érdekében",
+          "Ritkán, hosszú ideig permeteznek a gyökérzóna öntözésére",
+          "A gyökeresedés után teljesen megszüntetik a vízellátást",
+          "Áttérnek 100%-os páratartalmú folyamatos ködképzésre"
         ],
         correct: [1],
-        explanation: "Topofízis = helybeli eltérés (pl. fenyő oldalhajtása elterülő marad); ciklofízis = időbeli, egyedfejlődési fázis szerinti változás."
+        explanation: "Gyökeresedésig gyakran, rövid ideig (párásítás, levélhűtés); gyökeresedés után ritkán, hosszú ideig permeteznek/öntöznek."
       },
       {
-        id: "s12q7",
-        type: "single",
-        prompt: "Melyik hormon-koncentrációt és melyik mesterséges auxint használjuk leggyakrabban könnyen, illetve nehezen gyökeresedő dugványoknál?",
-        options: [
-          "0,2% IVS (könnyen) és 0,4% IVS (nehezen gyökeresedőknél); fenyőknél gyakran NES",
-          "2% IES és 4% gibberellin",
-          "5% citokinin minden fajnál",
-          "0,01% etilén kizárólag fás dugványhoz"
-        ],
-        correct: [0],
-        explanation: "A leggyakrabban használt heteroauxin az IVS (0,2% könnyen, 0,4% nehezen gyökeresedő fajokhoz), míg a fenyőfélék a NES-t kedvelik jobban."
-      },
-      {
-        id: "s12q8",
-        type: "single",
-        prompt: "Miért NEM igaz, hogy hajtásdugványozásnál a gyökeresedés után is gyakran, rövid ideig kell permetezni?",
-        options: [
-          "Mert a gyökeresedés után már ritkán, de hosszú ideig permetezünk/öntözünk, hogy a gyökérzóna kapjon elegendő vizet és a növény edződjön",
-          "Mert a gyökeresedés után egyáltalán nem szabad vizet adni",
-          "Mert a gyökeresedés előtt kell ritkán, hosszú ideig öntözni",
-          "Mert a hajtásdugványoknak nincs szükségük levelekre"
-        ],
-        correct: [0],
-        explanation: "Gyökeresedésig gyakran, rövid ideig (párásítás, levélhűtés, talaj ne hűljön le); gyökeresedés után ritkán, hosszú ideig permetezünk/öntözünk."
-      },
-      {
-        id: "s12q9",
+        id: "s13q9",
         type: "multi",
-        prompt: "Mely eljárások gyorsítják a belső (kambium–kallusz) összeforrást, illetve mely szakaszok követik egymást oltás után?",
+        prompt: "Mely állítások igazak az oltás összeforrásának folyamatára?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "A sebzáró kallusz 3–5 napon belül megindul a kambiális zónából",
-          "A teljes anyagcsere-kapcsolat az edénynyalábok differenciálódásával alakul ki",
-          "A gibberellin adagolása minden esetben erősen serkenti a kalluszképződést",
+          "A sebzáró kallusz 3–5 napon belül megindul",
+          "A gibberellin mindig erősen serkenti a kalluszképződést",
+          "A teljes anyagcsere-kapcsolat az edénynyalábok differenciálódásával áll be",
           "A téli kézben oltásnál a levegő kizárása gyorsítja az összeforrást"
         ],
-        correct: [0, 1],
-        explanation: "3–5 napon belül intenzív kalluszképződés indul, majd kalluszhidak, kambiumgyűrű záródás, végül edénynyaláb-differenciálódás ad teljes anyagcsere-kapcsolatot. A gibberellin gátló lehet, az oxigén pedig nélkülözhetetlen."
+        correct: [0, 2],
+        explanation: "3–5 napon belül kalluszképződés indul, a teljes kapcsolat pedig az edénynyalábok differenciálódásával alakul ki. A gibberellin gátló lehet, az oxigén pedig szükséges."
       },
       {
-        id: "s12q10",
+        id: "s13q10",
         type: "single",
-        prompt: "Hogyan hidalható át a körte és a birs között jelentkező lokalizált oltási inkompatibilitás?",
+        prompt: "Hogyan hidalható át a körte és a birs közötti lokalizált oltási inkompatibilitás?",
         options: [
-          "Nem hidalható át semmilyen módon",
-          "Kompatibilis fajtával/alannyal történő közbeoltással",
-          "Magasabb nitrogénadaggal",
-          "Téli mélyfagyasztással"
+          "Nem hidalható át semmilyen eljárással",
+          "Magasabb tavaszi nitrogénadaggal",
+          "Kompatibilis fajtával történő közbeoltással",
+          "65–75 °C-os viaszba mártással"
         ],
-        correct: [1],
-        explanation: "A lokalizált inkompatibilitás (pl. bizonyos körtefajták és birs között) közbeoltással megszüntethető, ellentétben a transzlokált inkompatibilitással."
+        correct: [2],
+        explanation: "A lokalizált inkompatibilitás (pl. körte–birs) kompatibilis közbeoltással megszüntethető, ellentétben a transzlokált inkompatibilitással."
       },
       {
-        id: "s12q11",
+        id: "s13q11",
         type: "single",
-        prompt: "Melyik alany–tulajdonság párosítás TELJESEN HELYES az alanytáblázat alapján?",
+        prompt: "Melyik alany–tulajdonság párosítás HELYES az alanytáblázat alapján?",
         options: [
-          "MM.111 – törpe almaalany, tűzelhalásra nagyon fogékony",
-          "Brokmal (OH × F 333) – középerős USA körte klónalany, Erwinia-rezisztens",
-          "Pterocarya fraxinifolia – kiválóan kompatibilis törpe dióalany",
-          "GiSelA 5 – erős növekedésű szilva magoncalany"
+          "MM.111 – törpe almaalany, tűzelhalásra fogékony",
+          "Pterocarya fraxinifolia – kiválóan kompatibilis dióalany",
+          "GiSelA 5 – erős növekedésű szilva magoncalany",
+          "Brokmal (OH × F 333) – Erwinia-rezisztens körte klónalany"
         ],
-        correct: [1],
-        explanation: "A Brokmal (OH×F 333) középerős USA körte klónalany Erwinia-rezisztenciával. (MM.111 középerős és tűzelhalásra nem fogékony; Pterocarya inkompatibilis; GiSelA 5 féltörpe–törpe meggy/cseresznye klón.)"
+        correct: [3],
+        explanation: "A Brokmal (OH×F 333) középerős, Erwinia-rezisztens USA körte klónalany. (MM.111 középerős és nem fogékony; Pterocarya inkompatibilis; GiSelA 5 féltörpe–törpe meggy/cseresznye.)"
       },
       {
-        id: "s12q12",
+        id: "s13q12",
         type: "multi",
-        prompt: "Mely alanyok adnak TÖRPE vagy FÉLTÖRPE növekedést az adott gyümölcsfajnál az alanytáblázat szerint?",
+        prompt: "Mely alanyok adnak TÖRPE vagy FÉLTÖRPE növekedést az alanytáblázat szerint?",
         hint: "Három jó válasz lehetséges",
         options: [
-          "M.9 és M.26 (alma)",
-          "Pyrodwarf és Fox 11 (körte)",
-          "Pixy (szilva) és St. Julien GF 655/2 (kajszi / őszibarack)",
-          "Myrobalan B (szilva) és GF 677 (őszibarack)"
+          "M.9 és M.26",
+          "Myrobalan B és GF 677",
+          "Pyrodwarf és Fox 11",
+          "Vadkajszi és Juglans regia",
+          "Pixy és BA 29"
         ],
-        correct: [0, 1, 2],
-        explanation: "M.9 (törpe), M.26 (féltörpe), Pyrodwarf (törpe), Fox 11 (féltörpe), Pixy (törpe), St. Julien GF 655/2 (féltörpe kajszinál/őszibaracknál); ezzel szemben a Myrobalan B és a GF 677 igen erős klónalanyok."
+        correct: [0, 2, 4],
+        explanation: "M.9 (törpe), M.26 (féltörpe), Pyrodwarf (törpe), Fox 11 (féltörpe), Pixy (törpe), BA 29 (féltörpe). A Myrobalan B és GF 677 igen erős, a Vadkajszi és J. regia erős."
       },
       {
-        id: "s12q13",
+        id: "s13q13",
         type: "single",
-        prompt: "Melyik a kakukktojás a csonthéjas alanyok közül a faj szerinti hovatartozás alapján?",
+        prompt: "Melyik a kakukktojás az őszibarack alanyai között?",
         options: [
           "Cadaman",
+          "BA 29",
           "GF 677",
           "PE-DA",
-          "Rubira",
-          "BA 29"
+          "Rubira"
         ],
-        correct: [4],
-        explanation: "A Cadaman, GF 677, PE-DA és Rubira őszibarack-alanyok, míg a BA 29 féltörpe birs klónalany (körte/birs alanya)."
+        correct: [1],
+        explanation: "A Cadaman, GF 677, PE-DA és Rubira őszibarack-alanyok, míg a BA 29 féltörpe birs klónalany."
       },
       {
-        id: "s12q14",
+        id: "s13q14",
         type: "single",
         prompt: "Melyik állítás NEM igaz a nyári alvószemzés és a téli kézben oltás összehasonlítására?",
         options: [
-          "Téli kézben oltáshoz 9–12 mm-es (vastagabb) alanycsemete szükséges, nyári szemzéshez a 3–5 és 6–9 mm-es is jó",
-          "Téli kézben oltásnál 1 év alatt suhángot kapunk (kivéve dió: 2 év), nyári alvószemzésnél a 2. év őszére lesz suháng vagy 1 éves koronás oltvány",
-          "Nyári alvószemzésnél a szemzés évében azonnal erős, 1 méteres hajtást nevel a nemes",
-          "Téli kézben oltásnál a szőlőt és a diót oltás után azonnal hajtatják"
+          "Téli kézben oltáshoz 9–12 mm-es, vastagabb alanycsemete kell",
+          "Téli kézben oltással 1 év alatt suhángot kapunk (dió kivételével)",
+          "Alvószemzésnél a szem még a szemzés őszén 1 méteres hajtást hoz",
+          "Téli kézben oltás után a szőlőt és a diót azonnal hajtatják"
         ],
         correct: [2],
-        explanation: "Az alvószemzés lényege éppen az, hogy a nemes szem a szemzés évében NEM hajt ki (nyugalomban marad), csak a 2. év tavaszán, szemre metszés után."
+        explanation: "Az alvószemzés lényege, hogy a nemes szem a szemzés évében nem hajt ki, csak a 2. év tavaszán, szemre metszés után."
       },
       {
-        id: "s12q15",
+        id: "s13q15",
         type: "single",
-        prompt: "Hány darabos kötegekben és milyen gyorsan kell vermelőbe szállítani a kitermelt szabadgyökerű suhángokat és koronás oltványokat?",
+        prompt: "Hány darabos kötegekben és mennyi időn belül kell vermelőbe vinni a kitermelt oltványokat?",
         options: [
-          "Suhángokat 10-esével, koronásokat 5-ösével (két helyen megkötve), 1 órán belül vermelőbe",
-          "Mindkettőt 50-esével, 24 órán belül",
-          "Suhángokat 5-ösével, koronásokat 20-asával, 6 órán belül",
-          "Kötegelés nélkül, egy hét szikkasztás után"
+          "Suháng 10-esével, koronás 5-ösével, 1 órán belül",
+          "Suháng 50-esével, koronás 25-ösével, 6 órán belül",
+          "Suháng 5-ösével, koronás 10-esével, 12 órán belül",
+          "Mindkettőt 20-asával, 24 órán belül"
         ],
         correct: [0],
-        explanation: "Az 1. előadás szerint: suhángokat 10-esével, koronás oltványokat 5-ösével kötegelik két helyen (oltás felett és a koronánál), és 1 órán belül vermelőbe kell vinni kiszáradás ellen."
+        explanation: "A suhángokat 10-esével, a koronás oltványokat 5-ösével kötegelik két helyen megkötve, és 1 órán belül vermelőbe kell vinni kiszáradás ellen."
       },
       {
-        id: "s12q16",
+        id: "s13q16",
         type: "single",
-        prompt: "Miért előnyös a fiatal levelek becsípése (princírozás) a hajtáscsúcs eltávolításával (koronába csípés) szemben?",
+        prompt: "Milyen talaj- és pH-igénye van az oltványiskolának, és milyen elővetemény a legalkalmasabb előtte?",
         options: [
-          "Mert a csúcsrügy megmarad, és a csökkenő auxintermelés hatására szélesebb, közel vízszintes szögállású másodrendű hajtások képződnek",
-          "Mert megakadályozza minden oldalhajtás képződését",
-          "Mert csak télen végezhető",
-          "Mert az alany gyökereit is megrövidíti"
+          "Kötött agyag, pH 5,0–5,8, elővetemény: évelő lucerna",
+          "Homokos vályog, pH 6,5–7,5, elővetemény: kalászos gabona",
+          "Láptalaj, pH 4,5–5,2, elővetemény: friss gyümölcsös",
+          "Futóhomok, pH 8,2–8,6, elővetemény: szőlő"
+        ],
+        correct: [1],
+        explanation: "Az oltványiskola középkötött (homokos vályog), pH 6,5–7,5 talajt igényel; ideális előveteménye a kalászos gabona (utóveteménye pedig a kukorica)."
+      },
+      {
+        id: "s13q17",
+        type: "single",
+        prompt: "Melyik állítás igaz az UPOV szerinti fajtaoltalom lejárta utáni szabad fajtákra?",
+        options: [
+          "Certifikált anyag továbbra is csak KTÜ-ből készülhet",
+          "Gyümölcsfáknál a szabad fajták esetében megszűnik a vírusmentességi követelmény",
+          "Szabad fajtákból kizárólag narancssárga címkés C.A.C. áru állítható elő",
+          "A szabad fajták kereskedelmi nevét nem lehet ™ védjeggyel levédeni"
         ],
         correct: [0],
-        explanation: "A csúcsi primer levelek becsípésével csökken az auxintermelés, a csúcsrügy viszont megmarad, így az oldalhajtások nem hegyesszögben, hanem közel vízszintesen nőnek ki."
+        explanation: "A 18+3 éves szabadalmi oltalom lejárta után a fajta szabadon szaporítható licencdíj nélkül, de certifikált gyümölcs-ültetési anyag csak KTÜ-ből származó vírusmentes egyedről készülhet."
       },
       {
-        id: "s12q17",
+        id: "s13q18",
         type: "single",
-        prompt: "Melyik állítás igaz az UPOV szerinti fajtaoltalomra és a szabad fajtákra?",
-        options: [
-          "Fás növényeknél a szabadalmi oltalom (®) 18 év (+3 év hosszabbítás), ezt követően szabad fajta lesz, de certifikált ültetési anyag továbbra is csak KTÜ-ből származó vírusmentes alapanyagból állítható elő",
-          "A szabad fajták esetében nincs szükség vírusmentességre gyümölcsfáknál",
-          "A ™ védelem 5 év után lejár és nem hosszabbítható",
-          "Az UPOV feltételei között nem szerepel a stabilitás"
-        ],
-        correct: [0],
-        explanation: "A 18+3 éves oltalom lejárta után a fajta szabadon szaporítható licencdíj nélkül, de gyümölcsfáknál a certifikált ültetési anyaghoz továbbra is kötelező a KTÜ-ből származó vírusmentes háttér."
-      },
-      {
-        id: "s12q18",
-        type: "single",
-        prompt: "Melyik a kakukktojás a faiskolai mikroszaporítás (in vitro) korlátai közül?",
+        prompt: "Melyik a kakukktojás a mikroszaporítás faiskolai korlátai közül?",
         options: [
           "Az oltványnevelést nem helyettesítheti",
-          "Az 'üvegesedés' elkerüléséhez nyugalmi szakaszok szimulálása szükséges",
-          "Sekély, instabilabb gyökérzet és erős sarjadzás az alanycsemetéknél",
-          "A legolcsóbb, szabadföldi tömegszaporítási eljárás"
+          "Üvegesedés ellen nyugalmi fázis szimulálása kell",
+          "Sekély, instabilabb gyökérzet alakulhat ki",
+          "A legolcsóbb szabadföldi tömegszaporítási eljárás"
         ],
         correct: [3],
-        explanation: "A mikroszaporítás a legdrágább, steril laboratóriumi hátteret igénylő szaporításmód (lásd a mintafeladatsor 3. ársorrend-kérdését is!)."
+        explanation: "A mikroszaporítás éppen a legdrágább, steril laboratóriumi hátteret igénylő szaporításmód."
       },
       {
-        id: "s12q19",
+        id: "s13q19",
         type: "single",
-        prompt: "Melyik oltásmódot ábrázolja az alábbi technikai séma?",
+        prompt: "Melyik oltásmódot ábrázolja a technikai séma?",
         diagram: "taskas_lapozas",
         options: [
-          "Táskás lapozás",
           "Angolnyelves párosítás",
           "T-szemzés",
+          "Táskás lapozás",
           "Légbujtás"
         ],
-        correct: [0],
-        explanation: "Az ábra a táskás lapozást mutatja, amelyet 1,5–2-szer vastagabb alany esetén alkalmaznak (pl. téli kézben oltásnál vagy elmaradt szemzések tavaszi pótlásánál)."
+        correct: [2],
+        explanation: "Az ábra a táskás lapozást mutatja, amelyet 1,5–2-szer vastagabb alany esetén alkalmaznak."
       },
       {
-        id: "s12q20",
+        id: "s13q20",
         type: "single",
         prompt: "Melyik bujtásmód látható az alábbi ábrán?",
         diagram: "vesszofektetes",
         options: [
           "Közönséges bujtás",
-          "Vesszőfektetés (sugaras / kínai bujtás)",
           "Légbujtás",
-          "Feltöltéses bujtás"
+          "Feltöltéses bujtás",
+          "Vesszőfektetés"
         ],
-        correct: [1],
-        explanation: "A rajz a vesszőfektetést mutatja: a sekély barázdába vízszintesen lefektetett vessző több nóduszából fejlődnek és gyökeresednek a hajtások."
+        correct: [3],
+        explanation: "A rajz a vesszőfektetéses (sugaras/kínai) bujtást mutatja, ahol a vízszintesen lefektetett vessző minden nóduszán hajtás és gyökér képződik."
       }
     ]
   }

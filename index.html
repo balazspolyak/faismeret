@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Faiskolai termesztés – Interaktív Feladatsorok és Vizsgafelkészítő (MATE)</title>
-  <meta name="description" content="Interaktív HTML tesztgyűjtemény a MATE Kertészmérnök III. félév Faiskolai termesztés tananyagához: 12 generált feladatsor, eredeti mintafeladatsor, ábrás felismerő feladatok, megoldókulcs és véletlen vizsgagenerátor." />
+  <title>Faiskolai termesztés – Interaktív Feladatsorok és Fogalomtár (MATE)</title>
+  <meta name="description" content="Interaktív HTML tesztgyűjtemény és fogalomtár a MATE Kertészmérnök III. félév Faiskolai termesztés tananyagához: 13 generált feladatsor, eredeti mintafeladatsor, ábrás felismerő feladatok, megoldókulcs, véletlen vizsgagenerátor és kikérdezős fogalomtár." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -20,11 +20,15 @@
         </span>
         <span>
           <span class="brand-title">Faiskolai termesztés</span>
-          <span class="brand-sub">MATE Kertészmérnök • III. félév • Tesztrendszer</span>
+          <span class="brand-sub">MATE Kertészmérnök • III. félév • Teszt &amp; Fogalomtár</span>
         </span>
       </button>
 
       <div class="topbar-actions">
+        <nav class="top-nav-tabs" aria-label="Főmenü">
+          <button type="button" id="nav-tests-btn" class="top-nav-tab active">Feladatsorok</button>
+          <button type="button" id="nav-glossary-btn" class="top-nav-tab">Fogalomtár</button>
+        </nav>
         <button type="button" id="nav-back-btn" class="btn btn-sm hidden">
           ← Feladatsorok
         </button>
@@ -55,18 +59,18 @@
         <div>
           <h1>Faiskolai termesztés – Gyakorló feladatsorok</h1>
           <p>
-            12 teljes, tematikus és komplex vizsgafeladatsor + az eredeti mintafeladatsor a teljes tananyag
-            (1–3. előadás, 51 vizsgatétel és az alanytáblázat) alapján. Minden feladatsor 20 kérdésből áll:
-            feleletválasztós, többválaszos, sorrendbe állítós, kakukktojás és ábrafelismerő feladatokkal.
+            13 teljes, tematikus és komplex vizsgafeladatsor + az eredeti mintafeladatsor a teljes tananyag
+            (1–3. előadás, 51 vizsgatétel és az alanytáblázat) alapján. Külön feladatsor foglalkozik a
+            talajigénnyel, tápanyag-gazdálkodással, térállással és öntözéssel is, valamint önálló Fogalomtár segíti a felkészülést.
           </p>
         </div>
         <div class="stats-strip" aria-label="Összesített statisztika">
           <div class="stat-item">
-            <div id="stat-total-sets" class="stat-value">13</div>
-            <div class="stat-label">Feladatsor (260 kérdés)</div>
+            <div id="stat-total-sets" class="stat-value">14</div>
+            <div class="stat-label">Feladatsor (280 kérdés)</div>
           </div>
           <div class="stat-item">
-            <div id="stat-completed" class="stat-value">0 / 13</div>
+            <div id="stat-completed" class="stat-value">0 / 14</div>
             <div class="stat-label">Teljesítve</div>
           </div>
           <div class="stat-item">
@@ -80,15 +84,15 @@
       <div class="random-banner">
         <div class="random-banner-text">
           <h2>Véletlen vizsgasor generálása</h2>
-          <p>Állíts össze egy friss, 20 kérdéses próbavizsgát a teljes 260 kérdéses adatbázisból vagy egy választott témakörből.</p>
+          <p>Állíts össze egy friss, 20 kérdéses próbavizsgát a teljes 280 kérdéses adatbázisból vagy egy választott témakörből.</p>
         </div>
         <div class="random-banner-controls">
           <label for="random-scope-select" class="sr-only">Témakör választása</label>
           <select id="random-scope-select" class="select-input">
-            <option value="all">Teljes tananyag (260 kérdés)</option>
+            <option value="all">Teljes tananyag (280 kérdés)</option>
             <option value="basics">Alapok, magtermesztés, klón &amp; vírus</option>
             <option value="veg">Dugványozás, bujtás, oltás &amp; szemzés</option>
-            <option value="rootstock">Alanytáblázat &amp; agrotechnika</option>
+            <option value="rootstock">Alanyok, talaj, tápanyag &amp; öntözés</option>
           </select>
           <button type="button" id="start-random-btn" class="btn btn-primary">
             Új véletlen teszt indítása
@@ -99,7 +103,7 @@
       <!-- Filter & Reset Toolbar -->
       <div class="library-toolbar">
         <div class="filter-tabs" role="tablist" aria-label="Témakör szűrő">
-          <button type="button" class="filter-tab active" data-filter="all">Összes (13)</button>
+          <button type="button" class="filter-tab active" data-filter="all">Összes (14)</button>
           <button type="button" class="filter-tab" data-filter="sample">Mintafeladatsor</button>
           <button type="button" class="filter-tab" data-filter="basics">Alapok, mag &amp; vírus</button>
           <button type="button" class="filter-tab" data-filter="veg">Dugvány, bujtás &amp; oltás</button>
@@ -111,6 +115,53 @@
       </div>
 
       <div id="sets-grid" class="sets-grid"></div>
+    </section>
+
+    <!-- ==================== GLOSSARY VIEW ==================== -->
+    <section id="glossary-view" class="hidden" aria-label="Fogalomtár">
+      <div class="hero">
+        <div>
+          <h1>Faiskolai fogalomtár</h1>
+          <p>
+            A tananyag legfontosabb szakkifejezései témakörönként és ábécérendben. A
+            <strong>Kikérdező mód</strong> segítségével elrejtheted a meghatározásokat és egyenként ellenőrizheted tudásodat.
+          </p>
+        </div>
+        <div class="stats-strip">
+          <div class="stat-item">
+            <div id="glossary-count" class="stat-value">0</div>
+            <div class="stat-label">Fogalom megjelenítve</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="glossary-controls">
+        <div class="search-wrap">
+          <label for="glossary-search" class="sr-only">Keresés a fogalomtárban</label>
+          <input
+            id="glossary-search"
+            type="search"
+            class="search-input"
+            placeholder="Keresés fogalomra vagy definícióra (pl. topofízis, rétegezés, beiszapolás)..."
+            autocomplete="off"
+          />
+        </div>
+        <button type="button" id="glossary-recall-btn" class="btn btn-soft">
+          Kikérdező mód: KI
+        </button>
+      </div>
+
+      <div id="glossary-cat-tabs" class="filter-tabs glossary-cat-tabs" role="tablist" aria-label="Fogalomtár témakörök">
+        <button type="button" class="filter-tab active" data-gcat="all">Összes</button>
+        <button type="button" class="filter-tab" data-gcat="alapok">Alapok &amp; üzemtan</button>
+        <button type="button" class="filter-tab" data-gcat="ivaros">Ivaros &amp; mag</button>
+        <button type="button" class="filter-tab" data-gcat="klon">Klón, vírus &amp; jog</button>
+        <button type="button" class="filter-tab" data-gcat="autoveg">Dugvány, bujtás &amp; in vitro</button>
+        <button type="button" class="filter-tab" data-gcat="oltas">Oltás &amp; szemzés</button>
+        <button type="button" class="filter-tab" data-gcat="agro">Agrotechnika &amp; tárolás</button>
+      </div>
+
+      <div id="glossary-grid" class="glossary-grid"></div>
     </section>
 
     <!-- ==================== QUIZ WORKSPACE VIEW ==================== -->
@@ -170,11 +221,12 @@
   </main>
 
   <footer class="site-footer">
-    <span>Faiskolai termesztés – MATE Kertészmérnök III. félév • Offline is működő HTML tesztalkalmazás</span>
+    <span>Faiskolai termesztés – MATE Kertészmérnök III. félév • Offline is működő HTML teszt és fogalomtár</span>
     <span>Források: 1–3. előadás, Faiskolai termesztés tételek (1–51), Alanytáblázat, Mintafeladatsor</span>
   </footer>
 
   <script defer src="js/diagrams.js"></script>
+  <script defer src="js/glossary.js"></script>
   <script defer src="js/sets-part1.js"></script>
   <script defer src="js/sets-part2.js"></script>
   <script defer src="js/sets-part3.js"></script>

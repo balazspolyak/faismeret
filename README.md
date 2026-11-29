@@ -1,8 +1,10 @@
-# Faiskolai termesztés – Interaktív HTML Tesztrendszer (MATE)
+# Faiskolai termesztés – Interaktív HTML Tesztrendszer és Fogalomtár (MATE)
 
-Offline és GitHub Pages-en is azonnal futtatható, önálló HTML/CSS/JS tesztgyűjtemény a **MATE Kertészmérnök III. félév – Faiskolai termesztés** tárgyhoz.
+Offline és GitHub Pages-en is azonnal futtatható, önálló HTML/CSS/JS tesztgyűjtemény és fogalomtár a **MATE Kertészmérnök III. félév – Faiskolai termesztés** tárgyhoz.
 
-## Tartalom (13 feladatsor • 260 kérdés)
+**Élő oldal:** https://balazspolyak.github.io/faismeret/
+
+## Tartalom (14 feladatsor • 280 kérdés + 100 fogalom)
 
 - **0. Mintafeladatsor (Eredeti)** – Szaporítási módok (a példafeladatsor 20 kérdése interaktívan)
 - **1. Feladatsor** – Faiskolai alapok, üzemtan és szabályozás
@@ -15,18 +17,16 @@ Offline és GitHub Pages-en is azonnal futtatható, önálló HTML/CSS/JS tesztg
 - **8. Feladatsor** – Szemzés, nyári alvószemzés és téli kézben oltás
 - **9. Feladatsor** – Alanyismeret I. – Almatermésűek, birs és dió
 - **10. Feladatsor** – Alanyismeret II. – Csonthéjasok alanyai
-- **11. Feladatsor** – Agrotechnika, koronanevelés, konténer és kitermelés
-- **12. Feladatsor** – Komplex záróvizsga-szimuláció (Vegyes)
+- **11. Feladatsor** – Koronanevelés, konténeres nevelés, kitermelés és ENA
+- **12. Feladatsor** – Talaj, tápanyag-gazdálkodás, térállás és öntözés technológiánként
+- **13. Feladatsor** – Komplex záróvizsga-szimuláció (Vegyes)
 
 ## Funkciók
 
 - **Vizsgamód és Gyakorlómód**: időmérés, 1–20 kérdésnavigátor, magyar egyetemi osztályzás (1–5), részletes magyarázat minden kérdéshez.
+- **Fogalomtár + Kikérdező mód**: 100 szakkifejezés témakör-szűréssel, ékezet-független kereséssel és önkikérdező (definíció-elrejtő) móddal.
 - **Csak a hibásak újrapróbálása**: a kiértékelés után célzott ismétlés az elrontott kérdésekből.
-- **Véletlen vizsgasor generátor**: 20 kérdéses új próbavizsga a teljes 260 kérdéses bankból vagy választott témakörből.
-- **Ábrafelismerő feladatok**: 16 egyedi, sematikus botanikai SVG ábra (szemzés, dugványozás, oltásmódok, bujtásmódok, rétegezőgödör, Knipp-fa).
+- **Véletlen vizsgasor generátor**: 20 kérdéses új próbavizsga a teljes 280 kérdéses bankból vagy választott témakörből.
+- **Ábrafelismerő feladatok**: 16 egyedi, feliratmentes sematikus botanikai SVG ábra.
 - **Megoldókulcs és Nyomtatás / PDF**: egy kattintással megjeleníthető megoldókulcs és nyomtatóbarát feladatlap-nézet.
 - **Helyi haladásmentés (`localStorage`)** és **világos / sötét téma**.
-
-## Használat
-
-Nyisd meg az `index.html` fájlt közvetlenül böngészőben (nincs szükség szerverre vagy build folyamatra), vagy aktiváld a **GitHub Pages** közzétételt a repó beállításaiban (`main` branch / root).

@@ -17,11 +17,11 @@ window.FAISKOLA_TEST_SETS.push(
         type: "order",
         prompt: "Állítsa helyes élettani sorrendbe a járulékos gyökérképződés szakaszait (fent az első lépés):",
         options: [
-          ["Primordium kialakulása", "Sejtek dedifferenciálódása, osztódása", "Gyökérkezdemény kialakulása", "Megnyúlás és növekedés"],
           ["Sejtek dedifferenciálódása, osztódása", "Gyökérkezdemény kialakulása", "Primordium kialakulása", "Megnyúlás és növekedés"],
+          ["Primordium kialakulása", "Sejtek dedifferenciálódása, osztódása", "Gyökérkezdemény kialakulása", "Megnyúlás és növekedés"],
           ["Gyökérkezdemény kialakulása", "Sejtek dedifferenciálódása, osztódása", "Megnyúlás és növekedés", "Primordium kialakulása"]
         ],
-        correct: [1],
+        correct: [0],
         explanation: "A gyökérképződés 4 szakasza: 1. Sejtek dedifferenciálódása és osztódása, 2. Gyökérkezdemény kialakulása (auxin-érzékeny, majd auxin-inaktív szakasz), 3. Primordium kialakulása, 4. Megnyúlás és növekedés."
       },
       {
@@ -29,219 +29,219 @@ window.FAISKOLA_TEST_SETS.push(
         type: "single",
         prompt: "Mikor hat serkentően a külsőleg (exogén módon) adott auxin a dugvány gyökérkezdemény-képződésére?",
         options: [
-          "Az első 3–5 napban (auxin-érzékeny szakasz), utána viszont hátráltathatja a folyamatot",
-          "Csak a 14. nap után, amikor a gyökerek már megnyúlnak",
-          "Folyamatosan, növekvő koncentrációban 6 héten keresztül",
-          "Az auxin egyáltalán nem befolyásolja a gyökeresedést"
+          "Csak a 10. nap után, a primordium megnyúlásakor",
+          "Folyamatosan, 4 héten át növekvő dózisban",
+          "Az első 3–5 napban, az auxin-érzékeny szakaszban",
+          "Kizárólag a gyökeresedés lezárulását követően"
         ],
-        correct: [0],
-        explanation: "Az első 3–5 nap az auxin-érzékeny szakasz; az 5. naptól az auxin-inaktív szakasz következik, amikor a magas auxin-szint már gátolja a gyökeresedést, ezért a csökkenő koncentráció előnyös."
+        correct: [2],
+        explanation: "Az első 3–5 nap az auxin-érzékeny szakasz; az 5. naptól az auxin-inaktív szakaszban a külső auxin már gátolja a gyökeresedést, ezért csökkenő koncentráció előnyös."
       },
       {
         id: "s5q3",
         type: "single",
-        prompt: "Melyik hormonpár-párosítás pontos a gyökeresedést serkentő szerek közül?",
+        prompt: "Melyik auxin-jellemzés pontos a gyökeresedést serkentő szerek közül?",
         options: [
-          "IES = mesterséges, NES = természetes hormon",
-          "IES = természetes (fényérzékeny) indol-ecetsav; IVS = indol-vajsav (leggyakoribb); NES = naftil-ecetsav (fenyőfélékhez)",
-          "IVS = kizárólag gibberellin-származék",
-          "NES = citokinin, amely gátolja a fenyők gyökeresedését"
+          "Az IES természetes és fényérzékeny, a NES főleg fenyőkhöz használt",
+          "Az IVS természetes hormon, az IES pedig kizárólag fenyőkhöz való",
+          "A NES természetes eredetű, az IVS és az IES pedig gátló vegyület",
+          "Az IES nem érzékeny a fényre, a NES vízben korlátlanul oldódik"
         ],
-        correct: [1],
-        explanation: "Az IES természetes, erősen fényérzékeny auxin; az IVS (indol-vajsav) és a NES (naftil-ecetsav, amelyet főleg fenyők kedvelnek) mesterséges heteroauxinok."
+        correct: [0],
+        explanation: "Az IES (indol-ecetsav) természetes és erősen fényérzékeny; az IVS (indol-vajsav) és a NES (naftil-ecetsav, amelyet a fenyők jobban kedvelnek) mesterséges heteroauxinok."
       },
       {
         id: "s5q4",
         type: "single",
-        prompt: "Miért kell az alkoholos hormonoldatba (5–10 másodpercre) mártott hajtásdugvány alját ezt követően kb. 1 percre tiszta vízbe mártani?",
+        prompt: "Miért mártják 1 percre tiszta vízbe a hajtásdugvány alját az alkoholos hormonkezelés után?",
         options: [
-          "Hogy a hormon teljesen lemosódjon róla",
-          "Mert a hajtásdugvány levelei felszívnák az alkoholt, ami szövetroncsolást okozna (fás dugványnál ez nem gond)",
-          "Hogy a dugvány lebegjen a vízen",
-          "A gombaölő szer aktiválása érdekében"
+          "A talkumpor egyenletesebb tapadása érdekében",
+          "A levelek által felszívott alkohol szövetroncsolása ellen",
+          "A gombaölő szer hatóanyagának aktiválása céljából",
+          "A gyökércsúcsok gyorsabb elágazódásának kiváltására"
         ],
         correct: [1],
-        explanation: "A leveles hajtásdugvány párologtatása miatt felszívja az alkoholos oldatot, ami roncsolja a szöveteket; a rövid vizes öblítés enyhíti az alkohol károsító hatását."
+        explanation: "A hajtásdugvány párologtató levelei felszívnák az alkoholos oldatot, ami roncsolná a szöveteket; a rövid vizes öblítés ezt enyhíti (fás dugványnál nem szükséges)."
       },
       {
         id: "s5q5",
         type: "single",
-        prompt: "Mi a szerepe a talkumpornak a gyökeresedést serkentő hormonoknál?",
+        prompt: "Mi a talkumpor szerepe a gyökeresedést serkentő készítményekben?",
         options: [
-          "Tápanyagforrásként nitrogént biztosít a dugványnak",
-          "Vivőanyag, amely stabilizálja és 1–2 évig eltarthatóvá teszi a hormonkészítményt",
           "Savanyítja a dugványozási közeget",
-          "Párolgásgátló réteget képez a leveleken"
+          "Nitrogén-utánpótlást ad a gyökérzónának",
+          "Párolgásgátló bevonatot képez a leveleken",
+          "Vivőanyagként növeli a hormon eltarthatóságát"
         ],
-        correct: [1],
-        explanation: "A talkumpor vivőanyagként szolgál a gyökeresedést serkentő hormonokhoz (pl. 0,2–0,4% IVS), amellyel a szer sokkal hosszabb ideig (1–2 évig) eltartható."
+        correct: [3],
+        explanation: "A talkumpor vivőanyagként szolgál a gyökeresedést serkentő hormonokhoz, amellyel a készítmény 1–2 évig eltartható marad."
       },
       {
         id: "s5q6",
         type: "single",
-        prompt: "Hogyan hat a túlzott nitrogénellátottság (alacsony CH/N arány) a dugványok gyökeresedésére?",
+        prompt: "Hogyan hat a túlzott nitrogénellátottság a dugványok gyökeresedésére?",
         options: [
-          "Erősen fokozza a gyökérkezdemények kialakulását",
-          "Csökkenti a gyökérkezdemények kialakulását (ezért a K–P ellátás fokozása előnyös)",
-          "Semmilyen hatása nincs a gyökeresedésre",
-          "Csak a fenyőfélékre hat pozitívan"
+          "Erősen fokozza a gyökérkezdemények számát",
+          "Csökkenti a gyökérkezdemények kialakulását",
+          "Kizárólag a fenyőfélék gyökeresedését gyorsítja",
+          "Nincs mérhető hatása a gyökérképződésre"
         ],
         correct: [1],
-        explanation: "A magas szénhidrát/nitrogén (CH/N) arány kedvez a gyökeresedésnek; a túlzott nitrogén rontja a gyökérkezdemények kialakulását. A CH/N arány a hajtás alapjától a csúcs felé csökken."
+        explanation: "A magas CH/N arány kedvez a gyökeresedésnek; a túlzott nitrogén rontja a gyökérkezdemények kialakulását (ellensúlyozása: K–P ellátás fokozása, sűrű ültetés)."
       },
       {
         id: "s5q7",
         type: "multi",
-        prompt: "Mely két mikroelem játszik kiemelt élettani szerepet a dugványok gyökeresedésében a tananyag szerint?",
+        prompt: "Mely két mikroelem játszik kiemelt élettani szerepet a dugványok gyökeresedésében?",
         hint: "Két jó válasz lehetséges",
-        options: ["Cink (Zn)", "Bór (B)", "Ólom (Pb)", "Alumínium (Al)", "Nátrium (Na)"],
-        correct: [0, 1],
-        explanation: "A cink hiánya rontja a gyökeresedő képességet, a bór pedig a szénhidrát-anyagcserében, cukortranszportban, enzimaktiválásban és nukleinsav-képzésben játszik kulcsszerepet."
+        options: ["Nátrium (Na)", "Cink (Zn)", "Klór (Cl)", "Bór (B)", "Alumínium (Al)"],
+        correct: [1, 3],
+        explanation: "A cink hiánya rontja a gyökeresedő képességet, a bór pedig a szénhidrát-anyagcserében, cukortranszportban, enzimaktiválásban és nukleinsav-képzésben kulcsfontosságú."
       },
       {
         id: "s5q8",
         type: "single",
-        prompt: "Mikor a legjobb a nehezen gyökeresedő fás dugványok szedési időszaka?",
+        prompt: "Mikor a legkedvezőbb a nehezen gyökeresedő fás dugványok szedési időszaka?",
         options: [
           "Június közepén, teljes lombállapotban",
-          "Közvetlenül a lombhullást követően (amikor a hajtáscsúcs körüli fiatal levelek még részben megvannak, a többi már lehullott), fagymentes időben",
-          "Erős, -10 °C-os téli fagyban",
-          "Virágzás közben, májusban"
+          "Erős, -10 °C körüli téli fagyok idején",
+          "Közvetlenül a lombhullás után, fagymentesen",
+          "Virágzás csúcsán, május elején"
         ],
-        correct: [1],
-        explanation: "A fás dugványok legjobb szedési ideje közvetlenül lombhullás után (valamint egy rövid ablak tavasszal kihajtás előtt, amikor mobilizálódnak a cukrok, de még nem hajtott ki), mindig fagymentes időben."
+        correct: [2],
+        explanation: "A legjobb szedési időszak közvetlenül a lombhullás után (fagymentes időben), illetve egy rövid ablak tavasszal kihajtás előtt (kb. 30%-os eredéssel)."
       },
       {
         id: "s5q9",
         type: "single",
         prompt: "Melyik állítás NEM igaz a fás dugványok melegtalp-kezelésére?",
         options: [
-          "A gyökérkezdemények kialakulásához (kalluszosodásig, primordiumig) 12–21 °C körüli magasabb talphőmérsékletet biztosít",
-          "Főleg a nehezen gyökeresedő fajoknál alkalmazzák",
-          "Minél tovább tartjuk melegtalpon (akár hosszú, megnyúlt gyökerek megjelenéséig), annál könnyebben tárolható és ültethető",
-          "Közben a rügyeket alacsonyabb hőmérsékleten nyugalomban tartják"
+          "A talp 12–21 °C-os hőmérséklete segíti a kalluszosodást",
+          "Elsősorban nehezen gyökeresedő fajoknál alkalmazzák",
+          "A kezelés alatt a rügyeket hidegen, nyugalomban tartják",
+          "A megnyúlt gyökerek megjelenéséig kell rajta hagyni"
         ],
-        correct: [2],
-        explanation: "A melegtalp-kezelést csak kalluszosodásig / primordium-képződésig végezzük; ha túl sokáig marad melegtalpon, megindul a gyökeresedés, ami megnehezíti a tárolást és ültetéskor letörnek a gyökerek."
+        correct: [3],
+        explanation: "A melegtalp-kezelést csak kalluszosodásig / primordium-képződésig végezzük; ha túl sokáig marad rajta, megindul a gyökeresedés, ami megnehezíti a tárolást és ültetést."
       },
       {
         id: "s5q10",
         type: "single",
-        prompt: "Milyen talajhőmérsékletnél végezzük tavasszal a fás dugványok szabadföldi dugaszolását (iskolázását)?",
+        prompt: "Milyen hőmérsékleten tárolják a fás dugványokat hűtőtárolóban a tavaszi dugványozásig?",
         options: [
-          "0–2 °C",
-          "10–12 °C",
-          "25–28 °C",
-          "5 °C alatt"
+          "1–3 °C-on",
+          "6–8 °C-on",
+          "10–12 °C-on",
+          "-4–-2 °C-on"
         ],
-        correct: [1],
-        explanation: "Tavaszi szabadföldi dugványozásnál megvárjuk, amíg a talaj 10–12 °C-ra felmelegszik (a dugványokat addig hűtőben +1–3 °C-on vagy vermelőben tároljuk)."
+        correct: [0],
+        explanation: "A fás dugványokat hűtőtárolóban 1–3 °C-on (+2 °C körül) tárolják fóliában vagy ládában (fűrészpor/perlit); tavasszal 10–12 °C-os talajhőmérsékletnél dugványozzák ki őket."
       },
       {
         id: "s5q11",
         type: "single",
         prompt: "Melyik napszakban célszerű szedni a hajtásdugványnak való hajtásokat?",
         options: [
-          "Délután, a legnagyobb melegben",
-          "Kora hajnalban, amikor a legnagyobb a sejtek turgora (víztartalma)",
-          "Délben, hogy kissé hervadtak legyenek",
-          "Éjszakai fagyok után"
+          "Kora délután, a legerősebb napsütésben",
+          "Kora hajnalban, maximális turgor mellett",
+          "Délben, enyhén lankadt állapotban",
+          "Késő este, közvetlenül öntözés előtt"
         ],
         correct: [1],
-        explanation: "A vízhiányos hajtásdugványok rosszul gyökeresednek, ezért kora hajnalban, maximális turgorral szedjük őket. (Ezzel szemben a fás dugványokat dugványozás előtt kis mértékben érdemes szikkasztani, hogy több hormonoldatot vegyenek fel.)"
+        explanation: "A vízhiányos hajtásdugványok rosszul gyökeresednek, ezért kora hajnalban, legnagyobb turgorral szedik őket (a fás dugványt viszont dugványozás előtt kis mértékben érdemes szikkasztani)."
       },
       {
         id: "s5q12",
         type: "single",
-        prompt: "Melyik hajtásállapot az ideális a hajtásdugvány szedéséhez?",
+        prompt: "Milyen hajtásállapot ideális a hajtásdugvány szedéséhez?",
         options: [
-          "Teljesen lágyszárú, hajlításra összecsukló hajtás",
-          "Pattanva törik (magas víztartalmú), az alja pedig már enyhén fásodott",
+          "Teljesen lágyszárú, hajlításra puha hajtás",
           "Kétéves, teljesen megfásodott, lombtalan vessző",
-          "Csak virágrügyekkel borított termőnyárs"
+          "Pattanva törő, alapi részén már enyhén fásodott hajtás",
+          "Kizárólag virágrügyekkel borított rövid termőnyárs"
         ],
-        correct: [1],
-        explanation: "Az ideális hajtásdugvány-alapanyag pattanva törik (sok benne a víz), az alapi része pedig már elkezdte a fásodást."
+        correct: [2],
+        explanation: "Az ideális hajtásdugvány-alapanyag pattanva törik (sok benne a víz), míg az alapi része már elkezdte a fásodást."
       },
       {
         id: "s5q13",
         type: "multi",
-        prompt: "Mely időpont-növénycsoport párosítások helyesek a hajtásdugványok (leveles dugványok) szedésénél?",
+        prompt: "Mely szedési időpontok helyesek a leveles dugványoknál?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Lomblevelűek: május vége",
-          "Fenyőfélék: december közepe",
           "Lomblevelűek: január közepe",
-          "Örökzöldek: február eleje",
+          "Lomblevelűek: május vége",
+          "Örökzöldek: március eleje",
+          "Fenyőfélék: december közepe",
           "Fenyőfélék: augusztus eleje"
         ],
-        correct: [0, 1],
+        correct: [1, 3],
         explanation: "Dugványszedés ideje: május vége (lomblevelűek) – július közepe (örökzöldek) – december közepe (fenyők)."
       },
       {
         id: "s5q14",
         type: "single",
-        prompt: "Hol ejtjük általában a hajtásdugvány alsó metszlapját, és melyik nemzetség képez kivételt?",
+        prompt: "Hol ejtik általában a hajtásdugvány alsó metszlapját, és melyik nemzetség képez kivételt?",
         options: [
-          "A nódusz alatt; kivétel az internódiumban gyökeresedő Clematis",
-          "Mindig a két nódusz közepén; kivétel a Salix",
-          "Közvetlenül a csúcsrügy felett; kivétel a Thuja",
-          "A levélnyélen keresztül; kivétel a Prunus"
+          "A nódusz alatt; kivétel a Clematis",
+          "A nódusz felett; kivétel a Salix",
+          "Az internódium közepén; kivétel a Thuja",
+          "A csúcsrügy mellett; kivétel a Prunus"
         ],
         correct: [0],
-        explanation: "A hajtásdugvány alsó metszlapját általában közvetlenül a nódusz alatt ejtjük, kivéve az internódiumban gyökeresedő fajokat (pl. Clematis)."
+        explanation: "Az alsó metszlapot általában a nódusz alatt ejtjük, kivéve az internódiumban gyökeresedő fajokat (pl. Clematis)."
       },
       {
         id: "s5q15",
         type: "single",
-        prompt: "Miért NEM vált be a párolgásgátló anyagok (pl. Folicot, Vitamol) használata hajtásdugványozásnál?",
+        prompt: "Miért nem váltak be a párolgásgátló szerek (pl. Folicot, Vitamol) a hajtásdugványozásban?",
         options: [
-          "Mert feloldják a műanyag fóliát",
+          "Mert károsították a fóliasátor borítását",
+          "Mert elzárták a gyökérképződéshez kellő oxigént a talajban",
           "Mert befülledt alattuk a levél",
-          "Mert túlzottan felgyorsították a gyökeresedést",
-          "Mert kiszárították a tőzegközeget"
+          "Mert megakadályozták az auxin felszívódását"
         ],
-        correct: [1],
-        explanation: "A párolgásgátló bevonatok alatt befülledtek a hajtásdugványok levelei, így a gyakorlatban nem váltak be; helyettük ködpermetezést és árnyékolást alkalmazunk."
+        correct: [2],
+        explanation: "A párolgásgátló anyagok alatt befülledt a levél, ezért nem váltak be; helyettük ködpermetezést és árnyékolást alkalmaznak."
       },
       {
         id: "s5q16",
         type: "single",
-        prompt: "Milyen különbség van a homok és a tőzeg közeg között a hajtásdugványok gyökérzetére gyakorolt hatásban?",
+        prompt: "Milyen különbség van a homok és a tőzeg közeg között a hajtásdugvány gyökérzetére nézve?",
         options: [
-          "A homokban sűrű bojtos, a tőzegben merev, törékeny gyökérzet fejlődik",
-          "A homok olcsó, de merevebb, törékenyebb gyökérzetet ad; a tőzeg drágább, de sűrűn elágazódó, bojtos gyökérzetet eredményez",
-          "Egyik sem használható perlit nélkül",
-          "A tőzeg fertőző, a homok nem tart vizet"
+          "A homok bojtos gyökérzetet, a tőzeg merev gyökereket ad",
+          "A homok merevebb, törékenyebb, a tőzeg sűrű, bojtos gyökérzetet ad",
+          "A homok drágább és savasabb, a tőzeg olcsóbb és levegőtlenebb",
+          "Mindkettő teljesen azonos gyökérstruktúrát eredményez"
         ],
         correct: [1],
-        explanation: "A homok olcsó, de merevebb, törékenyebb gyökérzetet ad; a rostos tőzeg drágább, viszont sűrűn elágazódó, bojtos gyökérzetet eredményez (gyakran keverik őket perlittel)."
+        explanation: "A homok olcsó, de merevebb és törékenyebb gyökérzetet ad; a rostos tőzeg drágább, viszont sűrűn elágazódó, bojtos gyökérzetet eredményez."
       },
       {
         id: "s5q17",
         type: "single",
-        prompt: "Melyik a kakukktojás a gyakorlatban anatómiailag helyesen vagy hibásan használt elnevezések szempontjából?",
+        prompt: "Melyik a kakukktojás a fás növények szárdugványainak szakmailag helyes megnevezései között?",
         options: [
-          "Fás dugvány (helyes elnevezés fás növényeknél)",
-          "Hajtásdugvány (helyes elnevezés fás növényeknél)",
-          "Örökzöld dugvány (többéves, fásodott leveles szárrész)",
-          "Félfás dugvány (anatómiailag hibás, mert minden hajtásdugvány különböző mértékben fásodott)"
+          "Fás dugvány",
+          "Hajtásdugvány",
+          "Örökzöld dugvány",
+          "Félfás dugvány"
         ],
         correct: [3],
-        explanation: "A tananyag kiemeli, hogy fás növényeknél a 'zölddugvány' (lágyszárúakra való) és a 'félfás dugvány' anatómiailag hibás elnevezések."
+        explanation: "Fás növényeknél a 'zölddugvány' (lágyszárúaknál használatos) és a 'félfás dugvány' anatómiailag hibás megnevezés, mert a hajtásdugványok mind eltérő mértékben fásodottak."
       },
       {
         id: "s5q18",
         type: "single",
-        prompt: "Milyen hatása van az anyanövények etiolálásának (fényelvonásos fóliatakarás) a dugványok gyökeresedésére?",
+        prompt: "Milyen hatása van az anyanövény etiolálásának a dugványok gyökeresedésére?",
         options: [
-          "Csökkenti az auxin-érzékenységet és megvastagítja a szklerenchima gyűrűt",
-          "Növeli a szár auxin-érzékenységét és kedvezően módosítja az anatómiai szerkezetet",
-          "Megakadályozza a kalluszképződést",
-          "Csak a virágzást gyorsítja fel"
+          "Növeli a szár auxin-érzékenységét és kedvezőbb anatómiát ad",
+          "Megvastagítja a szklerenchima gyűrűt a szárrészben",
+          "Csökkenti a szénhidrát-raktározást a hajtás alapjában",
+          "Kizárólag a virágrügyek differenciálódását gyorsítja"
         ],
-        correct: [1],
-        explanation: "Az etiolálás kedvezően befolyásolja a szár anatómiai szerkezetét és növeli a szár auxin-érzékenységét, így nehezen gyökeresedő fajoknál is javítja az eredményt."
+        correct: [0],
+        explanation: "Az etiolálás (fényelvonásos takarás) javítja a szár anatómiai szerkezetét és növeli az auxin-érzékenységét, segítve a nehezen gyökeresedő fajokat."
       },
       {
         id: "s5q19",
@@ -249,27 +249,27 @@ window.FAISKOLA_TEST_SETS.push(
         prompt: "Mely két fás dugványtípus látható az alábbi rajzon?",
         diagram: "szakitott_kalapacsos",
         options: [
-          "Sima dugvány és gyökérdugvány",
-          "Szakított (talpas) és kalapácsos fás dugvány",
-          "Hajtásdugvány és levéldugvány",
-          "Angolnyelves és táskás dugvány"
+          "Sima és gyökérdugvány",
+          "Hajtás- és levéldugvány",
+          "Szakított és kalapácsos dugvány",
+          "Alapi és csúcsdugvány"
         ],
-        correct: [1],
-        explanation: "Az ábra a nehezen gyökeresedő fajoknál alkalmazott szakított (talpas) és kalapácsos fás dugványokat mutatja, amelyek alapi részén idősebb fás szövetrész is marad."
+        correct: [2],
+        explanation: "Az A) rajz a szakított (talpas), a B) rajz a kalapácsos fás dugványt mutatja, amelyeket nehezen gyökeresedő fajoknál alkalmaznak."
       },
       {
         id: "s5q20",
         type: "single",
-        prompt: "Mit ábrázol a következő technológiai rajz?",
+        prompt: "Melyik szaporítási művelet látható a következő ábrán?",
         diagram: "hajtasdugvany",
         options: [
-          "Fás dugvány téli tárolását",
-          "Hajtásdugvány előkészítését (alsó levelek eltávolítása, felső levelek kurtítása)",
-          "Koronába metszést az oltványiskolában",
-          "Szabadföldi szemzést"
+          "Fás dugvány vágása",
+          "Hajtásdugvány előkészítése",
+          "Koronába metszés",
+          "Szemre metszés"
         ],
         correct: [1],
-        explanation: "Hajtásdugványozásnál az alsó 2/3-ról eltávolítjuk a leveleket, a felső 2–5 levelet meghagyjuk, a túl hosszú leveleket pedig felére kurtítjuk a befülledés és túlzott párologtatás ellen."
+        explanation: "Az ábra a hajtásdugvány előkészítését mutatja: az alsó 2/3-ról eltávolítják a leveleket, a felső nagy leveleket pedig felére kurtítják."
       }
     ]
   },
@@ -288,15 +288,15 @@ window.FAISKOLA_TEST_SETS.push(
       {
         id: "s6q1",
         type: "single",
-        prompt: "Mi az alapvető technológiai különbség a bujtás és a dugványozás között?",
+        prompt: "Mi a legfontosabb különbség a bujtás és a dugványozás között?",
         options: [
           "A bujtás ivaros, a dugványozás ivartalan szaporítás",
-          "Dugványozásnál előbb leválasztjuk a részt az anyanövényről és utána gyökereztetjük, bujtásnál előbb meggyökereztetjük az anyanövényen és utána választjuk le",
-          "Bujtás csak üvegházban, dugványozás csak szabadföldön végezhető",
-          "Bujtásnál nem képződik klón, dugványozásnál igen"
+          "A bujtásnál előbb gyökereztetünk, majd utána választjuk le",
+          "A bujtás csak üvegházban, a dugványozás szabadföldön zajlik",
+          "A bujtás heterogén populációt, a dugványozás klónt eredményez"
         ],
         correct: [1],
-        explanation: "A döntő különbség a gyökeresedés és a leválasztás sorrendje: bujtásnál először gyökeret fejleszt a növény az anyanövénnyel kapcsolatban maradva, csak azután választjuk le."
+        explanation: "A döntő különbség a gyökeresedés és a leválasztás sorrendje: dugványozásnál előbb leválasztjuk és utána gyökereztetjük; bujtásnál előbb gyökeret fejleszt az anyanövényen, majd leválasztjuk."
       },
       {
         id: "s6q2",
@@ -305,169 +305,171 @@ window.FAISKOLA_TEST_SETS.push(
         hint: "Három jó válasz lehetséges",
         options: [
           "Feltöltéses bujtás",
-          "Vesszőfektetéses (sugaras / kínai) bujtás",
-          "Fejbujtás",
-          "Közönséges bujtás (porbujtás, hullámos bujtás)"
+          "Közönséges bujtás",
+          "Vesszőfektetéses bujtás",
+          "Porbujtás",
+          "Fejbujtás"
         ],
-        correct: [0, 1, 2],
-        explanation: "Azévi hajtások gyökereztetése: feltöltéses bujtás, vesszőfektetéses bujtás és fejbujtás. Az előző évi vessző gyökereztetése a közönséges (por-, hullámos) bujtás; a légbujtás mindkettőn alkalmazható."
+        correct: [0, 2, 4],
+        explanation: "Azévi hajtások gyökereztetése: feltöltéses bujtás, vesszőfektetéses bujtás és fejbujtás. Az előző évi vessző gyökereztetése a közönséges (por-, hullámos) bujtás."
       },
       {
         id: "s6q3",
         type: "single",
-        prompt: "Miért NEM szaporíthatók oltott növények feltöltéses bujtással?",
+        prompt: "Miért nem alkalmasak oltott növények feltöltéses bujtásra?",
         options: [
-          "Mert a bakhátban az alany hajt ki és sarjakat hoz, nem a nemes fajta",
-          "Mert az oltott fák egyáltalán nem képesek gyökeret fejleszteni",
-          "Mert a feltöltéses bujtás csak fenyőknél alkalmazható",
-          "Mert az oltványok túl vékonyak"
+          "Mert a visszavágott gyökérnyakból az alany sarjai törnek elő",
+          "Mert az oltott fák egyáltalán nem képesek járulékos gyökérképzésre",
+          "Mert a bakhátolás teljesen elzárja a levegőt a nemes koronától",
+          "Mert a feltöltéses bujtás kizárólag fenyőféléknél alkalmazható"
         ],
         correct: [0],
-        explanation: "Feltöltéses bujtásnál az anyanövényt tőkefejre vágják vissza a gyökérnyak közelében, így oltott növény esetén az alany sarjadna ki. Sajátgyökerű, bokorszerű anyanövényeknél (pl. klónalanyok) alkalmazzák."
+        explanation: "Feltöltéses bujtásnál tőkefejre vágják az anyanövényt, így oltott növény esetén az alany hozna sarjakat. Sajátgyökerű, bokorszerű anyanövényeknél (klónalanyoknál) alkalmazzák."
       },
       {
         id: "s6q4",
         type: "single",
-        prompt: "Mekkora bakhát borítja a növényt a feltöltéses bujtás harmadik évében, és mikor indul a gyökeresedés?",
+        prompt: "Mekkora bakhát fedi a növényt a feltöltéses bujtás 3. évében, és mikor zajlik a gyökeresedés?",
         options: [
-          "10–15 cm bakhát, gyökeresedés márciusban indul",
-          "55–60 cm bakhát (a hajtások alsó harmada föld alatt van), gyökeresedés szeptembertől november közepéig-végéig",
-          "100–120 cm bakhát, gyökeresedés januárban",
-          "Nincs bakhát, csak fekete fóliával takarják"
+          "15–20 cm bakhát, gyökeresedés március–május között",
+          "30–35 cm bakhát, gyökeresedés június–július között",
+          "55–60 cm bakhát, gyökeresedés szeptember–november között",
+          "90–100 cm bakhát, gyökeresedés december–február között"
         ],
-        correct: [1],
-        explanation: "Feltöltéses bujtásnál a harmadik évben 55–60 cm magas bakhát fedi a hajtások alsó harmadát, a gyökeresedés szeptembertől november közepéig-végéig zajlik, majd lombhullás után bontják le."
+        correct: [2],
+        explanation: "A 3. évben 55–60 cm-es bakhát takarja a hajtások alsó harmadát; a gyökeresedés szeptemberben indul és november közepéig-végéig tart."
       },
       {
         id: "s6q5",
         type: "single",
-        prompt: "Melyik bujtási módra igaz: 'Jó hozamot ad, mert minden nóduszon meg tud gyökeresedni, de nagy a hely- és kézimunka-igénye, kevésbé gépesíthető'?",
+        prompt: "Melyik bujtási módra jellemző a jó hozam, de nagy hely- és kézimunka-igény, kevésbé gépesíthető kivitel?",
         options: [
           "Feltöltéses bujtás",
-          "Vesszőfektetés (sugaras vagy kínai bujtás)",
+          "Közönséges bujtás",
           "Légbujtás",
-          "Fejbujtás"
+          "Vesszőfektetés"
         ],
-        correct: [1],
-        explanation: "Vesszőfektetésnél (sugaras/kínai bujtás) a hajlékony vesszőket sekély barázdába fektetik vízszintesen; jó a hozam, de nagy a hely- és kézimunkaigénye."
+        correct: [3],
+        explanation: "Vesszőfektetésnél (sugaras/kínai bujtás) a vízszintesen lefektetett vessző több nóduszán gyökeresedik: jó a hozam, de nagy a hely- és kézimunka-igénye."
       },
       {
         id: "s6q6",
         type: "single",
-        prompt: "Elsősorban mely gyümölcsfajok szaporítására használják a fejbujtást?",
+        prompt: "Elsősorban mely gyümölcsfajok szaporítására alkalmazzák a fejbujtást?",
         options: [
-          "Alma és körte",
-          "Szedrek és gyengén sarjadzó málnafajták",
-          "Dió és mandula",
-          "Szilva és kajszi"
+          "Alma- és birsalanyokhoz",
+          "Szedrekhez és gyengén sarjadzó málnához",
+          "Dió- és mandulafajtákhoz",
+          "Szilva- és kajszialanyokhoz"
         ],
         correct: [1],
-        explanation: "A fejbujtás a leívelő hajtásrendszerű szedrek és gyengén sarjadzó málnafajták jellemző szaporításmódja (a hajtáscsúcsot 10–15 cm mély árokba hajlítják és betakarják)."
+        explanation: "A fejbujtást leívelő hajtásrendszerű fajoknál – főleg szedreknél és gyengén sarjadzó málnafajtáknál – alkalmazzák (10–15 cm-es árokba hajlítva)."
       },
       {
         id: "s6q7",
         type: "single",
-        prompt: "Mi a közös élettani alapja a bujtásoknál alkalmazott gyökeresedést elősegítő mechanikai beavatkozásoknak (hajlítás, csavarás, gyűrűzés, drótozás, bemetszés)?",
+        prompt: "Mi a közös élettani hatása a bujtásnál végzett gyűrűzésnek, drótozásnak és csavarásnak?",
         options: [
-          "Elvágják a vízszállító farészt, hogy a hajtás elszáradjon",
-          "Akadályozzák a lefelé irányuló tápanyag- és hormonszállítást (háncsban), így azok felhalmozódva serkentik a gyökeresedést",
-          "Kizárólag a gyomok elnyomását szolgálják",
-          "Növelik a talaj pH-értékét"
+          "Fokozzák a farészben felfelé irányuló vízszállítást",
+          "Akadályozzák a tápanyag és hormonok lefelé szállítását",
+          "Megszüntetik a hajtáscsúcs auxintermelését",
+          "Gyorsítják a hajtások fásodását a tél előtt"
         ],
         correct: [1],
-        explanation: "A mechanikai akadályok (gyűrűzés, 1–2 mm drótozás, csavarás, bemetszés) gátolják a háncsban lefelé áramló asszimiláták és auxinok továbbjutását, így azok a kezelés felett felhalmozódva gyökeresedést indukálnak."
+        explanation: "A mechanikai akadályok gátolják a háncsban lefelé áramló asszimiláták és növekedési anyagok továbbjutását, így azok felhalmozódva serkentik a gyökérképződést."
       },
       {
         id: "s6q8",
         type: "multi",
-        prompt: "Mely állítások igazak a bujtásnál alkalmazott gyűrűzésre és bemetszésre?",
+        prompt: "Mely állítások igazak a bujtás gyökeresedését segítő eljárásokra?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Gyűrűzésnél a gyökérképződés helye alatt kb. 5 mm széles héjgyűrűt távolítanak el",
-          "Bemetszésnél a sebet kaviccsal vagy műanyag lappal kitámasztják, hogy ne forrjon össze",
-          "Feltöltéses bujtásnál a hajtáscsúcsok visszacsípése teljesen megállítja a gyökeresedést",
-          "Vegyszeres (hormonos) kezelést minden bujtásnál kötelezően alkalmaznak, mert a legolcsóbb"
+          "Gyűrűzésnél kb. 5 mm széles héjgyűrűt vágnak ki",
+          "Drótozáskor 8–10 mm vastag acélrudat használnak",
+          "Bemetszésnél a sebet kaviccsal vagy lappal kitámasztják",
+          "A nyári visszacsípés megakadályozza a gyökeresedést",
+          "A hormonos kezelés a legolcsóbb és leggyakoribb mód bujtásnál"
         ],
-        correct: [0, 1],
-        explanation: "Gyűrűzésnél 5 mm széles gyűrűt vágnak a héjból; bemetszésnél fél vastagságig bemetszik és kitámasztják. A nyári visszacsípés segíti a gyökeresedést, a vegyszeres kezelés viszont drága és ritkábban használt bujtásnál."
+        correct: [0, 2],
+        explanation: "Gyűrűzésnél 5 mm széles héjgyűrűt távolítanak el; drótozásnál 1–2 mm-es drótot használnak; bemetszésnél kitámasztják a sebet; a visszacsípés segít, a hormonos kezelés viszont drága."
       },
       {
         id: "s6q9",
         type: "single",
-        prompt: "Melyik állítás igaz a légbujtásra?",
+        prompt: "Melyik bujtási módra jellemző, hogy háncsgyűrűzés után nedves közeggel és fóliával borítják a szárat, és kb. 6 hét után leválasztható?",
         options: [
-          "A leggépesíthetőbb hazai alanycsemete-szaporítási mód",
-          "A száron háncsgyűrűzés után nedves közeggel és fóliával borítják; kb. 6 hét után leválasztható, főleg trópusi fajoknál (pl. Ficus, mangó, avokádó) elterjedt",
-          "Kizárólag lombtalan fás vesszők talaj alatti fektetése",
-          "Csak gabonafélékre alkalmazható"
+          "Porbujtás",
+          "Hullámos bujtás",
+          "Légbujtás",
+          "Fejbujtás"
         ],
-        correct: [1],
-        explanation: "Légbujtásnál lehántják egy helyen a háncsot, nedvességtartó közeggel és fóliával burkolják; kb. 6 hét múlva a bemetszés alatt levágható a gyökeres növény."
+        correct: [2],
+        explanation: "Légbujtásnál az ágon háncsgyűrűzést végeznek, nedves közeggel és fóliával takarják, és kb. 6 hét múlva a bemetszés alatt levágható (főleg trópusi fajoknál: Ficus, avokádó, mangó)."
       },
       {
         id: "s6q10",
         type: "single",
-        prompt: "Milyen talajon célszerű bujtvány-anyatelepet létesíteni, és mikor a telepítés optimális ideje?",
+        prompt: "Mikor vágják vissza a bujtvány-anyatelep telepített növényeit az erős gyökérnyak kialakításához?",
         options: [
-          "Kötött agyagtalajon, július közepén",
-          "Morzsalékos, laza szerkezetű, jó vízgazdálkodású humuszos homoktalajon, ősszel",
-          "Vízállásos, szikes talajon, télen",
-          "Sekély, köves talajon, nyár végén"
+          "Közvetlenül az őszi ültetés napján",
+          "Az első év nyarán, júliusban",
+          "A telepítést követő második év tavaszán",
+          "A harmadik év őszén, lombhullás után"
         ],
-        correct: [1],
-        explanation: "A bujtvány-anyatelep laza, morzsalékos, jó vízgazdálkodású humuszos homoktalajt igényel; telepítésének optimális ideje az ősz, majd a 2. év tavaszán visszavágják az erős gyökérnyak kialakításához."
+        correct: [2],
+        explanation: "A bujtvány-anyatelepet ősszel telepítik, az első évben fejlődött hajtásokat pedig a második év tavaszán vágják vissza, hogy a gyökérnyak megerősödjön és sok hajtást adjon."
       },
       {
         id: "s6q11",
         type: "order",
-        prompt: "Állítsa helyes sorrendbe az in vitro mikroszaporítás fő lépéseit (fent a kiinduló lépés):",
+        prompt: "Állítsa helyes sorrendbe az in vitro mikroszaporítás fő fázisait (fent a kiinduló lépés):",
         options: [
           ["Proliferáció", "Steril inokulum izolálása", "Primer kultúra", "Regeneráció", "Akklimatizáció"],
-          ["Steril inokulum izolálása", "Primer kultúra létrehozása", "Proliferáció (szubkulturálás)", "Regeneráció (organo-/embriogenezis)", "Akklimatizáció és edzés"],
-          ["Primer kultúra", "Regeneráció", "Proliferáció", "Steril inokulum izolálása", "Akklimatizáció"]
+          ["Steril inokulum izolálása", "Primer kultúra", "Proliferáció", "Regeneráció", "Akklimatizáció"],
+          ["Primer kultúra", "Steril inokulum izolálása", "Regeneráció", "Proliferáció", "Akklimatizáció"]
         ],
         correct: [1],
-        explanation: "Az in vitro szaporítás sorrendje: 1. Steril inokulum izolálása/explantálás, 2. Primer kultúra, 3. Proliferáció (szubkulturálás), 4. Regeneráció (organogenezis vagy szomatikus embriogenezis), 5. Akklimatizáció, 6. Edzés és felnevelés."
+        explanation: "Sorrend: 1. Steril inokulum izolálása/explantálása → 2. Primer kultúra → 3. Proliferáció (szubkulturálás) → 4. Regeneráció (organo-/embriogenezis) → 5. Akklimatizáció → 6. Edzés és felnevelés."
       },
       {
         id: "s6q12",
         type: "single",
-        prompt: "Mi történik a mikroszaporítás akklimatizációs szakaszában?",
+        prompt: "Mi történik a mikroszaporítás akklimatizációs fázisában?",
         options: [
-          "A szövetet steril lombikba helyezik",
-          "A növény áttér az autotróf táplálkozásra, működni kezdenek a gázcserenyílások, kialakul a párologtatás szabályozása és az önálló immunrendszer",
-          "A hajtásokat 65–75 °C-os viaszba mártják",
-          "Kallusz-szuszpenziót hoznak létre laboratóriumban"
+          "A merisztémát steril táptalajra helyezik",
+          "Kallusz- és sejtszuszpenziót szaporítanak fel",
+          "Áttérés autotróf táplálkozásra és önálló párologtatásra",
+          "A növényeket 65–75 °C-os oltóviaszba mártják"
         ],
-        correct: [1],
-        explanation: "Az akklimatizáció kritikus szakasz: az in vitro (heterotróf, steril, 100% párás) közegből kikerülő növény ekkor tér át autotróf táplálkozásra, szabályozott párologtatásra és önálló védekezésre."
+        correct: [2],
+        explanation: "Akklimatizáció során a steril lombikból kikerülő növény áttér az autotróf táplálkozásra, elindul a gázcserenyílások szabályozott működése és az önálló immunrendszer."
       },
       {
         id: "s6q13",
         type: "multi",
-        prompt: "Melyek a mikroszaporítás fő alkalmazási lehetőségei a faiskolában?",
+        prompt: "Mely célokra alkalmazzák sikeresen a mikroszaporítást a faiskolában?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Kevés értékes, vírusmentes anyanövény gyors felszaporítása anyatelepekhez",
+          "Kevés értékes, vírusmentes egyed gyors felszaporítása",
+          "A gyümölcsfa-oltványnevelés teljes kiváltása",
           "Génbanki fajtafenntartás és nehezen szaporítható fajták szaporítása",
-          "A hagyományos gyümölcsfa-oltványnevelés teljes kiváltása",
-          "Szabadföldi magvetés kiváltása olcsó erdei fafajoknál"
+          "Olcsó erdészeti magcsemete-termelés helyettesítése"
         ],
-        correct: [0, 1],
-        explanation: "A mikroszaporítás kiváló kevés értékes/vírusmentes egyed gyors felszaporítására, rejuvenalizációra, új alanyok piacra vitelére és génbanki fenntartásra, de az oltványnevelést nem helyettesíti."
+        correct: [0, 2],
+        explanation: "A mikroszaporítás kiváló kevés vírusmentes egyed felszaporítására, rejuvenalizációra, új alanyok piacra vitelére és génbanki célra, de az oltványnevelést nem váltja ki."
       },
       {
         id: "s6q14",
         type: "single",
-        prompt: "Melyik állítás NEM igaz a mikroszaporítás faiskolai használatának korlátaira?",
+        prompt: "Melyik állítás NEM igaz a mikroszaporítás faiskolai korlátaira?",
         options: [
-          "Az 'üvegesedés' elkerülésére a nyugalmi szakaszok szimulálása szükséges, ami növeli a költséget és időtartamot",
-          "A gyökérzet gyakran instabil lehet a sekély elhelyezkedés miatt",
-          "Teljes mértékben helyettesíti a szabadföldi szemzést és oltást minden gyümölcsfajnál",
-          "A szabadföldi kiültetés optimális időszaka rövid, ezért a felszaporítást pontosan időzíteni kell"
+          "Az üvegesedés elkerüléséhez nyugalmi szakaszok szimulálása kell",
+          "Az alanycsemeték gyökérzete sekély és instabil lehet",
+          "A szaporítási fokozat és fajtaazonosság stabilitása kérdéses lehet",
+          "A szabadföldi oltványnevelést minden gyümölcsfajnál kiváltja"
         ],
-        correct: [2],
-        explanation: "A mikroszaporítás autovegetatív módon szaporított alanyok és nemesek előállítására alkalmas – az oltványnevelést (szemzés, oltás) nem helyettesítheti."
+        correct: [3],
+        explanation: "A mikroszaporítás autovegetatív alanyok és nemesek előállítására használható, a többkomponensű oltványnevelést nem helyettesíti."
       },
       {
         id: "s6q15",
@@ -475,53 +477,53 @@ window.FAISKOLA_TEST_SETS.push(
         prompt: "Mely két bogyós gyümölcsfaj szaporításában terjedt el különösen a mikroszaporítás?",
         options: [
           "Szamóca és szeder",
-          "Dió és mandula",
-          "Vadkörte és birs",
-          "Kajszi és szilva"
+          "Ribiszke és köszméte",
+          "Füge és kivi",
+          "Áfonya és bodza"
         ],
         correct: [0],
-        explanation: "A bogyósok közül különösen a szamóca és a szeder vírusmentes anyatelepeinek gyors létrehozásában terjedt el a mikroszaporítás."
+        explanation: "A 10. tétel kiemeli, hogy a szamóca és a szeder szaporításában terjedt el kiemelten a mikroszaporítás (vírusmentes anyatelepek létrehozásához)."
       },
       {
         id: "s6q16",
         type: "single",
-        prompt: "Melyik a kakukktojás a bujtásmódok közül?",
+        prompt: "Melyik a kakukktojás a bujtásmódok között?",
         options: [
           "Feltöltéses bujtás",
-          "Vesszőfektetés (kínai bujtás)",
+          "Vesszőfektetés",
+          "Táskás lapozás",
           "Fejbujtás",
-          "Légbujtás",
-          "Táskás lapozás"
+          "Légbujtás"
         ],
-        correct: [4],
-        explanation: "A táskás lapozás oltásmód (xenovegetatív), míg a többi mind bujtásmód (autovegetatív)."
+        correct: [2],
+        explanation: "A táskás lapozás oltásmód (xenovegetatív), míg a többi négy autovegetatív bujtásmód."
       },
       {
         id: "s6q17",
         type: "single",
-        prompt: "Milyen jelenség fordulhat elő a mikroszaporított alanycsemetéknél a túlzott rejuvenalizáció mellékhatásaként?",
+        prompt: "Milyen mellékhatás jelentkezhet a mikroszaporított alanycsemetéknél a rejuvenalizáció miatt?",
         options: [
           "Erős sarjadzás az alanycsemetéknél",
-          "Azonnali virágzás már a lombikban",
-          "A növény teljes fásodása 1 hét alatt",
-          "Mély karógyökérzet kialakulása"
+          "Azonnali virágzás még a lombikban",
+          "Extrém mély karógyökér kialakulása",
+          "A rügyek teljes terméketlenné válása"
         ],
         correct: [0],
-        explanation: "A mikroszaporítás korlátai között szerepel a juvenilizálódás okozta erős sarjadzási hajlam az alanycsemetéknél, valamint a sekélyebb, instabilabb gyökérzet."
+        explanation: "A mikroszaporítás faiskolai korlátai közé tartozik a rejuvenalizáció miatti erős sarjadzás és a sekélyebb, instabilabb gyökérzet."
       },
       {
         id: "s6q18",
         type: "single",
-        prompt: "Melyik bujtási módot ábrázolja az alábbi rajz?",
+        prompt: "Melyik bujtási módot ábrázolja a rajz?",
         diagram: "feltolteses_bujtas",
         options: [
-          "Közönséges bujtás",
           "Feltöltéses bujtás",
+          "Közönséges bujtás",
           "Fejbujtás",
           "Légbujtás"
         ],
-        correct: [1],
-        explanation: "Az ábra a feltöltéses bujtást mutatja: a tőkefejre visszavágott anyatő hajtásait fokozatosan 55–60 cm-es bakháttal töltik fel, amiben járulékos gyökereket nevelnek."
+        correct: [0],
+        explanation: "Az ábra a feltöltéses bujtást mutatja: a tőkefejre vágott anyatő hajtásait bakháttal töltik fel, így a hajtások alapi része meggyökeresedik."
       },
       {
         id: "s6q19",
@@ -529,27 +531,27 @@ window.FAISKOLA_TEST_SETS.push(
         prompt: "Melyik szaporítási eljárás látható az ábrán?",
         diagram: "vesszofektetes",
         options: [
-          "Vesszőfektetés (sugaras / kínai bujtás)",
           "Feltöltéses bujtás",
           "Fás dugványozás",
-          "Hajtásdugványozás"
+          "Vesszőfektetéses bujtás",
+          "Fejbujtás"
         ],
-        correct: [0],
-        explanation: "A rajz a vesszőfektetést mutatja, ahol a vízszintesen barázdába fektetett vessző több nóduszán egyszerre fejlődnek gyökeres hajtások."
+        correct: [2],
+        explanation: "A rajz a vesszőfektetéses (sugaras/kínai) bujtást mutatja, ahol a vízszintesen lefektetett vessző minden nóduszán hajtás és gyökér képződik."
       },
       {
         id: "s6q20",
         type: "single",
-        prompt: "Melyik különleges bujtási mód ismerhető fel az alábbi rajzon?",
+        prompt: "Melyik bujtási mód ismerhető fel az alábbi rajzon?",
         diagram: "legbujtas",
         options: [
           "Fejbujtás",
           "Közönséges bujtás",
-          "Légbujtás",
-          "Feltöltéses bujtás"
+          "Feltöltéses bujtás",
+          "Légbujtás"
         ],
-        correct: [2],
-        explanation: "A rajz a légbujtást ábrázolja: az ágon háncsgyűrűzés után nedves közeggel és fóliával borított zónában képződnek a gyökerek."
+        correct: [3],
+        explanation: "A rajz a légbujtást ábrázolja: a száron kialakított gyűrűzés körül nedves közeggel és fóliával burkolt zónában indul meg a gyökeresedés."
       }
     ]
   },
@@ -568,221 +570,223 @@ window.FAISKOLA_TEST_SETS.push(
       {
         id: "s7q1",
         type: "single",
-        prompt: "Melyik fogalom jelentése: 'Három vagy több komponensű oltvány létrehozása (gyökéralany + közbeoltott komponens + nemes fajta)'?",
-        options: ["Áthidalás", "Közbeoltás", "Kézbenoltás", "Ablaktálás"],
-        correct: [1],
-        explanation: "A közbeoltás három vagy több komponensből álló oltvány (gyökéralany + közbeoltott alany/fajta + nemes), amely pl. lokalizált inkompatibilitás (körte–birs) áthidalására vagy törpítésre is alkalmas."
+        prompt: "Melyik fogalom jelöli a három vagy több komponensű oltványok létrehozását?",
+        options: ["Áthidalás", "Ablaktálás", "Kézbenoltás", "Közbeoltás"],
+        correct: [3],
+        explanation: "A közbeoltás három vagy több komponensű (gyökéralany + közbeoltott komponens + nemes) oltvány létrehozása."
       },
       {
         id: "s7q2",
         type: "single",
-        prompt: "Mi a 'dajkagyökér' szerepe a gyökérbe oltásnál?",
+        prompt: "Mi jellemző a 'dajkagyökérre' gyökérbe oltás esetén?",
         options: [
           "A fa élete végéig ellátja a nemest tápanyaggal",
-          "Csak kalluszkapcsolat jön létre vele; addig tartja életben a nemest, amíg az saját gyökeret nem fejleszt, majd elsorvad",
-          "Kizárólag vírusok kimutatására használt indikátorgyökér",
-          "A törzs héjkérgének sérülését hidalja át"
+          "Addig táplálja a nemest, míg az saját gyökeret növeszt",
+          "Kizárólag a törzs héjkérgének rágcsálókár-pótlására szolgál",
+          "Vírusok kimutatására használt érzékeny indikátorgyökér"
         ],
         correct: [1],
-        explanation: "Gyökérbe oltásnál dajkagyökérként az alanygyökér csak átmeneti kalluszkapcsolattal tartja életben a nemest addig, amíg a nemes saját gyökeret fejleszt, majd a dajkagyökér elsorvad."
+        explanation: "Gyökérbe oltáskor csak kalluszkapcsolat jön létre; a dajkagyökér addig tartja életben a nemest, amíg az saját gyökeret fejleszt, majd elsorvad."
       },
       {
         id: "s7q3",
         type: "order",
         prompt: "Állítsa helyes biológiai sorrendbe az oltás összeforrásának fő szakaszait (fent az 1. lépés):",
         options: [
-          ["Sebzés és összeillesztés", "Kambiumgyűrű záródása", "Sebzáró kallusz képződése", "Kalluszhidak kialakulása", "Edénynyalábok differenciálódása"],
-          ["Sebzés és összeillesztés", "Sebzáró kallusz képződése", "Kalluszhidak kialakulása", "Kambiumgyűrű záródása", "Edénynyalábok differenciálódása"],
-          ["Sebzáró kallusz képződése", "Sebzés és összeillesztés", "Edénynyalábok differenciálódása", "Kalluszhidak kialakulása", "Kambiumgyűrű záródása"]
+          ["Sebzés és összeillesztés", "Kambiumgyűrű záródása", "Sebzáró kallusz", "Kalluszhidak", "Edénynyaláb-differenciálódás"],
+          ["Sebzáró kallusz", "Sebzés és összeillesztés", "Kalluszhidak", "Edénynyaláb-differenciálódás", "Kambiumgyűrű záródása"],
+          ["Sebzés és összeillesztés", "Sebzáró kallusz", "Kalluszhidak", "Kambiumgyűrű záródása", "Edénynyaláb-differenciálódás"]
         ],
-        correct: [1],
-        explanation: "Az összeforrás 6 szakasza: 1. Sebzés és összeillesztés, 2. Sebzáró kallusz képződése (3–5 napon belül), 3. Kalluszhidak, 4. Kambiumgyűrű záródása, 5. Edénynyalábok differenciálódása (teljes anyagcsere-kapcsolat), 6. Továbbfejlődés a fa élete végéig."
+        correct: [2],
+        explanation: "Sorrend: 1. Sebzés és összeillesztés → 2. Sebzáró kallusz (3–5 napon belül) → 3. Kalluszhidak → 4. Kambiumgyűrű záródása → 5. Edénynyalábok differenciálódása → 6. Folyamatos továbbfejlődés."
       },
       {
         id: "s7q4",
         type: "single",
-        prompt: "Melyik állítás NEM igaz az oltás összeforrását és kalluszképződését befolyásoló tényezőkre?",
+        prompt: "Melyik állítás NEM igaz a kalluszképződést és összeforrást befolyásoló tényezőkre?",
         options: [
-          "A kalluszképződés fajfüggően 13–32 °C közötti hőmérsékleten zajlik",
-          "Az auxin és a citokinin pozitívan hat, a gibberellin viszont gátló lehet",
-          "A kalluszképződéshez nincs szükség oxigénre, ezért a teljesen légmentes, szoros kötözés a legjobb téli kézbenoltásnál",
-          "Az oltvány összeforradása a növény élete végéig tartó folyamat"
+          "A kalluszképződés fajfüggően 13–32 °C között zajlik",
+          "Az auxin és a citokinin pozitívan hat a kalluszosodásra",
+          "A légmentes, oxigént kizáró kötözés gyorsítja a kalluszosodást",
+          "Az oltvány összeforradása a fa élete végéig tartó folyamat"
         ],
         correct: [2],
-        explanation: "A kalluszképződés intenzív sejtosztódás, amely oxigént igényel! Téli kézbenoltásnál a levegőt kizáró szoros kötözés oxigénhiányt okozhat."
+        explanation: "A kalluszképződéshez oxigén szükséges; téli kézbenoltásnál a levegőt kizáró kötözés oxigénhiányt okozhat."
       },
       {
         id: "s7q5",
         type: "single",
-        prompt: "Melyik oltásmódot alkalmazzuk, ha az alany és az oltócsap átmérője AZONOS vagy közel azonos?",
+        prompt: "Melyik oltásmód alkalmazható azonos vagy közel azonos átmérőjű alany és oltócsap esetén?",
         options: [
-          "Párosítás (közönséges, angolnyelves vagy gépi)",
+          "Párosítás",
           "Héj alá oltás",
-          "Táskás lapozás",
-          "Hasítékoltás"
+          "Hasítékoltás",
+          "Táskás lapozás"
         ],
         correct: [0],
-        explanation: "A párosítások (közönséges, angolnyelves, gépi lamellás/omega/csapos) azonos vagy közel azonos vastagságú alany és oltóvessző esetén használhatók, akkor is, ha az alany nem adja a héját."
+        explanation: "Azonos vagy közel azonos vastagságú alany és oltóvessző esetén párosítást (közönséges, angolnyelves vagy gépi) végzünk."
       },
       {
         id: "s7q6",
         type: "single",
-        prompt: "Mikor alkalmazzuk a táskás lapozást?",
+        prompt: "Milyen vastagsági viszony mellett alkalmazzák a táskás lapozást?",
         options: [
-          "Ha az alany és az oltócsap pontosan ugyanolyan vastag",
-          "Ha az alany kb. 1,5–2-szer (legfeljebb 3–4-szer) vastagabb az oltócsapnál, és akkor is használható, amikor az alany nem adja a héját",
-          "Kizárólag nyári zöldoltáskor, amikor az alany bőven adja a héját",
-          "Csak 20 éves fák vastag vázágainak átoltásához"
+          "Az alany vékonyabb, mint a nemes oltócsap",
+          "Az alany és a nemes átmérője pontosan megegyezik",
+          "Az alany 1,5–2-szer vastagabb az oltócsapnál",
+          "Az alany legalább 8–10-szer vastagabb a nemesnél"
         ],
-        correct: [1],
-        explanation: "A lapozások (pl. táskás lapozás) akkor használatosak, amikor az alany 1,5–2-szer (de max. 3–4-szer) vastagabb az oltócsapnál, és nem feltétel, hogy az alany adja a héját."
+        correct: [2],
+        explanation: "Lapozásoknál (pl. táskás lapozás) az alany jellemzően 1,5–2-szer (de legfeljebb 3–4-szer) vastagabb az oltócsapnál, és akkor is alkalmazható, amikor az alany nem adja a héját."
       },
       {
         id: "s7q7",
         type: "single",
-        prompt: "Mi a héj alá oltás alapvető előfeltétele?",
+        prompt: "Mi a héj alá oltás alapvető élettani előfeltétele?",
         options: [
-          "Az alany mélynyugalomban legyen télen",
-          "A nedvkeringés már megindult legyen és az alany adja a héját, az alany pedig vastagabb legyen az oltócsapnál",
-          "Az alany vékonyabb legyen az oltócsapnál",
-          "Csak asztali oltógéppel végezhető"
+          "Az alany teljes téli mélynyugalmi állapota",
+          "A nedvkeringés megindulása (héj elválása)",
+          "A nemes csap azonos vastagsága az alannyal",
+          "Kizárólag kora őszi, lombhullás előtti időpont"
         ],
         correct: [1],
-        explanation: "A héj alá oltásnál az oltócsapot a háncsszövet alá csúsztatjuk, ezért megindult nedvkeringésre van szükség (az alany adja a héját), és az alany vastagabb az oltócsapnál."
+        explanation: "Héj alá oltásnál az oltócsapot a háncsszövet alá csúsztatjuk, ezért megindult nedvkeringésre (a héj elválására) van szükség."
       },
       {
         id: "s7q8",
         type: "multi",
-        prompt: "Mely oltásmódok tartoznak az ÉKOLTÁSOK csoportjába (idősebb gyümölcsfák, szőlőtőkék átoltása)?",
+        prompt: "Mely oltásmódok tartoznak az ÉKOLTÁSOK csoportjába?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Hasítékoltás (és javított hasítékoltás)",
-          "Kecskeláb-ékezés",
           "Angolnyelves párosítás",
-          "Chip-szemzés",
-          "Ablaktálás"
+          "Hasítékoltás",
+          "Ablaktálás",
+          "Kecskeláb-ékezés",
+          "Chip-szemzés"
         ],
-        correct: [0, 1],
-        explanation: "Az ékoltások közé tartozik a hasítékoltás, javított hasítékoltás, oldalékezés és a kecskeláb-ékezés."
+        correct: [1, 3],
+        explanation: "Az ékoltások közé tartozik a hasítékoltás, javított hasítékoltás, oldalékezés és a kecskeláb-ékezés (főleg idősebb fák, szőlőtőkék átoltásánál)."
       },
       {
         id: "s7q9",
         type: "single",
-        prompt: "Melyik időpont-oltásmód párosítás HIBÁS az időpont alapú csoportosítás szerint?",
+        prompt: "Melyik időpont–oltásmód párosítás HIBÁS?",
         options: [
-          "Téli kézbenoltások: január–február",
+          "Téli kézbenoltás: január–február",
           "Hajtószemzés: május–június",
           "Alvószemzés: július–szeptember",
-          "Zöldoltások: december–január"
+          "Zöldoltás: október–november"
         ],
         correct: [3],
-        explanation: "A zöldoltásokat júniusban végzik! (Tavaszi oltások: Gyümölcsoltó Boldogasszony napjától virágzásig; hajtószemzés: május–június; zöldoltás: június; alvószemzés: július–szeptember; téli kézbenoltás: január–február.)"
+        explanation: "A zöldoltást júniusban végzik! (Tavaszi oltás: Gyümölcsoltó Boldogasszonytól virágzásig; hajtószemzés: V–VI.; zöldoltás: VI.; alvószemzés: VII–IX.; téli kézbenoltás: I–II.)"
       },
       {
         id: "s7q10",
         type: "multi",
-        prompt: "Mely kategóriák szerepelnek az oltógépek késkiképzés és -vezetés szerinti rendszerezésében?",
+        prompt: "Mely késtípusok szerepelnek az oltógépek késkiképzés szerinti felosztásában?",
         hint: "Három jó válasz lehetséges",
         options: [
-          "Kivágókések (egy menetben vágják ki a profilt)",
-          "Szánrendszerű kések (több menetben készítik a metszlapot)",
-          "Forgókések (marókések vagy marótárcsák)",
-          "Lézeres fúrókések"
+          "Kivágókések",
+          "Hővágó kések",
+          "Szánrendszerű kések",
+          "Ultrahangos kések",
+          "Forgókések (marótárcsák)"
         ],
-        correct: [0, 1, 2],
-        explanation: "Az oltógépek a kés kiképzése és vezetése szerint lehetnek kivágókésesek, szánrendszerűek és forgókésesek (marókések/marótárcsák)."
+        correct: [0, 2, 4],
+        explanation: "Az oltógépek a kés kiképzése és vezetése szerint kivágókéses, szánrendszerű és forgókéses (marókéses/marótárcsás) típusúak."
       },
       {
         id: "s7q11",
         type: "single",
-        prompt: "Mi a különbség a lokalizált és a transzlokált oltási inkompatibilitás között?",
+        prompt: "Miben különbözik a lokalizált oltási inkompatibilitás a transzlokálttól?",
         options: [
-          "A lokalizált inkompatibilitás közbeoltással megszüntethető (pl. körte–birs), míg a transzlokált közbeoltással sem oldható fel",
-          "A transzlokált közbeoltással megszüntethető, a lokalizált nem",
-          "A lokalizált csak vírusok miatt alakul ki",
-          "Nincs gyakorlati különbség közöttük"
+          "A lokalizált közbeoltással feloldható, a transzlokált nem",
+          "A transzlokált közbeoltással feloldható, a lokalizált nem",
+          "A lokalizált csak vírusok miatt jön létre",
+          "A transzlokált csak idősebb fák átoltásakor fordul elő"
         ],
         correct: [0],
-        explanation: "Lokalizált inkompatibilitásnál csak a két szomszédos komponens közvetlen érintkezése okoz zavart, így kompatibilis közbeoltással (pl. körte–birs között) áthidalható; transzlokáltnál a gátló hatás áthelyeződik, nem oldható fel közbeoltással."
+        explanation: "A lokalizált inkompatibilitás (pl. bizonyos körtefajták birsen) kompatibilis közbeoltással megszüntethető; a transzlokált inkompatibilitás közbeoltással sem oldható fel."
       },
       {
         id: "s7q12",
         type: "multi",
-        prompt: "Melyek az oltási inkompatibilitás jellemző tünetei a faiskolában és a gyümölcsösben?",
+        prompt: "Melyek az oltási inkompatibilitás tipikus tünetei?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Sima törési felület az oltási helyen idősebb fáknál (edénynyaláb-differenciálódási zavar)",
-          "Korai lombszíneződés, korai lombhullás és sínylődő, rövid életű fa",
-          "Rendkívül erős, egyenletes összeforrás és kiugró terméshozam",
-          "Kizárólag a levelek ezüstös foltossága"
+          "Sima törési felület az oltási helyen",
+          "Kiemelkedően gyors korona-kialakulás",
+          "Korai lombszíneződés és korai lombhullás",
+          "Erős, sima kambium-összeforrás",
+          "Fokozott fagyállóság az első télen"
         ],
-        correct: [0, 1],
-        explanation: "Inkompatibilitásra utal a rossz eredés, az oltási helyen lévő sima törési felület, az eltérő növekedési erély és vegetációs ritmus, a korai lombszíneződés/lombhullás és a fa pusztulása."
+        correct: [0, 2],
+        explanation: "Inkompatibilitásra utal a rossz eredés, az oltási helyen jelentkező sima törési felület, az eltérő vegetációs ritmus, a korai lombszíneződés/lombhullás és a fa pusztulása."
       },
       {
         id: "s7q13",
         type: "single",
-        prompt: "Milyen tipikus tünetet okoz a vírusok indukálta oltási inkompatibilitás?",
+        prompt: "Mi a jellegzetes tünete a vírusok által indukált oltási inkompatibilitásnak?",
         options: [
-          "Az oltási hely befűződése és léziók a xilémben, amelyek akadályozzák a nedváramlást",
-          "A nemes csap megduzzadása és dupla termésképzés",
-          "A gyökérzet extrém mélyre hatolása",
-          "A levelek megvastagodása télire"
+          "A nemes csap megduzzadása és dupla hajtáshossz",
+          "Az oltási hely befűződése és léziók a xilémben",
+          "A gyökérnyak extrém gyors vastagodása",
+          "A levelek megvastagodása és ezüstös színeződése"
         ],
-        correct: [0],
-        explanation: "Vírusok (illetve mikoplazmák) okozta inkompatibilitásnál jellegzetes az oltási hely befűződése és a farész (xilém) léziói, amelyek gátolják a nedvkeringést."
+        correct: [1],
+        explanation: "Vírusok (ill. mikoplazmák) indukálta inkompatibilitásnál az oltási hely befűződése és a farész (xilém) léziói akadályozzák a nedváramlást."
       },
       {
         id: "s7q14",
         type: "single",
-        prompt: "Mire utal a mechanikai inkompatibilitás?",
+        prompt: "Mire utal a mechanikai inkompatibilitás kifejezés?",
         options: [
-          "Az oltókés életlensége miatti pontatlan vágásra",
-          "Arra, hogy a szöveti differenciálódási zavarok miatt az oltási komponensek mechanikai hatásra (pl. szél) szétválnak",
-          "Az oltógép meghibásodására",
-          "A kötözőszalag túl korai elszakadására"
+          "Az életlen oltókés miatti pontatlan vágási felületre",
+          "Az oltógép szánrendszerének hibás beállítására",
+          "A kötözőszalag túl korai elszakadására szeles időben",
+          "Szöveti differenciálódási zavar miatti szétválásra"
         ],
-        correct: [1],
-        explanation: "Mechanikai inkompatibilitásnál az edénynyalábok és szövetek hibás differenciálódása miatt a kapcsolat gyenge marad, és a komponensek mechanikai terhelésre (gyakran sima felülettel) szétválnak."
+        correct: [3],
+        explanation: "Mechanikai inkompatibilitásnál a szöveti differenciálódás zavara miatt a komponensek mechanikai hatásra (gyakran sima felülettel) szétválnak."
       },
       {
         id: "s7q15",
         type: "single",
         prompt: "Melyik a kakukktojás az oltás kertészeti céljai között?",
         options: [
-          "Meglévő ültetvény fajtájának megváltoztatása (átoltás)",
-          "Sérült törzs- vagy héjkéreg-részek pótlása (áthidalás)",
-          "Magoncok reproduktív érésének gyorsítása nemesítésben",
-          "Genetikailag heterogén magoncpopuláció létrehozása"
+          "Meglévő ültetvény fajtájának átoltása",
+          "Sérült héjkéreg pótlása áthidalással",
+          "Magoncok termőre fordulásának gyorsítása",
+          "Genetikailag heterogén populáció előállítása"
         ],
         correct: [3],
-        explanation: "Az oltás célja többek között a szaporítás, előnyös tulajdonságok kombinálása, különleges koronaalakok, átoltás, áthidalás, maturáció gyorsítása és vírustesztelés – de nem változtatja meg a komponensek genomját és nem hoz létre heterogén magoncpopulációt."
+        explanation: "Az oltás céljai: szaporítás, tulajdonságok kombinálása, különleges koronaalakok, átoltás, áthidalás, maturáció gyorsítása és vírustesztelés – de nem változtatja meg a genomot."
       },
       {
         id: "s7q16",
         type: "single",
-        prompt: "Miért érdemes párosításnál a metszlapot egy rügy közelében elkészíteni?",
+        prompt: "Miért érdemes párosításnál a metszlapot egy rügy közelében kialakítani?",
         options: [
-          "Mert a rügy aktivitása (hormontermelése) serkenti az összeforrást",
-          "Mert a rügy megakadályozza a kötözőszalag elcsúszását",
-          "Mert a rügy közelében nincs kambium",
-          "Csak esztétikai okokból"
+          "Mert a rügy aktivitása serkenti az összeforrást",
+          "Mert a rügy megakadályozza a szalag lecsúszását",
+          "Mert a rügy közelében vékonyabb a héjkéreg",
+          "Mert a rügy csökkenti a kallusz oxigénigényét"
         ],
         correct: [0],
-        explanation: "A rügy aktivitása és hormontermelése serkenti a sejtosztódást, a kalluszképződést és az edénynyalábok differenciálódását, ezáltal gyorsítja az összeforrást."
+        explanation: "A rügy élettani aktivitása és hormontermelése serkenti a sejtosztódást és gyorsítja az oltási komponensek összeforrását."
       },
       {
         id: "s7q17",
         type: "single",
-        prompt: "Melyik oltási módszer tartozik a héj alá oltások közé egyetlen rüggyel?",
+        prompt: "Melyik szemzési mód tekinthető egyrügyes héj alá oltásnak?",
         options: [
-          "T-szemzés",
           "Chip-szemzés",
-          "Angolnyelves párosítás",
-          "Kecskeláb-ékezés"
+          "T-szemzés",
+          "Táskás lapozás",
+          "Zárt sípolás"
         ],
-        correct: [0],
-        explanation: "A T-szemzés tulajdonképpen egyrügyes héj alá oltás (megindult nedvkeringés kell hozzá), míg a chip-szemzés egyrügyes táskás lapozás."
+        correct: [1],
+        explanation: "A T-szemzés egyrügyes héj alá oltás (megindult nedvkeringés kell hozzá), míg a chip-szemzés egyrügyes táskás lapozás."
       },
       {
         id: "s7q18",
@@ -791,26 +795,26 @@ window.FAISKOLA_TEST_SETS.push(
         diagram: "angolnyelves_parositas",
         options: [
           "Táskás lapozás",
-          "Angolnyelves párosítás",
           "Héj alá oltás",
+          "Angolnyelves párosítás",
           "Chip-szemzés"
         ],
-        correct: [1],
-        explanation: "Az ábra az angolnyelves párosítást mutatja: azonos átmérőjű alany és nemes ferde metszlapján egy-egy nyelves bevágást ejtenek, ami stabil illesztést és nagy érintkezési felületet ad."
+        correct: [2],
+        explanation: "Az ábra az angolnyelves párosítást mutatja: azonos vastagságú alany és nemes ferde metszlapján egy-egy nyelves bevágással stabil illesztést képeznek."
       },
       {
         id: "s7q19",
         type: "single",
-        prompt: "Melyik oltásmód ismerhető fel ezen a sematikus ábrán?",
+        prompt: "Melyik oltásmód ismerhető fel ezen a sémán?",
         diagram: "taskas_lapozas",
         options: [
-          "Angolnyelves párosítás",
           "Táskás lapozás",
+          "Angolnyelves párosítás",
           "T-szemzés",
-          "Közönséges bujtás"
+          "Héj alá oltás"
         ],
-        correct: [1],
-        explanation: "A rajz a táskás lapozást mutatja: az alany 1,5–2-szer vastagabb az oltócsapnál, amelyet az alany oldalán kialakított lapos metszlapba és alsó táskába illesztenek."
+        correct: [0],
+        explanation: "A rajz a táskás lapozást mutatja: az alany vastagabb az oltócsapnál, amelyet az alany oldalán kialakított lapos metszlapba és táskába illesztenek."
       },
       {
         id: "s7q20",
@@ -818,13 +822,13 @@ window.FAISKOLA_TEST_SETS.push(
         prompt: "Melyik oltási eljárást ábrázolja a következő séma?",
         diagram: "hej_ala_oltas",
         options: [
-          "Héj alá oltás",
           "Chip-szemzés",
+          "Héj alá oltás",
           "Angolnyelves párosítás",
-          "Szakított dugványozás"
+          "Táskás lapozás"
         ],
-        correct: [0],
-        explanation: "Az ábra a héj alá oltást mutatja: a vastagabb, héját adó alany felnyitott háncsszövete alá csúsztatják az egyoldali metszlappal ellátott oltócsapot."
+        correct: [1],
+        explanation: "Az ábra a héj alá oltást mutatja: a vastagabb, héját adó alany felnyitott háncsszövete alá csúsztatják az oltócsapot."
       }
     ]
   },
@@ -843,234 +847,235 @@ window.FAISKOLA_TEST_SETS.push(
       {
         id: "s8q1",
         type: "single",
-        prompt: "Melyik irányba célszerű elhelyezni a nemes szemet nyári alvószemzéskor az uralkodó szélirányhoz képest?",
+        prompt: "Hová célszerű helyezni a nemes szemet nyári alvószemzéskor az uralkodó szélirányhoz képest?",
         options: [
-          "Az uralkodó széliránnyal szembe (ahonnan a szél fúj), mert így a szél ráfeszíti a hajtást az alanyra és nem szakítja le",
-          "A szélárnyékos oldalra, hogy ne feszítse a szél",
-          "Mindig pontosan észak felé, széliránytól függetlenül",
-          "A szélirány nem számít a szemzésnél"
+          "A szélirány felőli oldalra, mert a szél ráfeszíti az alanyra",
+          "A szélárnyékos oldalra, hogy ne érje közvetlen légáramlat",
+          "Mindig pontosan északi irányba, a tűző nap elkerülésére",
+          "A szélirányra merőleges oldalra, a jobb vízlefolyás miatt"
         ],
         correct: [0],
-        explanation: "A nemes szemet arra az oldalra tesszük, ahonnan az uralkodó szél fúj: így a kihajtó nemes hajtást a szél az alanyhoz feszíti, ahelyett hogy letörné róla."
+        explanation: "A szemet arra az oldalra tesszük, ahonnan az uralkodó szél fúj: így a kihajtó nemes hajtást a szél ráfeszíti az alanyra, és nem szakítja ki."
       },
       {
         id: "s8q2",
         type: "single",
         prompt: "Mit jelent a 'palástra metszés' művelete nyári alvószemzés előtt kb. két héttel?",
         options: [
-          "Az alany gyökereinek 25 cm-es alávágása",
-          "A gyökérnyak feletti kb. 20 cm-es szakaszon az oldalhajtások eltávolítása a törzs síkjára",
-          "A nemes korona 50 cm-es visszametszése",
-          "A szemzőfólia eltávolítása 3 hét után"
+          "Az alany gyökereinek 25 cm mélyen történő alávágását",
+          "A korona 50–70 cm magasságban történő visszametszését",
+          "Az oltófólia eltávolítását a szemzési helyről",
+          "A gyökérnyak feletti oldalhajtások eltávolítását"
         ],
-        correct: [1],
-        explanation: "Szemzés előtt két héttel palástra metszéssel (a törzs síkjára vágva) megtisztítják az alany alsó ~20 cm-es szakaszát az oldalhajtásoktól, hogy a szemzés akadálytalan legyen."
+        correct: [3],
+        explanation: "Szemzés előtt két héttel palástra metszéssel (a törzs síkjára vágva) eltávolítják az oldalhajtásokat a gyökérnyak feletti ~20 cm-es részről."
       },
       {
         id: "s8q3",
         type: "single",
-        prompt: "Mennyi idő elteltével kell levágni az oltófóliát a nyári alvószemzés után, és mi történik, ha rajta marad?",
+        prompt: "Mennyi idő múlva kell levágni az oltófóliát nyári alvószemzés után?",
         options: [
-          "3 nap múlva, különben kiszárad",
-          "Kb. 3 hét múlva, különben berohad (vagy befűződik) a szem",
-          "Csak a következő év őszén, kitermeléskor",
-          "Soha nem kell levágni, magától lebomlik 1 hét alatt"
+          "3–4 nap múlva",
+          "Kb. 3 hét múlva",
+          "2–3 hónap múlva",
+          "A következő év tavaszán"
         ],
         correct: [1],
-        explanation: "A lekötött oltófóliát kb. 3 hét múlva le kell vágni, különben a szem berohad; sikeres szemzésnél a 3. héttől már megindul a tápanyagáramlás."
+        explanation: "Az oltófóliát kb. 3 hét múlva le kell vágni, különben berohad vagy befűződik a szem; sikeres szemzésnél a 3. héttől már megindul a tápanyagáramlás."
       },
       {
         id: "s8q4",
         type: "multi",
-        prompt: "Mely fajokat / alanyokat érdemes KORÁN szemezni a nyári alvószemzési szezonban?",
+        prompt: "Mely fajokat vagy alanyokat célszerű KORÁN szemezni a nyári szemzési időszakban?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Kajszi (esőt nem kedveli, meleg száraz 2 hét előnyös utána) és dió (melegigényes összeforrás)",
-          "Korán leálló alanyok (pl. vadkörte, törpe alanyok)",
-          "Szeptemberben is erősen növekvő alanyok (mirobalán, őszibarack, MM 106)",
-          "A nagy hőséget nem kedvelő cseresznye"
+          "Cseresznye",
+          "Kajszi és dió",
+          "Mirobalán és MM.106",
+          "Vadkörte és törpe alanyok",
+          "Őszibarack"
         ],
-        correct: [0, 1],
-        explanation: "Korán szemezzük a melegigényes (dió), esőt nem kedvelő (kajszi) fajokat és a korán leálló alanyokat (vadkörte, törpe alanyok). Későn szemezzük a cseresznyét és a szeptemberben erősen növő alanyokat (mirobalán, őszibarack, MM 106)."
+        correct: [1, 3],
+        explanation: "Korán szemezzük a melegigényes (dió), esőt nem kedvelő (kajszi) fajokat és a korán leálló alanyokat (vadkörte, törpe alanyok). Későn: cseresznye, mirobalán, őszibarack, MM.106."
       },
       {
         id: "s8q5",
         type: "order",
         prompt: "Állítsa időrendi sorrendbe a nyári alvószemzéses oltványnevelés fő munkaműveleteit (fent az első):",
         options: [
-          ["Palástra metszés", "Szemre metszés", "Szemzés és kötözés", "Vadalás és hónaljazás", "Őszi felvételezés és kitermelés"],
-          ["Palástra metszés", "Szemzés és kötözés", "Szemre metszés (2. év tavasz)", "Vadalás és hónaljazás", "Őszi felvételezés és kitermelés"],
-          ["Szemzés és kötözés", "Palástra metszés", "Vadalás", "Szemre metszés", "Őszi kitermelés"]
+          ["Palástra metszés", "Szemre metszés", "Szemzés és kötözés", "Vadalás és hónaljazás", "Őszi kitermelés"],
+          ["Szemzés és kötözés", "Palástra metszés", "Vadalás és hónaljazás", "Szemre metszés", "Őszi kitermelés"],
+          ["Palástra metszés", "Szemzés és kötözés", "Szemre metszés", "Vadalás és hónaljazás", "Őszi kitermelés"]
         ],
-        correct: [1],
-        explanation: "Sorrend: 1. év nyár végén palástra metszés → szemzés és kötözés (3 hét múlva fóliavágás); 2. év kora tavaszán szemre metszés → vadalás (kb. 3×) és hónaljazás → 2. év őszén felvételezés és kitermelés."
+        correct: [2],
+        explanation: "Sorrend: 1. évben palástra metszés → szemzés és kötözés (3 hét múlva fóliavágás); 2. év kora tavaszán szemre metszés → vadalás és hónaljazás → 2. év őszén felvételezés és kitermelés."
       },
       {
         id: "s8q6",
         type: "single",
-        prompt: "Mi a különbség a 'vadalás' és a 'hónaljazás' között az oltványnevelés 2. évében?",
+        prompt: "Melyik műveletet nevezzük 'vadalásnak' az oltványiskolában?",
         options: [
-          "Vadaláskor az alany rejtett rügyeiből előtörő zsenge hajtásokat távolítjuk el tőből; hónaljazáskor a nemes törzs 60–80 cm alatti oldalhajtásait szedjük le",
-          "Hónaljazáskor az alany sarjait, vadaláskor a nemes csúcsát csípjük ki",
-          "A két fogalom ugyanazt a műveletet jelenti",
-          "A vadalás csak téli kézben oltásnál, a hónaljazás csak koronába oltásnál létezik"
+          "Az alany rejtett rügyeiből előtörő zsenge hajtások tőből kicsavarását",
+          "A nemes törzs 60–80 cm alatti oldalhajtásainak eltávolítását",
+          "A nemes hajtáscsúcs primer leveleinek kicsípését júniusban",
+          "Az alany felső részének ferde levágását a szem felett tavasszal"
         ],
         correct: [0],
-        explanation: "Vadalás = az alany hajtásainak tőből kicsavarása (2–3 héten belül kb. 3×, míg a nemes átveszi az uralmat). Hónaljazás = a nemes törzs előírt törzsmagassága (60–80 cm) alatti elágazások eltávolítása."
+        explanation: "Vadalás = az alany hajtásainak eltávolítása tőből (2–3 héten belül kb. 3×). A nemes törzs alatti elágazások eltávolítása a hónaljazás, az alany visszavágása pedig a szemre metszés."
       },
       {
         id: "s8q7",
         type: "single",
-        prompt: "Mit jelent a 'János-napi leállás' az oltványiskolai tápanyag-gazdálkodásban?",
+        prompt: "Milyen előírást jelent a 'János-napi leállás' az oltványiskolában?",
         options: [
-          "Június végén leállítják az öntözést a nyár végéig",
-          "A tápanyagellátás lassul, és ezt követően nitrogént már nem adunk a növénynek (hogy a hajtások beérjenek télire)",
-          "Ekkor kezdődik a szabadgyökerű fák kitermelése",
-          "Ekkor végzik a téli kézben oltást"
+          "Ekkor kezdődik a korai fajok alvószemzése",
+          "Ezt követően már nem adunk nitrogént a növénynek",
+          "Ekkor végzik a szabadgyökerű áru lombtalanítását",
+          "Ekkor bontják le a téli vermelő takarását"
         ],
         correct: [1],
-        explanation: "A János-napi leállást követően (nyár közepétől) már nem adunk nitrogén-fejtrágyát az oltványoknak, hogy ne húzódjon el a hajtásnövekedés és a vesszők megfelelően beérjenek télre."
+        explanation: "A János-napi leállást követően a tápanyagellátás lassul, és nitrogént már nem adunk, hogy a hajtások megfelelően beérjenek télire."
       },
       {
         id: "s8q8",
         type: "single",
-        prompt: "Mi a pontos különbség a suháng és az egyéves koronás oltvány között az őszi felvételezéskor?",
+        prompt: "Mikor minősül egy egyéves oltvány még 'suhángnak' az őszi felvételezés során?",
         options: [
-          "A suháng két éves, a koronás oltvány egy éves",
-          "A suháng csak egyetlen hajtásból áll (esetleges mellékhajtásai nem érik el a 40 cm-t), míg az egyéves koronás oltvány a kihajtás évében már szabályos másodrendű koronaelágazásokkal rendelkezik",
-          "A suháng mindig magonc, a koronás oltvány mindig dugvány",
-          "A suhángot ötösével, a koronás oltványt százasával kötegelik"
+          "Ha egyetlen hajtásból áll, vagy mellékhajtásai 40 cm alatt maradnak",
+          "Ha legalább 3 darab 60 cm feletti koronavesszővel rendelkezik",
+          "Ha a gyökérnyak-átmérője 6 mm alatt marad",
+          "Ha csak a 3. tenyészév őszén kerül kitermelésre"
         ],
-        correct: [1],
-        explanation: "A suháng egyéves, elágazás nélküli (vagy 40 cm-t el nem érő mellékhajtású) nemes törzs; a suhángot tízesével, a koronás oltványt ötösével kötegelik (két helyen megkötve, 1 órán belül vermelőbe szállítva)."
+        correct: [0],
+        explanation: "A suháng egyéves, egyenes nemes törzsből áll (esetleges mellékhajtásai nem érik el a 40 cm-t); tízesével kötegelik, míg a koronás oltványokat ötösével."
       },
       {
         id: "s8q9",
         type: "multi",
-        prompt: "Mely előnyei vannak a MAGAS szemzésnek gyümölcsfáknál (pl. alma 30 cm, csonthéjas 15–20 cm, kajszi/szilva akár 60–100 cm)?",
+        prompt: "Mely előnyökkel jár a magas szemzés (pl. alma 30 cm, csonthéjas 15–20 cm)?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Minél magasabb a szemzés, az alany törpítő hatása annál jobban érvényesül",
-          "A koronanevelés során megtarthatók a nemes hajtás alapi részén képződő vízszintes másodrendű hajtások",
-          "Nincs szükség az alany vadalására a suhángnevelés évében",
-          "Elhagyható az alany törzsének feltisztítása szemzés előtt"
+          "Elhagyható az alany törzsének feltisztítása szemzés előtt",
+          "Az alany törpítő hatása erőteljesebben érvényesül",
+          "Megtarthatók a nemes alapi, vízszintes másodrendű hajtásai",
+          "Nincs szükség az alany vadalására a 2. év tavaszán"
         ],
-        correct: [0, 1],
-        explanation: "Magas szemzésnél jobban érvényesül az alany törpítő (vagy kajszinál/szilvánál fagy-/talajtűrő) hatása, és a másodrendű hajtások nem vesznek el hónaljazáskor; viszont nagyobb mértékű vadalást és alanytisztítást igényel."
+        correct: [1, 2],
+        explanation: "Magas szemzésnél erősebb az alany törpítő hatása, és a másodrendű hajtások nem vesznek el hónaljazáskor; viszont alaposabb törzstisztítást és vadalást igényel."
       },
       {
         id: "s8q10",
         type: "single",
-        prompt: "Melyik évszakban és milyen hőmérsékleten tárolják az alanyt és az oltóvesszőt téli kézben oltás előtt?",
+        prompt: "Melyik időszakban végzik jellemzően a téli kézben oltást?",
         options: [
-          "Nyáron, 20 °C-on száraz raktárban",
-          "Télen (december–február), külön-külön hidegben (kb. 1–5 °C-on, párásan), nyugalomban tárolva",
-          "Ősszel, -10 °C-os fagyasztóban",
-          "Közvetlenül a szabadföldön, fűtött sátorban"
+          "Október–novemberben",
+          "Január–februárban",
+          "Április–májusban",
+          "Augusztus–szeptemberben"
         ],
         correct: [1],
-        explanation: "A téli kézben oltás munkateremben zajlik december–február (főleg január–február) között; előtte az oltóvesszőt (~1 °C, 95–98% pára) és az alanyt (3–5 °C, párás) külön, nyugalomban tárolják."
+        explanation: "A téli kézben oltás munkateremben zajlik decembertől februárig (leggyakrabban január–februárban)."
       },
       {
         id: "s8q11",
         type: "single",
-        prompt: "Hány °C-os speciális oltóparaffinba/viaszba mártják a kész téli kézben oltvány felső részét, és miért hűtik rögtön hideg vízbe?",
+        prompt: "Milyen hőmérsékletű oltóparaffinba mártják a téli kézben oltvány felső részét viaszoláskor?",
         options: [
-          "30–40 °C-os viaszba, majd meleg fűrészporba",
-          "65–75 °C-os viaszba hirtelen mozdulattal, majd azonnal hideg vízbe hűtve – megvédi a csapot a kiszáradástól, tavasszal a rügy áttöri",
-          "120 °C-os viaszba 5 percre, hűtés nélkül",
-          "Téli kézben oltásnál tilos a viaszolás"
+          "35–45 °C",
+          "50–55 °C",
+          "65–75 °C",
+          "95–105 °C"
         ],
-        correct: [1],
-        explanation: "A 65–75 °C-os oltóparaffinba történő gyors mártás és azonnali hideg vizes hűtés megóvja a csapot a kiszáradástól anélkül, hogy megfőzné a rügyeket; tavasszal a rügy áttöri és lepattogzik."
+        correct: [2],
+        explanation: "A kész, megkötözött oltvány felső részét hirtelen mozdulattal 65–75 °C-os speciális oltóparaffinba mártják, majd rögtön hideg vízbe hűtik."
       },
       {
         id: "s8q12",
         type: "multi",
-        prompt: "Mely két fajt szokták téli kézben oltás után AZONNAL hajtatni (késleltetett 5–10 °C-os tárolás helyett)?",
+        prompt: "Mely két fajt szokták téli kézben oltás után AZONNAL hajtatni (késleltetett tárolás helyett)?",
         hint: "Két jó válasz lehetséges",
-        options: ["Szőlő", "Dió", "Alma", "Körte", "Cseresznye"],
-        correct: [0, 1],
-        explanation: "A legtöbb gyümölcsfajt késleltetve tárolják (5–10 °C-on nedves forgácsban/perlitben tavaszig), míg a szőlőt és a diót azonnal hajtatják (1–2 nap 28 °C → 2–3 nap 24–26 °C → ~20 °C, kb. 1 hét)."
+        options: ["Alma", "Szőlő", "Körte", "Cseresznye", "Dió"],
+        correct: [1, 4],
+        explanation: "A szőlőt és a diót oltás után azonnal hajtatják (28 °C → 24–26 °C → ~20 °C, kb. 1 hét), míg a legtöbb gyümölcsfajt 5–10 °C-on késleltetve tárolják tavaszig."
       },
       {
         id: "s8q13",
         type: "single",
-        prompt: "Miért csak a nyár második felében távolítjuk el a második oldalsó hajtást a téli kézben oltott oltványon az első évben?",
+        prompt: "Miért csak a nyár második felében távolítják el a második oldalsó hajtást a téli kézben oltott oltványon?",
         options: [
-          "Mert a második hajtásból alakul ki a korona",
-          "Biztonsági tartalékként: ha a főhajtás valamiért sérülne vagy nem maradna meg, a második oldalhajtás még átveheti a helyét",
-          "Mert előtte túl fás a vágáshoz",
-          "Mert ez adja az alany gyökereit"
+          "Mert belőle nevelik ki a korona első vázágát",
+          "Mert a főhajtás sérülése esetén átveheti annak helyét",
+          "Mert előtte túl fás a metszőollós eltávolításhoz",
+          "Mert gátolja az alany gyökérsarjainak képződését"
         ],
         correct: [1],
-        explanation: "Az első oldalhajtást korán eltávolítják, a másodikat csak a nyár második felében, hogy főhajtás-sérülés esetén pótolni tudja a sudarat (csapeltávolítás, hajtásválogatás)."
+        explanation: "Az első oldalhajtást korán leszedik, a másodikat csak a nyár második felében, tartalékként arra az esetre, ha a főhajtás sérülne."
       },
       {
         id: "s8q14",
         type: "single",
-        prompt: "Melyik állítás NEM igaz a téli kézben oltás előnyeire és hátrányaira?",
+        prompt: "Melyik állítás NEM igaz a téli kézben oltás sajátosságaira?",
         options: [
-          "Csökkenti a nyári munkacsúcsot és téli elfoglaltságot biztosít",
-          "Rugalmasabban alkalmazkodik a piaci fajtaigényekhez, 1 év alatt suhángot ad (kivéve dió: 2 év)",
-          "Az egyéves suháng gyökérzete idősebb és erősebb, mint a nyári alvószemzésű oltványé",
-          "Csak jó minőségű, vastagabb (9–12 mm) alanycsemete használható hozzá"
+          "Csökkenti a nyári munkacsúcsot és téli elfoglaltságot ad",
+          "Rugalmasabb alkalmazkodást tesz lehetővé a piaci igényekhez",
+          "Egy év alatt suhángot ad (a dió kivételével, amelynek 2 év kell)",
+          "Az egyéves suháng gyökérzete idősebb, mint alvószemzésnél"
         ],
-        correct: [2],
-        explanation: "A téli kézben oltás egyik hátránya éppen az, hogy az egyéves suháng gyökérzete is csak egyéves (gyengébb), így nagyobb gondosságot igényel telepítéskor, és csak vastagabb (9–12 mm) alanycsemete alkalmas rá."
+        correct: [3],
+        explanation: "A téli kézben oltás egyik hátránya, hogy az egyéves suháng gyökérzete is csak egyéves (érzékenyebb telepítéskor), és vastagabb (9–12 mm) alanycsemete szükséges hozzá."
       },
       {
         id: "s8q15",
         type: "single",
-        prompt: "Mely gyümölcsfajoknál terjedt el leginkább a koronába oltásos oltványnevelés, és mi a 'gallérozás'?",
+        prompt: "Mit jelent a 'gallérozás' a cseresznye és meggy koronába oltásos nevelésénél?",
         options: [
-          "Almánál; a korona visszametszése 40 cm-re",
-          "Cseresznyénél és meggynél; a nemes kihajtása után a törzs megtisztítása 20–25 cm-es szakaszon az oltás alatt",
-          "Őszibaracknál; a gyökérnyak betakarása fóliával",
-          "Szőlőnél; a tőke felcsirkézése"
+          "Az oltás alatti 20–25 cm-es törzsszakasz megtisztítását",
+          "A gyökérnyak körüli talaj 30 cm-es bakhátolását",
+          "A nemes korona 50 cm magasságban történő visszavágását",
+          "A törzs oltóviasszal való teljes bevonását ősszel"
         ],
-        correct: [1],
-        explanation: "Koronába oltást főleg cseresznye és meggy nevelésében alkalmaznak (fagytűrő vadcseresznye törzzsel, amely nem vész el szemre metszéskor); a gallérozás az oltás alatti 20–25 cm-es törzsszakasz megtisztítása."
+        correct: [0],
+        explanation: "Koronába oltásnál (főleg cseresznye, meggy) a nemes kihajtása után gallérozással megtisztítják a törzset az oltás alatt 20–25 cm-es szakaszon."
       },
       {
         id: "s8q16",
         type: "single",
-        prompt: "Milyen előnyt biztosít a chip-szemzés a hagyományos T-szemzéssel szemben?",
+        prompt: "Mi a chip-szemzés legfőbb technológiai előnye a T-szemzéssel szemben?",
         options: [
-          "Bármikor elvégezhető, függetlenül attól, hogy az alany adja-e a héját",
-          "Egyáltalán nem kell lekötözni",
-          "Egyszerre 5 rügyet helyeznek be vele",
-          "Csak diónál működik"
+          "Egyszerre 3–4 nemes rügyet helyeznek fel vele",
+          "Egyáltalán nincs szükség utána kötözésre",
+          "Akkor is elvégezhető, amikor az alany nem adja a héját",
+          "Kétszer gyorsabb a tavaszi kihajtása minden fajnál"
         ],
-        correct: [0],
-        explanation: "A chip-szemzés (egyrügyes táskás lapozás) a héj elválásától függetlenül végezhető, így szárazabb vagy nem nedvkeringő időszakban is helyettesíti a T-szemzést."
+        correct: [2],
+        explanation: "A chip-szemzés (egyrügyes táskás lapozás) független a héj elválásától, így szárazabb vagy nyugalmi időszakban is elvégezhető."
       },
       {
         id: "s8q17",
         type: "single",
-        prompt: "Melyik a kakukktojás a nyári alvószemzés 2. évének tavaszi–nyári ápolási munkái közül?",
+        prompt: "Melyik a kakukktojás a nyári alvószemzés 2. évének tavaszi–nyári munkaműveletei között?",
         options: [
           "Szemre metszés",
           "Vadalás",
           "Hónaljazás",
-          "Oltóparaffinos viaszolás (65–75 °C)"
+          "Viaszolás"
         ],
         correct: [3],
-        explanation: "A 65–75 °C-os oltóparaffinos viaszolás a téli kézben oltás munkaművelete, nem a nyári alvószemzés 2. évi szabadföldi ápolásáé."
+        explanation: "A viaszolás (65–75 °C-os oltóparaffin) a téli kézben oltás munkafázisa, nem a nyári alvószemzés 2. évi ápolásáé."
       },
       {
         id: "s8q18",
         type: "single",
-        prompt: "Melyik kora tavaszi munkaművelet helyes kivitelezése látható az ábrán?",
+        prompt: "Melyik kora tavaszi munkaműveletet ábrázolja a rajz?",
         diagram: "szemre_metszes",
         options: [
-          "Szemre metszés (a szemmel ellentétes oldal felé lejtő ferde vágás, csonk nélkül)",
-          "Fás dugvány alapi vágása",
-          "Téli kézben oltás táskás lapozása",
-          "Palástra metszés"
+          "Palástra metszés",
+          "Hónaljazás",
+          "Szemre metszés",
+          "Koronába csípés"
         ],
-        correct: [0],
-        explanation: "A szemre metszésnél a ferde vágás a nemes szemmel ellentétes oldal felé lejt, hogy a víz ne a rügybe folyjon; túl magas vágásnál csonkbeszáradás alakul ki."
+        correct: [2],
+        explanation: "A rajz a szemre metszést mutatja: a ferde vágás a nemes szemmel ellentétes oldal felé lejt, hogy a víz ne a rügybe folyjon."
       },
       {
         id: "s8q19",
@@ -1078,27 +1083,27 @@ window.FAISKOLA_TEST_SETS.push(
         prompt: "Melyik szemzési módot ábrázolja az alábbi rajz?",
         diagram: "chip_szemzes",
         options: [
-          "T-szemzés",
           "Chip-szemzés",
+          "T-szemzés",
           "Héj alá oltás",
           "Sípolás"
         ],
-        correct: [1],
+        correct: [0],
         explanation: "Az ábra a chip-szemzést mutatja: az alany fás részébe ejtett bevágásba egy fás talppal kivágott szempajzsot illesztenek."
       },
       {
         id: "s8q20",
         type: "single",
-        prompt: "Melyik téli kézben oltásnál gyakran alkalmazott eljárás látható az ábrán?",
+        prompt: "Melyik, téli kézben oltáskor gyakran használt eljárást ábrázolja a rajz?",
         diagram: "angolnyelves_parositas",
         options: [
-          "Angolnyelves párosítás",
-          "Fejbujtás",
           "Héj alá oltás",
-          "T-szemzés"
+          "Táskás lapozás",
+          "T-szemzés",
+          "Angolnyelves párosítás"
         ],
-        correct: [0],
-        explanation: "Téli kézben oltáskor azonos vastagságú alany és oltócsap esetén az angolnyelves párosítás az egyik leggyakoribb, legstabilabb illesztési technika."
+        correct: [3],
+        explanation: "Téli kézben oltáskor azonos vastagságú alany és oltócsap esetén az angolnyelves párosítás az egyik leggyakoribb és legstabilabb oltásmód."
       }
     ]
   }

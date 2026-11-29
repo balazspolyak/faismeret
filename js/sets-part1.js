@@ -247,238 +247,238 @@ window.FAISKOLA_TEST_SETS.push(
       {
         id: "s1q1",
         type: "single",
-        prompt: "Mi a faiskola pontos meghatározása a tananyag szerint?",
+        prompt: "Mi a faiskola meghatározása a tananyag szerint?",
         options: [
-          "Csak gyümölcsfák oltásával és értékesítésével foglalkozó kertészeti üzlet",
+          "Üvegházi dísznövények és zöldségpalánták hajtatására szolgáló üzem",
+          "Kizárólag erdészeti csemeték vetőmag-előállítására kijelölt telep",
           "Szabadföldi fás növények szaporításával és nevelésével foglalkozó üzem",
-          "Üvegházi egynyári dísznövények és zöldségpalánták előállítását végző telephely",
-          "Kizárólag erdészeti csemeték vetőmag-termelésére kijelölt állami terület"
+          "Kész gyümölcs- és díszfaoltványok kiskereskedelmi raktározó telepe"
         ],
-        correct: [1],
-        explanation: "A faiskola szabadföldi fás növények (gyümölcs, szőlő, díszfák, díszcserjék, erdei fák, illetve gyakran évelők) szaporításával és nevelésével foglalkozó üzem."
+        correct: [2],
+        explanation: "A faiskola szabadföldi fás növények (gyümölcs, szőlő, díszfák, díszcserjék, erdei fák) szaporításával és nevelésével foglalkozó kertészeti üzem."
       },
       {
         id: "s1q2",
         type: "order",
         prompt: "Állítsa helyes technológiai sorrendbe a faiskolai termesztés fő részfolyamatait (fent a kiinduló lépés):",
         options: [
-          ["Csemetenevelés", "Szaporítóanyag-termesztés", "Késztermék-előállítás", "Értékesítés"],
           ["Szaporítóanyag-termesztés", "Csemetenevelés", "Késztermék-előállítás", "Értékesítés"],
+          ["Csemetenevelés", "Szaporítóanyag-termesztés", "Késztermék-előállítás", "Értékesítés"],
           ["Szaporítóanyag-termesztés", "Késztermék-előállítás", "Csemetenevelés", "Értékesítés"]
         ],
-        correct: [1],
-        explanation: "A faiskolai termesztés négy egymásra épülő részfolyamata: 1. Szaporítóanyag-termesztés (alapanyag), 2. Csemetenevelés (félkész növényanyag), 3. Késztermék-előállítás (készáru), 4. Értékesítés."
+        correct: [0],
+        explanation: "A négy egymásra épülő részfolyamat: 1. Szaporítóanyag-termesztés (alapanyag), 2. Csemetenevelés (félkész növényanyag), 3. Késztermék-előállítás (készáru), 4. Értékesítés."
       },
       {
         id: "s1q3",
         type: "multi",
-        prompt: "Mely elemek tartoznak a faiskolák funkcionális specializálódási irányzatai közé?",
+        prompt: "Mely irányzatok tartoznak a faiskolák funkcionális specializálódása közé?",
         hint: "Két jó válasz lehetséges",
         options: [
+          "Rhododendronok és hangafélék",
           "Mikroszaporító labor és üzem",
-          "Rhododendronok, hangafélék",
+          "Karácsonyfa-termesztés",
           "Oltványiskola",
-          "Karácsonyfa",
-          "Vízinövények, évelők"
+          "Vízinövények és évelők"
         ],
-        correct: [0, 2],
-        explanation: "A mikroszaporító labor/üzem és az oltványiskola funkcionális specializáció, míg a rhododendronok, karácsonyfa és vízinövények fajcsoport szerinti specializálódást jelentenek."
+        correct: [1, 3],
+        explanation: "A mikroszaporító üzem és az oltványiskola funkcionális specializáció, míg a rhododendronok, a karácsonyfa és a vízinövények fajcsoport szerinti tagozódást jelentenek."
       },
       {
         id: "s1q4",
         type: "single",
         prompt: "Melyik állítás NEM igaz a szemzőhajtás- és oltóvessző-termő törzsültetvényekre?",
         options: [
-          "Csak a vegetatív növényi szerveket (hajtás, vessző) használjuk fel róluk",
-          "A terméshozás kívánatos, mert a magokat is begyűjtik róluk",
+          "Kizárólag a vegetatív növényi szerveket hasznosítják róluk",
+          "A terméshozás kívánatos a vetőmagok párhuzamos gyűjtése miatt",
           "A szaporítóanyag-termesztés részfolyamatához tartoznak",
-          "Szigorú növény-egészségügyi és fajtaazonossági ellenőrzés alatt állnak"
+          "Szigorú fajtaazonossági és növény-egészségügyi kontroll alatt állnak"
         ],
         correct: [1],
-        explanation: "A szemzőhajtás- és oltóvessző-termő törzsültetvényeken tilos a gyümölcstermés meghagyása: kizárólag vegetatív szaporítóanyagot termelnek rajtuk."
+        explanation: "A szemzőhajtás- és oltóvessző-termő törzsültetvényeken tilos a gyümölcstermés meghagyása: csak a vegetatív szerveket (hajtás, vessző) használjuk."
       },
       {
         id: "s1q5",
         type: "single",
-        prompt: "Milyen termék készül a magiskolában a csemetenevelés során?",
+        prompt: "Mi a fő terméke a magiskolának a faiskolai részfolyamatok rendszerében?",
         options: [
           "Vetőmag",
-          "Magonc vagy magcsemete",
           "Suháng",
-          "Szemzőhajtás"
+          "Szemzőhajtás",
+          "Magcsemete"
         ],
-        correct: [1],
-        explanation: "A magiskola a csemetenevelés termesztőterülete, ahol a magcsemete-termesztés eredményeként magonc vagy magcsemete (félkész növényanyag) készül."
+        correct: [3],
+        explanation: "A magiskola a csemetenevelés termesztőterülete, terméke a magonc vagy magcsemete (félkész növényanyag)."
       },
       {
         id: "s1q6",
         type: "multi",
-        prompt: "Mely feltételek szükségesek hazánkban egy árutermelő gyümölcsfaiskola létesítéséhez?",
+        prompt: "Mely feltételek kötelezőek hazánkban egy árutermelő gyümölcsfaiskola létesítéséhez?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "A kérelmező vagy kijelölt vezető megfelelő kertészeti szakvégzettséggel rendelkezzen",
-          "Legalább 50 hektáros összefüggő terület megléte",
-          "A szaporított fajták szerepeljenek a Nemzeti Fajtajegyzékben (vagy egyedi engedéllyel), a fajtajogosult engedélyével",
-          "Kötelező állami tulajdonú üzemforma",
-          "A terület közvetlenül idős gyümölcsös mellett feküdjön"
+          "A vezető rendelkezzen megfelelő kertészeti szakvégzettséggel",
+          "Legalább 10 hektáros összefüggő üzemi terület megléte",
+          "Állami vagy önkormányzati tulajdoni hányad bevonása",
+          "A szaporított fajtákhoz a fajtajogosult írásbeli engedélye",
+          "Közvetlen szomszédság egy termő gyümölcsültetvénnyel"
         ],
-        correct: [0, 2],
-        explanation: "A létesítéshez hatósági engedély, kertészeti szakvégzettség, növény-egészségügyileg alkalmas terület, igazolt származás, valamint a Nemzeti Fajtajegyzékben szereplő fajták és a fajtajogosult engedélye szükséges."
+        correct: [0, 3],
+        explanation: "Árutermelő faiskolához hatósági engedély, kertészeti szakvégzettség, alkalmas terület, igazolt származás, Nemzeti Fajtajegyzékben szereplő fajták és a fajtajogosult engedélye kell."
       },
       {
         id: "s1q7",
         type: "single",
-        prompt: "Mi jellemző a házi faiskolákra a magyar szabályozás alapján?",
+        prompt: "Melyik szabály vonatkozik a házi faiskolákra Magyarországon?",
         options: [
-          "Szabadon árusíthatnak oltványokat a helyi piacon engedély nélkül",
-          "Kizárólag saját célra állítanak elő ültetési anyagot, de bejelentéskötelesek a hatóság felé",
-          "Semmilyen bejelentési kötelezettség nem vonatkozik rájuk",
-          "Csak díszcserjéket szaporíthatnak, gyümölcsfát nem"
+          "Saját célra termelnek, de bejelentéskötelesek a hatóság felé",
+          "Engedély nélkül értékesíthetnek szabadgyökerű oltványt helyi piacon",
+          "Teljesen mentesülnek minden nyilvántartási és bejelentési kötelezettség alól",
+          "Kizárólag dísznövények és évelők szaporítását végezhetik"
         ],
-        correct: [1],
-        explanation: "A házi faiskolák kizárólag saját célra állítanak elő ültetési anyagot, és bejelentéskötelesek (hely, terület, szaporítás mennyisége, telepíteni/pótolni kívánt ültetvény nagysága)."
+        correct: [0],
+        explanation: "A házi faiskolák csak saját célra állítanak elő ültetési anyagot, és bejelentéskötelesek a hatóság felé (hely, terület, mennyiség, telepítendő ültetvény nagysága)."
       },
       {
         id: "s1q8",
         type: "single",
-        prompt: "Mekkora az előírt izolációs távolság vírusmentes törzsültetvény és faiskola létesítésekor almatermésűeknél és csonthéjasoknál?",
+        prompt: "Mekkora izolációs távolság szükséges vírusmentes törzsültetvény és faiskola létesítésekor?",
         options: [
-          "Almatermésűeknél 100 m, csonthéjasoknál 200 m",
+          "Almatermésűeknél 100 m, csonthéjasoknál 300 m",
+          "Almatermésűeknél 250 m, csonthéjasoknál 500 m",
           "Almatermésűeknél 500 m, csonthéjasoknál 1000 m",
-          "Mindkettőnél egységesen 250 m",
-          "Almatermésűeknél 1500 m, csonthéjasoknál 500 m"
+          "Almatermésűeknél 1000 m, csonthéjasoknál 1500 m"
         ],
-        correct: [1],
-        explanation: "Vírusmentes törzsültetvény és faiskola létesítésekor az izolációs távolság almatermésűeknél 500 m, míg csonthéjasoknál 1000 m."
+        correct: [2],
+        explanation: "Vírusmentes törzsültetvény és faiskola létesítésekor az előírt izolációs távolság almatermésűeknél 500 m, csonthéjasoknál 1000 m."
       },
       {
         id: "s1q9",
         type: "multi",
-        prompt: "Mely területeket kell KERÜLNI faiskola létesítésekor?",
+        prompt: "Mely területek KERÜLENDŐK faiskola létesítésekor?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Mély fekvésű, fagyzugos területeket",
-          "Középkötött, mély rétegű, jó vízgazdálkodású vályogtalajokat",
-          "Erdőirtás, kiöregedett szőlő- vagy gyümölcsültetvény közvetlen helyét",
-          "3%-nál kisebb lejtésű sík területeket",
-          "Kalászos gabona elővetemény utáni táblákat"
+          "Középkötött, mély rétegű vályogtalajok",
+          "Mély fekvésű, fagyzugos területek",
+          "3%-nál kisebb lejtésű, nyílt táblák",
+          "Kalászos gabona elővetemény utáni területek",
+          "Friss erdőirtás vagy kivágott gyümölcsös helye"
         ],
-        correct: [0, 2],
-        explanation: "A mély fekvésű területek a fagyveszély, az erdőirtás, szőlő és gyümölcsös helye pedig a gyökérparazita gombák és a talajuntság veszélye miatt kerülendő."
+        correct: [1, 4],
+        explanation: "A mély fekvésű területek a fagyveszély, az erdőirtás, szőlő és gyümölcsös helye pedig a gyökérparazita gombák és a talajuntság miatt kerülendő."
       },
       {
         id: "s1q10",
         type: "single",
-        prompt: "Legfeljebb mekkora lejtésű terület alkalmas faiskola létesítésére a talajerózió és kimosódás elkerülése érdekében?",
-        options: ["10–15%", "3–5% alatt", "8–12%", "15–20%"],
-        correct: [1],
-        explanation: "A talajerózió és a tápanyag-kimosódás megelőzése érdekében 3–5%-nál kisebb lejtésű (mag- és oltványiskolánál lehetőleg max. 2–3%-os) területet választunk."
+        prompt: "Legfeljebb mekkora lejtésű terület felel meg általában faiskola létesítésére?",
+        options: ["10–12% alatt", "8–10% alatt", "6–8% alatt", "3–5% alatt"],
+        correct: [3],
+        explanation: "A talajerózió és a tápanyag-kimosódás elkerülésére 3–5% alatti (mag- és oltványiskolánál max. 2–3%-os) lejtésű terület alkalmas."
       },
       {
         id: "s1q11",
         type: "single",
-        prompt: "Mikor és miért kerül a csemete az erősítőiskolába?",
+        prompt: "Mikor kerülnek a csemeték az erősítőiskolába?",
         options: [
-          "Ha a dugvány, bujtvány vagy magonc egy év után még nem elég erős, és még egy évig továbbnevelik",
-          "Minden szemzett oltványt kötelezően ide helyeznek a kitermelés után",
-          "Kizárólag vírusfertőzött növények hőkezelésére szolgál",
-          "Csak téli kézben oltás előtti hűtőtárolásra használják"
+          "Ha egy év után még túl gyengék, ezért egy plusz évet nevelik őket",
+          "Minden szemzett oltványt kötelezően itt teleltetnek kitermelés előtt",
+          "Kizárólag vírusfertőzött egyedek hőkezelésére szolgál az ültetés előtt",
+          "Csak konténeres örökzöldek átcserepezéséhez használják a második évben"
         ],
         correct: [0],
-        explanation: "Ha a magonc, bujtvány vagy dugvány egy év után nem elég erős/vastag, az erősítőiskolában még egy évet nevelik (iskolázás), így jön létre az iskolázott csemete (pl. 1/1 magonc)."
+        explanation: "Ha a magonc, bujtvány vagy dugvány egy év után nem elég erős, az erősítőiskolában még egy évet nevelik (iskolázás), így lesz belőle iskolázott csemete."
       },
       {
         id: "s1q12",
         type: "single",
-        prompt: "Mi a különbség a faiskolai lerakat és a faiskolai áruda között?",
+        prompt: "Mi a fő különbség a faiskolai lerakat és a faiskolai áruda között?",
         options: [
-          "A lerakat csak nagybani, az áruda csak online értékesítést végez",
-          "A lerakat időszakos (szezonális, főleg szabadgyökerű áruval), míg az áruda állandó, elkülönített értékesítő rész",
-          "A lerakatban csak díszfákat, az árudában csak gyümölcsfákat árulnak",
-          "Nincs különbség, a két fogalom szinonimája egymásnak"
+          "A lerakat nagybani, az áruda kizárólag csomagküldő értékesítést folytat",
+          "A lerakat csak díszfákat, az áruda csak gyümölcsfákat értékesít",
+          "A lerakat szezonális, az áruda állandó értékesítőhely",
+          "A lerakatban csak konténeres, az árudában csak szabadgyökerű áru kapható"
         ],
-        correct: [1],
-        explanation: "A faiskolai lerakat időszakos (ősz, kora tavasz, kitermelés után főleg szabadgyökerű áruval), míg a faiskolai áruda állandó, helyben elkülönített kiskereskedelmi egység."
+        correct: [2],
+        explanation: "A faiskolai lerakat időszakos (ősz, kora tavasz, főleg szabadgyökerű áruval), míg a faiskolai áruda állandó, helyben elkülönített értékesítő rész."
       },
       {
         id: "s1q13",
         type: "single",
-        prompt: "Melyik értékesítési formát írja le az alábbi meghatározás: 'Egy telephelyen begyűjtik több termelő növényeit, végzik a növényápolást, és a termelők helyett viszonteladóknak árusítják'?",
+        prompt: "Melyik értékesítési forma gyűjti össze több termelő növényeit egy központi telephelyen, végzi az ápolásukat, és értékesíti azokat viszonteladóknak?",
         options: [
           "Faiskolai lerakat",
-          "Cash and carry nagykereskedés",
-          "Csomagküldő szolgálat",
-          "Barkácsáruházi kertészet"
+          "Cash and carry",
+          "Kertészeti áruház",
+          "Csomagküldő szolgálat"
         ],
         correct: [1],
-        explanation: "A 'Cash and carry' nagybani értékesítési forma, ahol egy központi telephelyen összegyűjtik, ápolják és továbbértékesítik a különböző termelők növényeit."
+        explanation: "A 'Cash and carry' nagybani értékesítési forma, amely több termelő áruját egy központi telephelyen gyűjti össze, ápolja és értékesíti a termelő helyett."
       },
       {
         id: "s1q14",
         type: "single",
-        prompt: "Melyik a kakukktojás a késztermék-előállítás (3. részfolyamat) termesztőterületei közül?",
+        prompt: "Melyik a kakukktojás a késztermék-előállítás (3. részfolyamat) termesztőterületei között?",
         options: [
+          "Magiskola",
           "Oltványiskola",
-          "Nevelő (iskolázó) táblák",
-          "Edényes telep",
-          "Magiskola"
+          "Nevelőtáblák",
+          "Edényes telep"
         ],
-        correct: [3],
-        explanation: "Az oltványiskola, a nevelő táblák és az edényes telep a késztermék-előállítás területei. A magiskola a 2. részfolyamathoz (csemetenevelés) tartozik."
+        correct: [0],
+        explanation: "Az oltványiskola, a nevelőtáblák és az edényes telep a késztermék-előállítás területei; a magiskola a csemetenevelés (2. részfolyamat) része."
       },
       {
         id: "s1q15",
         type: "single",
-        prompt: "Miért fontos a sorfák és parkfák többszöri átiskolázása során a térállás folyamatos növelése a nevelőtáblákon?",
+        prompt: "Miért növelik 3–5 évente a sorfák és parkfák térállását a nevelőtáblákon?",
         options: [
-          "Hogy a fák ne hozzanak oldalhajtásokat",
-          "Hogy a törzset folyamatosan érje a napfény, különben kiültetés után megégne és a háncs elhalna",
-          "Csak a gyomlálás megkönnyítése miatt, élettani hatása nincs",
-          "Hogy a fák törzsmagassága 100 cm alatt maradjon"
+          "A törzsmagasság 150 cm alatt tartása és a metszés kiváltása miatt",
+          "A törzs folyamatos napfényhez szoktatása és a napégés elkerülése miatt",
+          "A gyökérzet 25 cm-nél mélyebbre hatolásának megakadályozása miatt",
+          "Kizárólag a lombtrágyázás gépi kivitelezhetőségének biztosítása miatt"
         ],
         correct: [1],
-        explanation: "A nevelőtáblákon 3–5 évente egyre nagyobb térállásba helyezik a fákat, hogy a törzs fokozatosan szokjon a napfényhez; ennek hiányában kiültetéskor napégés és háncselhalás lépne fel."
+        explanation: "A nagyobb térállás miatt a törzset folyamatosan éri a napfény; ennek hiányában kiültetés után a törzs megégne és a háncs elhalna."
       },
       {
         id: "s1q16",
         type: "single",
-        prompt: "A magyar faiskolai termelés jellegzetességeire melyik állítás igaz?",
+        prompt: "Melyik állítás igaz a magyar gyümölcs-faiskolai termelés szerkezetére?",
         options: [
-          "A gyümölcs-faiskolai termelés több mint 80%-a állami üzemekben zajlik",
-          "A gyümölcs-faiskolai termelés túlnyomó többsége magánfaiskolákban folyik (az állam részaránya 5% alatti)",
-          "A kampányszerű támogatások teljesen megszüntették a kereslethullámzást",
-          "A termelés 90%-át 1 hektár alatti faiskolák adják"
+          "A termelés több mint felét állami gazdaságok állítják elő",
+          "Az 1 hektár alatti üzemek adják a teljes termelés mintegy 70%-át",
+          "A pályázati rendszer teljesen megszüntette a kereslethullámzást",
+          "A termelés zöme magánfaiskolákban folyik (5% alatti állami)"
         ],
-        correct: [1],
-        explanation: "A gyümölcs-faiskolai termelés döntő többsége magánkézben van (állami részarány < 5%), a termelés kb. 70%-át az 1 ha-nál nagyobb faiskolák adják, a pályázatok pedig kereslethullámzást okozhatnak."
+        correct: [3],
+        explanation: "A gyümölcs-faiskolai termelés túlnyomó része magánfaiskolákban folyik (állam < 5%), a termelés ~70%-át az 1 ha-nál nagyobb üzemek adják, a pályázatok pedig kereslethullámzást okozhatnak."
       },
       {
         id: "s1q17",
         type: "single",
-        prompt: "Mikor engedélyezi a NÉBIH a lombhullató szabadgyökerű faiskolai áruk kitermelésének megkezdését?",
+        prompt: "Mely időpont után engedélyezi a NÉBIH a lombhullató faiskolai áruk kitermelését?",
         options: [
-          "Szeptember 1. után",
+          "Szeptember 15. után",
           "Október 15. után",
-          "December 1. után",
-          "Augusztus 20. után"
+          "November 15. után",
+          "December 1. után"
         ],
         correct: [1],
-        explanation: "A NÉBIH előírása szerint lombhullatóknál október 15. után kezdhető meg a kitermelés (biológiai szempontból minél közelebb a természetes lombhulláshoz)."
+        explanation: "A NÉBIH előírása szerint lombhullatóknál október 15. után kezdhető meg a kitermelés (biológiailag minél közelebb a természetes lombhulláshoz)."
       },
       {
         id: "s1q18",
         type: "multi",
-        prompt: "Mely állítások igazak a szabadgyökerű faiskolai áruk vermelőben történő tárolására?",
+        prompt: "Mely állítások igazak a vermelőre?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Az áru a talajszint felett részben takartan helyezkedik el",
-          "Megvédi a gyökereket a kiszáradástól",
-          "Kizárólag vetőmagvak hosszú távú tárolására szolgál",
-          "A kitermelt oltványokat 24 óráig szabadon hagyják száradni előtte",
-          "Köpenyhűtéssel szabályozzák benne a hőmérsékletet"
+          "Kizárólag vetőmagok többéves tárolására használják",
+          "Az áru a talajszint felett részben takartan áll benne",
+          "Megvédi a szabadgyökerű áru gyökérzetét a kiszáradástól",
+          "Köpenyhűtéssel tartja 0 °C alatt a gyökérzónát",
+          "Kitermelés után csak 24 óra szikkasztással kerül bele az áru"
         ],
-        correct: [0, 1],
-        explanation: "A vermelő szabadgyökerű csemeték és fák tárolására szolgál, ahol az áru a talajszint felett részben takartan áll, védve a kiszáradástól. Kitermelés után 1 órán belül vermelőbe kell vinni az oltványokat."
+        correct: [1, 2],
+        explanation: "A vermelőben a szabadgyökerű áru a talajszint felett részben takartan áll, ami védi a kiszáradástól; az oltványokat kitermelés után 1 órán belül vermelőbe kell vinni."
       },
       {
         id: "s1q19",
@@ -487,12 +487,12 @@ window.FAISKOLA_TEST_SETS.push(
         diagram: "fasdugvany_vagas",
         options: [
           "Hajtásdugvány leveleinek kurtítása",
-          "Fás dugvány helyes metszlapjainak kialakítása",
           "Szemre metszés tavaszi munkaművelete",
+          "Fás dugvány metszlapjainak kialakítása",
           "Angolnyelves párosítás előkészítése"
         ],
-        correct: [1],
-        explanation: "Az ábra a 15–30 cm-es fás dugvány vágásmódját mutatja: alul rügy alatt egyenes, felül rügy felett ferde metszlappal."
+        correct: [2],
+        explanation: "Az ábra a 15–30 cm-es fás dugvány helyes vágását mutatja: alul rügy alatt egyenes, felül rügy felett ferde metszlappal."
       },
       {
         id: "s1q20",
@@ -500,13 +500,13 @@ window.FAISKOLA_TEST_SETS.push(
         prompt: "Melyik faiskolai nevelési eljárást ábrázolja az alábbi séma?",
         diagram: "knipp_fa",
         options: [
+          "Knipp-fa nevelése",
           "Légbujtás kialakítása",
-          "Törzsmegújított (Knipp-) fa nevelése",
-          "Feltöltéses bujtás bakhátolása",
+          "Feltöltéses bujtás",
           "Vesszőfektetéses szaporítás"
         ],
-        correct: [1],
-        explanation: "A rajz a Knipp-fa (törzsmegújított oltvány) kialakítását mutatja: az egyéves oltvány visszavágásával szélesebb szögállású, korán termőre forduló oldalágak alakulnak ki."
+        correct: [0],
+        explanation: "A rajz a törzsmegújított (Knipp-) fa nevelését mutatja: az egyéves oltvány visszavágásával szélesebb szögállású, korán termőre forduló oldalágak alakulnak ki."
       }
     ]
   },
@@ -525,82 +525,82 @@ window.FAISKOLA_TEST_SETS.push(
       {
         id: "s2q1",
         type: "single",
-        prompt: "Mi a különbség a növényi szaporodás és a szaporítás fogalma között?",
+        prompt: "Mi a lényegi különbség a növényi szaporodás és a szaporítás között?",
         options: [
-          "A szaporodás csak ivartalan, a szaporítás csak ivaros folyamat",
-          "A szaporodás természetes biológiai folyamat, míg a szaporítás emberi tevékenység termesztési célból",
-          "A szaporodás csak fás növényeknél, a szaporítás csak lágyszárúaknál létezik",
-          "Nincs tartalmi különbség a két fogalom között"
+          "A szaporodás ivartalan, a szaporítás kizárólag ivaros folyamat",
+          "A szaporodás fás növényeknél, a szaporítás lágyszárúaknál értelmezhető",
+          "A szaporodás természetes folyamat, a szaporítás emberi tevékenység",
+          "A szaporodás klónt hoz létre, a szaporítás mindig populációt ad"
         ],
-        correct: [1],
-        explanation: "Szaporodás során a növény természetes úton hoz létre utódokat; a szaporítás tudatos emberi tevékenység termesztési célból, a szaporodási és regenerációs folyamatok hasznosításával."
+        correct: [2],
+        explanation: "A szaporodás természetes biológiai folyamat, míg a szaporítás termesztési célú emberi tevékenység a szaporodási és regenerációs folyamatok hasznosításával."
       },
       {
         id: "s2q2",
         type: "multi",
-        prompt: "Mely maggal történő szaporításmódok eredményeznek az anyanövénnyel azonos genetikai állományú utódokat?",
+        prompt: "Mely maggal történő szaporításmódok adnak az anyanövénnyel azonos genomú utódokat?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Ivaros úton létrejött mag",
+          "Ivaros úton képződött mag",
           "Apomiktikus mag",
-          "Szomatikus embriogenezissel létrehozott mesterséges mag",
-          "Idegentermékenyüléssel képződött vetőmag"
+          "Idegentermékenyüléssel képződött mag",
+          "Szomatikus embriogenezissel létrehozott mesterséges mag"
         ],
-        correct: [1, 2],
-        explanation: "Nem minden mag ivaros folyamat eredménye! Az apomiktikus mag (megtermékenyítés nélkül, pl. nucelláris embrió) és a szomatikus embriogenezis (mesterséges mag) egyaránt az anyanövénnyel azonos genomot ad."
+        correct: [1, 3],
+        explanation: "Az apomiktikus mag (megtermékenyítés nélkül, pl. nucelláris embrió) és a szomatikus embriogenezis (mesterséges mag) egyaránt az anyanövénnyel azonos genetikai állományt ad."
       },
       {
         id: "s2q3",
         type: "multi",
-        prompt: "Melyek az ivaros (maggal történő) szaporítás fő előnyei a kertészetben?",
+        prompt: "Melyek az ivaros szaporítás fő kertészeti előnyei?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "A populáció elaszticitása nagyobb, jobban alkalmazkodik a környezeti hatásokhoz",
-          "Minden értékes fajta tulajdonságait 100%-ban változtatás nélkül rögzíti",
-          "Több faj esetében (pl. alma, citrusfélék) a magoncok vírusmentesek",
-          "Magnélküli fajták (pl. egyes szőlők, füge) egyetlen szaporítási módja",
-          "Különleges szaporítóberendezéseket és magas költséget igényel"
+          "Nagyobb populációs elaszticitás a környezeti hatásokkal szemben",
+          "Egyetlen kiemelt genotípus 100%-os változtatás nélküli megőrzése",
+          "Több fajnál (alma, citrusfélék) a magoncok vírusmentessége",
+          "Magnélküli fajták (pl. füge, egyes szőlők) biztonságos szaporítása",
+          "A juvenilis szakasz teljes átugrása a gyorsabb termőre fordulásért"
         ],
         correct: [0, 2],
-        explanation: "Az ivaros szaporítás olcsó tömegszaporítást tesz lehetővé, a populáció genetikai elaszticitása jobb, és több fajnál (alma, citrusfélék) a szűk köldökjáraton nem jut át a vírus, így a magoncok vírusmentesek."
+        explanation: "Az ivaros szaporítás olcsó tömegszaporítás, nagyobb a populáció elaszticitása, és több fajnál (pl. alma, citrusfélék) a szűk köldökjáraton nem jut át a vírus."
       },
       {
         id: "s2q4",
         type: "single",
         prompt: "A magtermesztés genetikai alapjaira melyik állítás NEM igaz?",
         options: [
-          "Az anyanövény genomja meghatározó: homozigóta anyanövény homogén populációt ad",
-          "Az öntermékeny fák magoncai mindig erősebb növekedésűek és homogénebbek, mint az idegentermékenyülők",
-          "A pollenadó befolyásolja a mag minőségét, csírázóképességét és a csemete tulajdonságait",
-          "Öntermékenyülő anyanövények magoncpopulációja beltenyésztéses leromlást mutathat"
+          "Homozigóta anyanövény adott tulajdonságra homogén utódokat ad",
+          "A pollenadó befolyásolja a mag minőségét és a csemete tulajdonságait",
+          "Az öntermékenyülés beltenyésztéses leromlást eredményezhet",
+          "Az öntermékeny fák magoncai mindig erősebbek az idegenmegporzottaknál"
         ],
-        correct: [1],
-        explanation: "Elterjedt tévhit, hogy az öntermékeny fák magoncai homogénebbek: valójában beltenyésztéses leromlás miatt gyengébbek lehetnek, míg az idegen megporzás fenotípusban homogén és erős növekedésű magoncpopulációt adhat."
+        correct: [3],
+        explanation: "Elterjedt tévhit, hogy az öntermékeny fák magoncai jobbak/homogénebbek: gyakran beltenyésztéses leromlást mutatnak, míg az idegen megporzás erős és homogén magoncpopulációt adhat."
       },
       {
         id: "s2q5",
         type: "order",
-        prompt: "Állítsa növekvő ellenőrzöttségi és genetikai szabályozhatósági sorrendbe a fás növények magforrásait (fent a legkevésbé szabályozott):",
+        prompt: "Állítsa növekvő szabályozhatósági sorrendbe a fás növények magforrásait (fent a legkevésbé szabályozott):",
         options: [
-          ["Kijelölt állományok, hagyásfák", "Természetes állományok", "Magtermő ültetvények (plantázsok)"],
-          ["Természetes állományok", "Kijelölt, ellenőrzött állományok és hagyásfák", "Magtermő ültetvények (plantázsok)"],
-          ["Magtermő ültetvények", "Kijelölt állományok", "Természetes állományok"]
+          ["Kijelölt állományok, hagyásfák", "Természetes állományok", "Magtermő ültetvények"],
+          ["Magtermő ültetvények", "Kijelölt állományok, hagyásfák", "Természetes állományok"],
+          ["Természetes állományok", "Kijelölt állományok, hagyásfák", "Magtermő ültetvények"]
         ],
-        correct: [1],
-        explanation: "1. Természetes állományok (genetika és egészség nem szabályozható), 2. Kijelölt állományok/hagyásfák (fenotípus és egészség ellenőrizhető, megporzás nem vagy alig), 3. Magtermő ültetvények (genetikai összetétel és egészségi állapot is szabályozható)."
+        correct: [2],
+        explanation: "1. Természetes állományok (nem szabályozható), 2. Kijelölt állományok és hagyásfák (fenotípus és egészség ellenőrizhető), 3. Magtermő ültetvények (genetikai összetétel és egészség is szabályozható)."
       },
       {
         id: "s2q6",
         type: "single",
-        prompt: "Melyik magplantázs-típust létesítik utódvizsgálati eredmények alapján meghatározott összetétellel és megporzási rendszerrel?",
+        prompt: "Melyik magplantázst létesítik utódvizsgálati eredmények alapján meghatározott megporzási rendszerrel?",
         options: [
-          "Közönséges magoncplantázs",
-          "Szelektált plantázs",
           "Elit plantázs",
-          "Természetes hagyásfa-állomány"
+          "Szelektált plantázs",
+          "Közönséges magoncplantázs",
+          "Hagyásfa-állomány"
         ],
-        correct: [2],
-        explanation: "Az elit plantázs utódvizsgálati eredmények alapján meghatározott összetételű és megporzási rendszerű (lehet hibrid, öntermékenyülő vagy 50–100 klónos pánmiktikus erdészeti plantázs)."
+        correct: [0],
+        explanation: "Az elit plantázs utódvizsgálati eredmények alapján meghatározott összetételű és megporzási rendszerű (hibrid, öntermékenyülő vagy 50–100 klónos pánmiktikus)."
       },
       {
         id: "s2q7",
@@ -609,169 +609,169 @@ window.FAISKOLA_TEST_SETS.push(
         options: [
           "Kiváló fenotípusú anyanövények magoncaiból",
           "Kiváló fenotípusú anyanövények vegetatív szaporulatából",
-          "Véletlenszerűen gyűjtött erdei csemetékből",
-          "Kizárólag beltenyésztett I1 magoncokból"
+          "Utódvizsgált pánmiktikus klónok F1 hibrid magvaiból",
+          "Természetes parkállományból gyűjtött csemetékből"
         ],
         correct: [1],
-        explanation: "A közönséges magoncplantázs magoncokból, a szelektált plantázs pedig kiváló fenotípusú anyanövények vegetatív szaporulatából áll."
+        explanation: "A közönséges magoncplantázst kiváló fenotípusú anyanövények magoncaiból, a szelektált plantázst pedig vegetatív szaporulatukból létesítik."
       },
       {
         id: "s2q8",
         type: "single",
-        prompt: "Miért célszerű sajátgyökerű ültetési anyagot (vagy jól megkülönböztethető alanyon lévő oltványt) használni magtermő ültetvény létesítésekor?",
+        prompt: "Miért érdemes sajátgyökerű ültetési anyagot választani magtermő ültetvény létesítésekor?",
         options: [
           "Mert a sajátgyökerű fák soha nem igényelnek növényvédelmet",
-          "Mert az alany sarjai virágzó állapotban idegen pollen immigrációjának veszélyét jelentik",
-          "Mert az oltott fák nem hoznak csírázóképes magot",
-          "Mert így nincs szükség izolációs távolságra"
+          "Mert a virágzó alany-sarjak idegen pollent adhatnak",
+          "Mert az oltott fák magvai elveszítik csírázóképességüket",
+          "Mert így nem szükséges betartani az izolációs távolságot"
         ],
         correct: [1],
-        explanation: "Ha az alany sarjat hajt és az virágzik, nem kívánt idegen pollent juttathat a megporzásba, ami elrontja a magpopuláció genetikai összetételét."
+        explanation: "Az alany sarjai virágzó állapotban idegen pollen immigrációjának veszélyét jelentik, ezért sajátgyökerű anyagot vagy jól megkülönböztethető alanyt (pl. vöröslevelű) alkalmaznak."
       },
       {
         id: "s2q9",
         type: "single",
-        prompt: "Mekkora izolációs távolság szükséges idegentermékenyülő fajok magtermő ültetvényénél a környező azonos vagy rokon fajú potenciális pollenadó fáktól?",
-        options: ["100 m", "250 m", "1000 m", "50 m"],
-        correct: [2],
-        explanation: "Idegentermékenyülőknél 1000 m izolációs távolság szükséges mind az idegen pollen, mind a vírusfertőzés elkerülése érdekében."
+        prompt: "Mekkora izolációs távolság szükséges idegentermékenyülő fajok magtermő ültetvényénél?",
+        options: ["100 m", "250 m", "500 m", "1000 m"],
+        correct: [3],
+        explanation: "Idegentermékenyülő fajok magtermő ültetvényénél 1000 m izolációs távolság szükséges a potenciális idegen pollenadók és a vírusfertőzés kizárására."
       },
       {
         id: "s2q10",
         type: "multi",
-        prompt: "Mely két tápelem ellátottsága kiemelt jelentőségű a magtermő ültetvények tápanyag-gazdálkodásában?",
+        prompt: "Mely két tápelem ellátottsága kiemelt jelentőségű a magtermő ültetvényekben?",
         hint: "Két jó válasz lehetséges",
-        options: ["Nitrogén (N)", "Foszfor (P)", "Kálium (K)", "Nátrium (Na)", "Klór (Cl)"],
-        correct: [1, 2],
-        explanation: "A magtermő ültetvényekben a talajvizsgálatokon alapuló tápanyag-gazdálkodás során a kálium (K) és a foszfor (P) ellátottság kiemelt jelentőségű a termés- és magképzéshez."
+        options: ["Nitrogén (N)", "Kálium (K)", "Nátrium (Na)", "Foszfor (P)", "Klór (Cl)"],
+        correct: [1, 3],
+        explanation: "A magtermő ültetvények tápanyag-gazdálkodásában a talajvizsgálatokra alapozott kálium- (K) és foszforellátottság (P) kiemelt jelentőségű."
       },
       {
         id: "s2q11",
         type: "single",
-        prompt: "Milyen metszést alkalmaznak a magtermő ültetvényben a korona kialakítása után?",
+        prompt: "Milyen metszésmódot alkalmaznak a magtermő ültetvényben a korona kialakítása után?",
         options: [
-          "Minden évben erős ifjító visszavágást",
           "Csak ritkító metszést",
-          "Folyamatos tőkefejre vágást",
-          "Egyáltalán nem metszik, és a tősarjakat is meghagyják"
+          "Évenkénti tőkefejre vágást",
+          "Erős korona-visszametszést",
+          "Rendszeres sövénynyírást"
         ],
-        correct: [1],
-        explanation: "A korona kialakítása után a magtermő ültetvényben csak ritkító metszést végeznek (emellett a tősarjakat rendszeresen eltávolítják)."
+        correct: [0],
+        explanation: "A korona kialakítása után a magtermő ültetvényben csak ritkító metszést végeznek, és rendszeresen eltávolítják a tősarjakat."
       },
       {
         id: "s2q12",
         type: "single",
-        prompt: "Mi jellemző a gyümölcsszüretre és a feldolgozásra magtermesztés céljából?",
+        prompt: "Melyik állítás igaz a magtermesztési célú gyümölcsszüretre és feldolgozásra?",
         options: [
-          "Az érésgyorsító etilén használata kifejezetten ajánlott",
-          "A feldolgozás során az erjedés általában kerülendő (kivétel a vadalma és vadkörte gyümölcshúsának puhítása)",
-          "Minden fajt zöld, éretlen állapotban egyszerre rázógéppel szednek",
-          "A húsos terméseket feldolgozás előtt 2 hétig meleg helyen tárolják"
+          "Az etilénes érésgyorsítás növeli a vetőmag csírázóképességét",
+          "A húsos terméseket feldolgozás előtt 10–14 napig érlelik melegben",
+          "Az erjedés kerülendő, kivéve a vadalma és vadkörte húsának puhítását",
+          "A dió és a mandula magburkát mindig savas maratással távolítják el"
         ],
-        correct: [1],
-        explanation: "Etilénes érésgyorsítás nem ajánlott, a lédús terméseket 1–2 napon belül feldolgozzák, és az erjedés kerülendő (kivéve a vadalma, vadkörte húsának kíméletes puhítását)."
+        correct: [2],
+        explanation: "Etilénes érésgyorsítás nem ajánlott, a lédús terméseket 1–2 napon belül feldolgozzák, és az erjedés kerülendő (kivétel a vadalma és vadkörte gyümölcshúsának puhítása)."
       },
       {
         id: "s2q13",
         type: "single",
-        prompt: "Milyen érettségi állapotban gyűjtik a vadrózsa (csipkebogyó) termését magtermesztés céljából?",
+        prompt: "Milyen érettségi állapotban gyűjtik a vadrózsa (csipkebogyó) termését magnyerés céljából?",
         options: [
-          "Túlérett, megfagyott állapotban (XII–I.)",
-          "Viaszérésben (VIII–IX.)",
-          "Virágzás után közvetlenül (VI.)",
-          "Kora tavasszal, áttelelés után (III.)"
+          "Kora nyáron, zöld állapotban",
+          "Viaszérésben, augusztus–szeptemberben",
+          "Dércsípett állapotban, decemberben",
+          "Áttelelés után, kora tavasszal"
         ],
         correct: [1],
-        explanation: "A vadrózsa termését viaszérésben (VIII–IX. hónapban) gyűjtik, amikor a terméshús is értékesíthető és a magnyugalom még kevésbé mély."
+        explanation: "A vadrózsa termését viaszérésben (VIII–IX.) gyűjtik; ekkor a terméshús is értékesíthető, és a mag előkészítése kedvezőbb."
       },
       {
         id: "s2q14",
         type: "single",
-        prompt: "Melyik a kakukktojás a rövid életű magvak (néhány nap–hónap csírázóképesség) példái közül?",
-        options: ["Nyár (Populus)", "Fűz (Salix)", "Juhar (Acer)", "Kemény maghéjú pillangósok (akác/Robinia)", "Szil (Ulmus)"],
-        correct: [3],
-        explanation: "A tavasszal/kora nyáron érő nyár, fűz, juhar és szil magvai rövid életűek, míg a kemény maghéjú magvak hosszú élettartamúak (15–20, akár 75–100 év)."
+        prompt: "Melyik a kakukktojás a rövid életű magvak (néhány nap–hónap csírázóképesség) között?",
+        options: ["Nyár (Populus)", "Fűz (Salix)", "Akác (Robinia)", "Juhar (Acer)", "Szil (Ulmus)"],
+        correct: [2],
+        explanation: "A tavasszal/kora nyáron érő nyár, fűz, juhar és szil magvai rövid életűek, míg a kemény maghéjú fajok (pl. pillangósok/akác) hosszú élettartamúak (akár évtizedekig)."
       },
       {
         id: "s2q15",
         type: "single",
-        prompt: "Milyen hőmérsékleten és nedvességtartalom mellett tárolják a legtöbb hűtést igénylő faiskolai vetőmagot hűtött tárolóban?",
+        prompt: "Milyen feltételekkel tárolják a hűtést igénylő faiskolai vetőmagok többségét hűtött tárolóban?",
         options: [
           "1–5 °C-on, 3–8% mag-nedvességtartalommal",
-          "18–22 °C-on, 30–40% mag-nedvességtartalommal",
-          "-18 °C-on, 50% mag-nedvességtartalommal",
-          "10–15 °C-on, 60% mag-nedvességtartalommal"
+          "10–15 °C-on, 20–25% mag-nedvességtartalommal",
+          "-18 °C-on, 35–40% mag-nedvességtartalommal",
+          "18–22 °C-on, 15–18% mag-nedvességtartalommal"
         ],
         correct: [0],
-        explanation: "Hűtött magtárolóban általában 3–8% nedvességtartalmú magvakat tárolnak 1–5 °C-on, 20–65% relatív páratartalom mellett (légmentes tartályban akár disszikánssal, pl. kobalt-kloridos szilikagéllel)."
+        explanation: "Hűtött magtárolóban jellemzően 3–8% nedvességtartalmú magvakat tárolnak 1–5 °C-on, 20–65% relatív páratartalom mellett."
       },
       {
         id: "s2q16",
         type: "multi",
-        prompt: "Mely fajok magvai igényelnek nyirkos, hideg (0–10 °C) tárolást magas relatív páratartalom mellett?",
+        prompt: "Mely nemzetségek magvai igényelnek nyirkos, hideg (0–10 °C) tárolást?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Quercus (tölgy)",
-          "Corylus (mogyoró)",
-          "Amorpha fruticosa",
-          "Tilia (hárs) szobahőmérsékletű száraz tárolással",
-          "Szárazon tárolt fenyőmagvak 1% víztartalommal"
+          "Amorpha",
+          "Quercus",
+          "Tilia",
+          "Corylus",
+          "Robinia"
         ],
-        correct: [0, 1],
-        explanation: "A rövid életű, kiszáradásra érzékeny magvakat – például Acer saccharinum, Corylus (mogyoró), Quercus (tölgy) – nyirkos, hideg (0–10 °C) körülmények között tároljuk."
+        correct: [1, 3],
+        explanation: "A kiszáradásra érzékeny, rövid életű magvak – például Quercus (tölgy), Corylus (mogyoró), Acer saccharinum – nyirkos, hideg (0–10 °C) tárolást igényelnek."
       },
       {
         id: "s2q17",
         type: "single",
-        prompt: "Milyen kártevő rajzását kell kiemelten figyelembe venni a magvak kelése után a magiskolában?",
+        prompt: "Melyik kártevő rajzását kell kiemelten figyelembe venni a magvak kelése után a magiskolában?",
         options: [
-          "Cserebogár",
-          "Szőlőmoly",
           "Almamoly",
-          "Levéltetű kizárólag télen"
+          "Szőlőmoly",
+          "Kaliforniai pajzstetű",
+          "Cserebogár"
         ],
-        correct: [0],
-        explanation: "A magvak kelése után a legveszélyesebb talajlakó/kártevő veszély a cserebogár (és pajorjai), ezért rajzását figyelembe kell venni; emellett a palántadőlést okozó gombák is veszélyesek."
+        correct: [3],
+        explanation: "A magvak kelése után a legveszélyesebb kártevő a cserebogár (és lárvái), ezért rajzását és talajvédelmét kiemelten figyelembe kell venni."
       },
       {
         id: "s2q18",
         type: "single",
-        prompt: "Miért fontos a méhek kihelyezése a magtermő ültetvénybe virágzáskor?",
+        prompt: "Milyen anyaggal keverik gyakran a légmentesen zárt tartályban tárolt vetőmagokat a nedvesedés ellen?",
         options: [
-          "A levéltetvek elriasztása miatt",
-          "A megfelelő és egyenletes megporzás, valamint a nagyobb maghozam biztosítására",
-          "A maghéj felpuhítására",
-          "A tősarjak növekedésének gátlására"
+          "Talkumporral",
+          "Szilikagéllel",
+          "Tőzegmohával",
+          "Mészporral"
         ],
         correct: [1],
-        explanation: "A virágzási időszakban kihelyezett méhek biztosítják a megbízható megporzást és magasabb magtermést (még részben öntermékeny fajoknál is növeli a termést)."
+        explanation: "Légmentesen lezárt tartályokban (5–8% opt. nedvességtartalom) disszikánsokkal – például kobalt-kloriddal kezelt szilikagéllel – akadályozzák meg a magvak nedvesedését."
       },
       {
         id: "s2q19",
         type: "single",
-        prompt: "Melyik, a magvak előkészítéséhez kapcsolódó eljárást ábrázolja a rajz?",
+        prompt: "Melyik faiskolai létesítmény sematikus metszetét ábrázolja a rajz?",
         diagram: "retegezogodor",
         options: [
-          "Magtisztítás úsztatással",
-          "Rétegezőgödör kialakítása",
+          "Bujtvány-anyatelep bakhátolása",
           "Emelt ágyásos magvetés",
-          "Fás dugványok vermelése"
+          "Rétegezőgödör",
+          "Konténeres vízbegyűjtő akna"
         ],
-        correct: [1],
-        explanation: "Az ábra a szabadföldi rétegezőgödröt mutatja pocok elleni hálóval kibélelve, váltakozó rétegzőközeg (homok/fűrészpor) és magrétegekkel, felül közeggel lezárva."
+        correct: [2],
+        explanation: "Az ábra a pocokhálóval kibélelt rétegezőgödröt mutatja, váltakozó rétegzőközeg- és magrétegekkel, felül közeggel lezárva."
       },
       {
         id: "s2q20",
         type: "single",
-        prompt: "Melyik vegetatív szaporításmód látható az ábrán (amely ellentéte az ivaros magvetésnek)?",
+        prompt: "Melyik vegetatív szaporítási eljárás látható az ábrán?",
         diagram: "kozonseges_bujtas",
         options: [
-          "Közönséges bujtás",
           "Feltöltéses bujtás",
+          "Közönséges bujtás",
           "Fejbujtás",
           "Légbujtás"
         ],
-        correct: [0],
+        correct: [1],
         explanation: "A rajz a közönséges bujtást mutatja: az anyanövény egy vesszőjét leívelik a talajba, rögzítik, majd a meggyökeresedett egyedet leválasztják."
       }
     ]
@@ -791,252 +791,253 @@ window.FAISKOLA_TEST_SETS.push(
       {
         id: "s3q1",
         type: "single",
-        prompt: "Melyik nemzetközi szervezet előírásai alapján végzik a vetőmagok vizsgálatát?",
-        options: ["UPOV", "ISTA", "ENA", "NÉBIH"],
-        correct: [1],
-        explanation: "A magvizsgálatokat a Magvizsgálók Nemzetközi Egyesülete (ISTA) által megadott szabványos módszerek alapján végzik."
+        prompt: "Melyik nemzetközi szervezet szabályai alapján végzik a hivatalos magvizsgálatokat?",
+        options: ["UPOV", "ENA", "ISTA", "OMMI"],
+        correct: [2],
+        explanation: "A vetőmagok vizsgálatát a Magvizsgálók Nemzetközi Egyesülete (ISTA) által kidolgozott szabványos módszerek alapján végzik."
       },
       {
         id: "s3q2",
         type: "single",
-        prompt: "Hány százalékos tisztaságot várnak el az elsőosztályú gyümölcstermő vetőmagoktól (a vadkörte kivételével)?",
-        options: ["75%", "85%", "98%", "60%"],
-        correct: [2],
-        explanation: "Elsőosztályú gyümölcstermő vetőmagoknál (kivéve vadkörte) a tisztasági követelmény 98 tömeg%."
+        prompt: "Mekkora tisztaságot írnak elő az elsőosztályú gyümölcstermő vetőmagoknál (vadkörte kivételével)?",
+        options: ["98%", "90%", "85%", "75%"],
+        correct: [0],
+        explanation: "Elsőosztályú gyümölcstermő vetőmagoknál (kivéve a vadkörtét) a megkövetelt tisztaság 98 tömeg%."
       },
       {
         id: "s3q3",
         type: "single",
-        prompt: "Miért szárítják az olajos magvakat víztartalom-meghatározáskor alacsonyabb hőmérsékleten (103 °C, 17 óra) a szokásos 130 °C (1–4 óra) helyett?",
+        prompt: "Miért alkalmazzák a 103 °C-os (17 órás) szárítást az olajos magvak víztartalom-vizsgálatánál?",
         options: [
-          "Mert 130 °C-on a magvak kicsíráznának",
-          "Az illékony olajtartalom elpárolgásának elkerülése érdekében",
-          "Mert az olajos magvak nem tartalmaznak vizet",
-          "Csak az energiamegtakarítás miatt"
+          "A maghéj mechanikai szétrepedésének megelőzésére",
+          "Az olajtartalom elpárolgásának elkerülésére",
+          "A keményítő cukorrá alakulásának lassítására",
+          "A magvak utóérésének felgyorsítására"
         ],
         correct: [1],
-        explanation: "Olajos magvaknál 103 °C-on 17 órás szárítást alkalmaznak, hogy az olajtartalom ne párologjon el és ne torzítsa a víztartalom-mérést."
+        explanation: "A szokásos 130 °C (1–4 óra) helyett az olajos magvakat 103 °C-on 17 órán át szárítják, hogy az illékony olajok ne párologjanak el és ne hamisítsák meg a mérést."
       },
       {
         id: "s3q4",
         type: "single",
         prompt: "Mit mutat ki a TTC-próba a magvizsgálat során?",
         options: [
-          "A mag vírusmentességét",
-          "Az élő szövetek légzési aktivitását (életképességét) vörös elszíneződéssel",
-          "A mag pontos víztartalmát tömegszázalékban",
-          "A maghéj keménységét"
+          "A magvak fajtaazonosságát",
+          "A magvak vírusmentességét",
+          "A maghéj vízáteresztő képességét",
+          "Az élő szövetek életképességét"
         ],
-        correct: [1],
+        correct: [3],
         explanation: "A TTC-teszt biokémiai életképességi vizsgálat: az élő szövetek légzési enzimjei hatására a TTC vörösre színeződik. Fémzárolt vetőmag kereskedelmi forgalomba hozatalánál elvégzendő."
       },
       {
         id: "s3q5",
         type: "multi",
-        prompt: "Mely eljárások tartoznak a GYORS életképességi magvizsgálatok közé?",
+        prompt: "Mely módszerek tartoznak a GYORS (üzemi) életképességi vizsgálatok közé?",
         hint: "Két jó válasz lehetséges",
         options: [
+          "Röntgenográfia",
           "Töréspróba",
+          "Kimetszett embrió vizsgálata",
           "Úsztatási próba",
-          "ELISA teszt",
-          "Kimetszett embrió laboratóriumi csíráztatása",
-          "Röntgenográfia"
+          "TTC-próba"
         ],
-        correct: [0, 1],
-        explanation: "A gyors (üzemi) életképességi vizsgálatok közé a töréspróba, a felmetszés és az úsztatási próba tartozik; a TTC, röntgenográfia és kimetszett embrió laborvizsgálat."
+        correct: [1, 3],
+        explanation: "A gyors életképességi vizsgálatok a töréspróba, a felmetszés és az úsztatási próba; a TTC, a röntgenográfia és a kimetszett embrió laboratóriumi vizsgálatok."
       },
       {
         id: "s3q6",
         type: "single",
-        prompt: "Melyik magnyugalmi típusra jellemző, hogy a megfásodott csonthéj átengedi a vizet és a gázokat, de mechanikailag akadályozza a duzzadó mag kiterjedését?",
+        prompt: "Melyik magnyugalmi típusnál jut be a víz és a gáz a csonthéjon át, de a kemény héj nem engedi a mag kiterjedését?",
         options: [
           "Fizikai magnyugalom",
-          "Mechanikai magnyugalom",
           "Morfológiai magnyugalom",
-          "Inhibitorok kiváltotta nyugalom"
+          "Mechanikai magnyugalom",
+          "Fiziológiai mélynyugalom"
         ],
-        correct: [1],
-        explanation: "Mechanikai magnyugalomnál a vízfelvétel és gázcsere lehetséges, de a kemény csonthéj nem engedi a mag kiterjedését (rétegezés során a talaj és mikroorganizmusok puhítják fel). Fizikai magnyugalomnál maga a maghéj vízzáró."
+        correct: [2],
+        explanation: "Mechanikai magnyugalomnál a vízfelvétel és gázcsere lehetséges, de a megfásodott csonthéj gátolja a duzzadó mag tágulását (rétegezéskor a mikroorganizmusok puhítják fel)."
       },
       {
         id: "s3q7",
         type: "single",
-        prompt: "Hogyan szüntethető meg a fizikai magnyugalom (víz- és gázát nem eresztő maghéj)?",
+        prompt: "Hogyan szüntethető meg a fizikai magnyugalom?",
         options: [
-          "Szkarifikálással, koptatással, maratással, forrázással vagy feltöréssel",
-          "Kizárólag 18 °C-os száraz szobai tárolással",
-          "A maghéj viaszolásával",
-          "Azonnali mélyfagyasztással"
+          "Szkarifikálással, koptatással, maratással vagy forrázással",
+          "Hosszú, 18–20 °C-os száraz szobahőmérsékletű tárolással",
+          "Többszöri vizes átmosással és a gyümölcshús eltávolításával",
+          "Kizárólag 1–3 hónapos hideg, nyirkos hűtőtárolással"
         ],
         correct: [0],
-        explanation: "A fizikai magnyugalom a vízzáró maghéj elvékonyításával, szkarifikálásával, koptatásával, savas maratásával, áztatásával/forrázásával vagy feltörésével oldható fel."
+        explanation: "A fizikai magnyugalom oka a víz- és gázát nem eresztő maghéj, amelyet szkarifikálással, koptatással, maratással, áztatással, forrázással vagy feltöréssel szüntetnek meg."
       },
       {
         id: "s3q8",
         type: "single",
-        prompt: "Melyik magnyugalmi típusnál fejlődik az embrió a mag vízfelvétele után még csírázás nélkül (mert a mag leválásakor még fejletlen), pl. Fraxinus vagy Euonymus esetében?",
+        prompt: "Melyik magnyugalmi típusra jellemző, hogy a mag leválásakor az embrió még nincs teljesen kifejlődve (pl. Fraxinus, Euonymus)?",
         options: [
-          "Fizikai magnyugalom",
+          "Mechanikai magnyugalom",
           "Morfológiai magnyugalom",
           "Másodlagos magnyugalom",
-          "Kizárólag mechanikai nyugalom"
+          "Inhibitorok kiváltotta nyugalom"
         ],
         correct: [1],
-        explanation: "Morfológiai magnyugalom esetén az embrió a mag érésekor még nem teljesen fejlett; magasabb hőmérsékletű nedves periódus, majd hideghatás szükséges (pl. Fraxinus, Euonymus)."
+        explanation: "Morfológiai magnyugalomnál az embrió még fejletlen a mag leválásakor; magasabb hőmérsékletű nedves periódus során fejeződik be a fejlődése, majd hideghatás követi."
       },
       {
         id: "s3q9",
         type: "single",
-        prompt: "Melyik állítás NEM igaz a fiziológiai mélynyugalomra (embriónyugalom)?",
+        prompt: "Melyik állítás NEM igaz a fiziológiai mélynyugalomra?",
         options: [
-          "Mérsékelt övi, ősszel érő fás növényeknél gyakori",
-          "1–3 hónapos nyirkos, levegős, hideg kezeléssel (rétegezéssel) oldható fel",
-          "Hideghatás nélkül is teljesen normális, erős növekedésű csíranövények fejlődnek",
-          "A rétegezés közbeni kiszáradás másodlagos magnyugalmat idézhet elő"
+          "Ősszel érő, mérsékelt övi fás növényeknél gyakori",
+          "1–3 hónapos hideg, nyirkos, levegős kezeléssel oldható fel",
+          "Hideghatás nélkül is teljes értékű, erős magoncok fejlődnek",
+          "Közbeni kiszáradás másodlagos magnyugalmat válthat ki"
         ],
         correct: [2],
-        explanation: "Fiziológiai mélynyugalomnál hideghatás nélkül a csírázás elmarad, vagy (pl. kimetszett embriónál) a csíranövények törpék maradnak."
+        explanation: "Fiziológiai mélynyugalomnál (embriónyugalom) hideghatás nélkül a csírázás elmarad, vagy a csíranövények törpék maradnak."
       },
       {
         id: "s3q10",
         type: "single",
-        prompt: "Mi történik az inhibitorok (fenolok, kumarin, ABS) kiváltotta magnyugalom feloldása érdekében?",
+        prompt: "Milyen kezeléssel oldható fel az inhibitorok (fenolok, kumarin, ABS) okozta magnyugalom?",
         options: [
-          "A gyümölcshúst eltávolítják, a magot többször átmossák és áztatják",
-          "A magot a gyümölcshússal együtt kiszárítják",
-          "A magot 50%-os alkoholos IVS-oldatba mártják",
-          "A magot 130 °C-on hőkezelik"
+          "A maghéj mechanikai koptatásával",
+          "A mag 103 °C-os szárításával",
+          "A terméshús eltávolításával és átmosással",
+          "50%-os alkoholos auxinoldatba mártással"
         ],
-        correct: [0],
-        explanation: "Az inhibitorok a terméshúsban és a maghéjban halmozódnak fel; eltávolításuk a hús leszedésével, többszöri alapos átmosással és áztatással történik."
+        correct: [2],
+        explanation: "A csírázásgátló inhibitorok a terméshúsban és a maghéjban halmozódnak fel; a hús eltávolításával, többszöri átmosással és áztatással távolíthatók el."
       },
       {
         id: "s3q11",
         type: "multi",
-        prompt: "Mely helyeken végezhető el a gyakorlatban a magvak rétegezése?",
+        prompt: "Mely helyszíneken végezhető a vetőmagok rétegezése a gyakorlatban?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Rétegezőgödörben vagy téglafalú hidegágyban",
+          "Téglafalú hidegágyban vagy rétegezőgödörben",
+          "Fűtött üvegház száraz szaporítóasztalán",
           "Szabályozott légterű hűtőtárolóban",
-          "Fűtött üvegház napos asztalán szárazon",
-          "Szabadon kiterítve a talajfelszínen takarás nélkül"
+          "Takaratlanul, szabad talajfelszínre szórva"
         ],
-        correct: [0, 1],
-        explanation: "Rétegezés végezhető rétegezőgödörben, téglafalú hidegágyban, veremben/pince padozatán prizmákban, illetve legegyszerűbben szabályozott légterű hűtőtárolóban."
+        correct: [0, 2],
+        explanation: "Rétegezés történhet rétegezőgödörben, téglafalú hidegágyban, veremben/pince padozatán prizmákban, illetve legegyszerűbben szabályozott légterű hűtőtárolóban."
       },
       {
         id: "s3q12",
         type: "single",
-        prompt: "Miért kell a szabadföldi rétegezőgödörben lévő magvakat többször átforgatni?",
+        prompt: "Miért kell többször átforgatni a szabadföldi rétegezőgödörben lévő magvakat?",
         options: [
-          "Hogy a magok teljesen kiszáradjanak",
-          "A belső réteg túlzott felmelegedése (idő előtti kicsírázás) és a penészedés megelőzése érdekében",
-          "Hogy a maghéj mechanikailag összetörjön",
-          "A magvak méret szerinti osztályozása céljából"
+          "A magvak nedvességtartalmának 10% alá szárítása miatt",
+          "A kemény csonthéj mechanikai összetörése érdekében",
+          "A magvak méret szerinti osztályozásának előkészítésére",
+          "A belső felmelegedés és penészedés ellen"
         ],
-        correct: [1],
-        explanation: "Napsütésben a rétegzőközeg belső része átmelegedhet, ami idő előtti csírázáshoz vagy penészedéshez vezethet, ezért többször át kell forgatni."
+        correct: [3],
+        explanation: "Napsütésben a gödör belső rétege átmelegedhet, amitől idő előtt kicsíráznának a magok, illetve befülledhetnek és penészedhetnek."
       },
       {
         id: "s3q13",
         type: "single",
-        prompt: "Mit jelöl a magcsemete-termesztésben az '1/1' jelölés?",
+        prompt: "Mit jelent a magcsemetéknél az '1x0' jelölés?",
         options: [
-          "Egyéves szabadgyökerű magcsemete (a vetés évében kitermelve)",
+          "Egyéves, szabadföldben vetett, kezeletlen magcsemete",
           "Egyéves pikírozott magonc",
-          "Kétéves iskolázott magonc (1 év magiskola + 1 év erősítőiskola)",
-          "Egyéves koronás oltvány"
+          "Kétéves iskolázott magonc",
+          "Egyéves szemzett alanycsemete"
         ],
-        correct: [2],
-        explanation: "1/0 = egyéves szabadgyökerű magcsemete; 1x0 = egyéves pikírozott magonc (előcsíráztatva, gyököcske visszacsípve); 1/1 = kétéves iskolázott magonc."
+        correct: [1],
+        explanation: "1/0 = egyéves szabadgyökerű magcsemete; 1x0 = egyéves pikírozott magonc (előcsíráztatva, gyököcske visszacsípve az elágazódásért); 1/1 = kétéves iskolázott magonc."
       },
       {
         id: "s3q14",
         type: "single",
-        prompt: "Mekkora általában az ajánlott vetésmélység a szabadföldi magiskolában?",
+        prompt: "Mekkora általában a vetésmélység a szabadföldi magiskolában a mag átmérőjéhez viszonyítva?",
         options: [
-          "Mindig pontosan 10 cm, magmérettől függetlenül",
-          "A mag átmérőjének 3–4-szerese (kötött talajon és tavasszal sekélyebben, homokon és ősszel mélyebben)",
-          "A mag átmérőjének fele",
+          "A mag átmérőjének 1–1,5-szerese",
+          "A mag átmérőjének 3–4-szerese",
+          "A mag átmérőjének 6–8-szorosa",
           "A mag átmérőjének 10-szerese"
         ],
         correct: [1],
-        explanation: "A vetés mélysége általában a mag átmérőjének 3-szorosa (3–4×): nagyon kötött talajon kétszeres, könnyű homoktalajon akár négyszeres is lehet."
+        explanation: "A vetésmélység általában a mag átmérőjének 3-szorosa (3–4×): nagyon kötött talajon és tavasszal sekélyebben (2×), könnyű homoktalajon és ősszel mélyebben (4×)."
       },
       {
         id: "s3q15",
         type: "order",
-        prompt: "Állítsa növekvő gyökérnyak-átmérő szerinti sorrendbe az alanycsemeték felhasználási kategóriáit (fent a legvékonyabb):",
+        prompt: "Állítsa növekvő gyökérnyak-átmérő szerinti sorrendbe az alábbi felhasználási kategóriákat (fent a legvékonyabb):",
         options: [
-          ["12 mm felett (dió)", "9–12 mm (téli kézben oltás)", "6–9 mm (szemzés, oltás)", "3–5 mm (szemzés, erősítőiskola)"],
-          ["3–5 mm (szemzés, erősítőiskola)", "6–9 mm (szemzés, oltás)", "9–12 mm (téli kézben oltás)", "12 mm felett (jellemzően dió)"],
-          ["6–9 mm (szemzés)", "3–5 mm (erősítőiskola)", "12 mm felett (dió)", "9–12 mm (kézben oltás)"]
+          ["6–9 mm", "3–5 mm", "9–12 mm", "12 mm felett"],
+          ["3–5 mm", "6–9 mm", "9–12 mm", "12 mm felett"],
+          ["12 mm felett", "9–12 mm", "6–9 mm", "3–5 mm"]
         ],
         correct: [1],
-        explanation: "Osztályozás gyökérnyak-átmérő szerint: 3–5 mm (szemzés / erősítőiskola), 6–9 mm (szemzés / oltás), 9–12 mm (téli kézben oltás), 12 mm felett (általában dió, 12–14 mm)."
+        explanation: "3–5 mm: szemzéshez vagy erősítőiskolába; 6–9 mm: szemzéshez, esetleg oltáshoz; 9–12 mm: téli kézben oltáshoz; 12 mm felett: jellemzően dió (12–14 mm)."
       },
       {
         id: "s3q16",
         type: "multi",
-        prompt: "Mely gyümölcsfajokra jellemző a gyors vastagodás miatt a közvetlenül oltványtáblában történő magoncnevelés?",
+        prompt: "Mely fajokat vetik gyakran gyors vastagodásuk miatt közvetlenül az oltványtáblába?",
         hint: "Két jó válasz lehetséges",
-        options: ["Őszibarack", "Mandula", "Vadkörte", "Fenyőfélék", "Vadalma"],
-        correct: [0, 1],
-        explanation: "Az őszibarack és a mandula nagyon gyorsan vastagodik: tavaszi (előcsíráztatott, gyököcske-visszacsípett) vetésük után már augusztusra szemezhető méretűek lesznek az oltványtáblában."
+        options: ["Vadkörte", "Őszibarack", "Vadalma", "Mandula", "Dió"],
+        correct: [1, 3],
+        explanation: "Az őszibarack és a mandula gyorsan vastagodik: tavaszi (előcsíráztatott) ültetéssel már augusztusra szemezhető méretű csemetét adnak közvetlenül az oltványtáblában."
       },
       {
         id: "s3q17",
         type: "single",
-        prompt: "Milyen elővetemény a legalkalmasabb a szabadföldi magiskola és oltványiskola számára?",
+        prompt: "Mikor vetik üveg alá, szaporítóládába sekélyen a fenyőfélék magjait?",
         options: [
-          "Kalászos gabona",
-          "Frissen kivágott gyümölcsös",
-          "Évelő lucerna közvetlenül vetés előtt",
-          "Cukorrépa friss istállótrágyázással tavasszal"
+          "Február végén, március elején",
+          "Június közepén, július elején",
+          "Augusztus végén, szeptember elején",
+          "November végén, december elején"
         ],
         correct: [0],
-        explanation: "A kalászos gabona korán lekerül a területről, jó gyomirtó hatású, nem hagy művelést akadályozó gyökérmaradványt, és az alá kijuttatható a szerves trágya."
+        explanation: "A fenyőfélék magjait általában február végén, március elején vetik sekélyen szaporítóládába üveg alá, és a párásítás érdekében üveglappal is letakarják."
       },
       {
         id: "s3q18",
         type: "single",
-        prompt: "Melyik a kakukktojás a szabadföldi magiskolai sorelrendezési módok között?",
+        prompt: "Melyik a kakukktojás a szabadföldi magiskola sorelrendezési módjai között?",
         options: [
-          "Soros vetés (30–40 cm sortáv)",
+          "Soros vetés",
           "Ikersoros vetés",
-          "Ágyásos vetés (soros, pásztás, szórt)",
-          "T-karos sövényelrendezés"
+          "Ágyásos vetés",
+          "Barázdás-ágyásos vetés",
+          "T-karos sövény"
         ],
-        correct: [3],
-        explanation: "A T-karos elrendezés a fás dugvány-anyanövények kialakítása, míg a soros, ikersoros, ágyásos és barázdás-ágyásos vetés a magiskola sorelrendezési módjai."
+        correct: [4],
+        explanation: "A T-karos kialakítás a fásdugvány-anyanövények nevelési formája; a többi a szabadföldi magiskola vetési elrendezése."
       },
       {
         id: "s3q19",
         type: "single",
-        prompt: "Melyik magelőkészítési létesítmény metszete látható az ábrán?",
+        prompt: "Melyik magkezelési módszer metszete látható az ábrán?",
         diagram: "retegezogodor",
         options: [
-          "Téglafalú hidegágy üvegtetővel",
-          "Rétegezőgödör pocokhálóval és váltakozó rétegekkel",
-          "Konténeres telep vízbegyűjtő aknával",
-          "Bujtvány-anyatelep bakhátolása"
+          "Hidegágyas palántanevelés",
+          "Rétegezőgödör",
+          "Fás dugványok vermelése",
+          "Feltöltéses bujtás"
         ],
         correct: [1],
-        explanation: "A rajz a pocokhálóval bélelt rétegezőgödröt ábrázolja, amelyben a mag- és közeg- (homok, fűrészpor/perlit) rétegek váltakoznak."
+        explanation: "A rajz a pocokhálóval bélelt rétegezőgödröt ábrázolja, amelyben váltakozva helyezkednek el a rétegzőközeg- és magrétegek."
       },
       {
         id: "s3q20",
         type: "single",
-        prompt: "Melyik oltványiskolai műveletet mutatja az ábra, amelyet a szemzett magoncokon a 2. év tavaszán végeznek?",
+        prompt: "Melyik tavaszi oltványiskolai metszési műveletet ábrázolja a rajz?",
         diagram: "szemre_metszes",
         options: [
           "Palástra metszés",
-          "Szemre metszés",
           "Hónaljazás",
-          "Koronába csípés"
+          "Koronába csípés",
+          "Szemre metszés"
         ],
-        correct: [1],
-        explanation: "A szemre metszés során a nemes szem felett az alanyt ferdén, a szemmel ellentétes oldal felé lejtő vágással távolítják el, hogy a nemes rügy csúcsi helyzetbe kerüljön és a víz ne folyjon rá."
+        correct: [3],
+        explanation: "A szemre metszésnél a nemes szem felett az alanyt ferdén, a szemmel ellentétes oldal felé lejtve vágják le, hogy a víz ne a rügybe folyjon."
       }
     ]
   },
@@ -1055,262 +1056,263 @@ window.FAISKOLA_TEST_SETS.push(
       {
         id: "s4q1",
         type: "single",
-        prompt: "Mi a klón pontos meghatározása?",
+        prompt: "Mi a klón meghatározása?",
         options: [
-          "Két faj keresztezéséből származó F1 hibrid állomány",
+          "Két tiszta vonal keresztezéséből származó F1 hibrid állomány",
           "Egyetlen egyed ivartalanul szaporított utódainak összessége",
-          "Azonos földrajzi területről gyűjtött magoncok populációja",
-          "Kizárólag in vitro laboratóriumban előállított növények csoportja"
+          "Azonos termőhelyről gyűjtött magoncok egyöntetű populációja",
+          "Kizárólag merisztématenyésztéssel előállított növények csoportja"
         ],
         correct: [1],
-        explanation: "A klón egyetlen egyed ivartalanul (vegetatívan) szaporított utódainak összessége, amely elvileg az anyanövénnyel azonos genommal rendelkezik."
+        explanation: "A klón egyetlen egyed ivartalanul (vegetatívan) szaporított utódainak összessége, amely elvileg az anyanövénnyel azonos genomú."
       },
       {
         id: "s4q2",
         type: "single",
-        prompt: "Melyik epigenetikus jelenség magyarázza, hogy fenyőknél a csúcshajtásból nevelt dugvány felfelé törő, míg az oldalhajtásból szedett dugvány elterülő/törpe habitusú marad?",
-        options: ["Ciklofízis", "Topofízis", "Kimérizmus", "Apomixis"],
-        correct: [1],
-        explanation: "A topofízis a növényen elfoglalt helyzettől függő (helybeli) eltérés a szaporítóanyagban. Fenyőféléknél egész életükre megmarad (pl. Juniperus 'Skyrocket')."
+        prompt: "Melyik epigenetikus jelenség okozza, hogy fenyők oldalhajtásából szedett dugvány elterülő vagy törpe habitusú marad?",
+        options: ["Ciklofízis", "Apomixis", "Topofízis", "Kimérizmus"],
+        correct: [2],
+        explanation: "A topofízis a növényen elfoglalt helyzettől függő eltérés (pl. fenyők csúcs- vs. oldalhajtása), amely fenyőknél egész életükre megmarad."
       },
       {
         id: "s4q3",
         type: "single",
-        prompt: "Mi a ciklofízis?",
+        prompt: "Mit jelent a ciklofízis fogalma?",
         options: [
-          "Kórokozók által kiváltott levélsárgulás",
-          "Az egyedfejlődési fázisokra (időbeli öregedésre) visszavezethető variabilitás",
-          "A gyökérnyak átmérőjének ingadozása",
-          "A fajták kereskedelmi névvédelme"
+          "Az egyedfejlődési fázisokból adódó időbeli variabilitást",
+          "A növényen elfoglalt helyzetből adódó térbeli eltérést",
+          "A kórokozók által kiváltott klorózisos tünetegyüttest",
+          "A kimérák külső és belső sejtrétegeinek szétválását"
         ],
-        correct: [1],
-        explanation: "A ciklofízis időbeli változás az egyedfejlődési fázisok (embrionális–juvenilis–átmeneti–adult) mentén; pl. a pikkelylevelű örökzöldek juvenilis alakja (retinospóra) vagy a borostyán termőkori alakja vegetatívan rögzíthető."
+        correct: [0],
+        explanation: "A ciklofízis időbeli, egyedfejlődési fázisokra (embrionális–juvenilis–átmeneti–adult) visszavezethető variabilitás (pl. örökzöldek retinospóra alakja)."
       },
       {
         id: "s4q4",
         type: "single",
-        prompt: "Miért mutatnak gyakran reverziót (visszaütést az alapfajra) a kiméra típusú fajtákról (pl. variegata változatok, Piros Vilmos) szedett vízhajtások?",
+        prompt: "Miért mutatnak gyakran reverziót a kiméra fajták (pl. variegata változatok) vízhajtásai?",
         options: [
-          "Mert a vízhajtások mindig vírusfertőzöttek",
-          "Mert a kiméra jelleg sokszor csak a külső sejtsorokban van jelen, az endogén eredetű vízhajtások pedig a belső, nem mutált szövetekből erednek",
-          "Mert a vízhajtások generatív úton képződnek",
-          "Mert a vízhajtásoknak nincs csúcsmerisztémájuk"
+          "Mert a vízhajtások általában szisztémikus vírussal fertőzöttek",
+          "Mert a vízhajtások generatív rügyekből indulnak növekedésnek",
+          "Mert a vízhajtások nem tartalmaznak működő csúcsmerisztémát",
+          "Mert endogén eredetűek, így a nem mutált belső szövetekből erednek"
         ],
-        correct: [1],
-        explanation: "A kimérák csúcsmerisztémával relatíve stabilan szaporíthatók, míg az endogén eredetű vízhajtások a nem mutált belső szövetekből eredve reverziót mutatnak (pl. Acer platanoides 'Odessana')."
+        correct: [3],
+        explanation: "A kimérák gyakran csak a külső sejtsorokban hordozzák a mutációt: csúcsmerisztémával stabilak, de a belső szövetekből eredő vízhajtások visszaütnek az eredeti tulajdonságra."
       },
       {
         id: "s4q5",
         type: "multi",
-        prompt: "Mely jellemzők igazak a növények juvenilis (fiatalkori) szakaszára?",
+        prompt: "Mely jellemzők igazak a növények juvenilis szakaszára?",
         hint: "Két jó válasz lehetséges",
         options: [
-          "Nagyobb regenerációs készség és járulékos gyökérképzési hajlam",
-          "Bőséges virág- és termésképzés jellemzi",
-          "A reproduktív fázisba való átmenet képességének hiánya",
-          "Gyengébb gyökeresedési hajlam, mint az idős termőfáknál",
-          "Szaporítóanyag-termelésre egyáltalán nem alkalmas"
+          "Nagyobb regenerációs és gyökérképző készség",
+          "Bőséges virágzás és korai termésképzés",
+          "Reproduktív fázisba való átmenet hiánya",
+          "Gyengébb ellenállóság a betegségekkel szemben",
+          "Alacsonyabb hajlam járulékos hajtások képzésére"
         ],
         correct: [0, 2],
-        explanation: "A juvenilis fázisban nincs virág/termés, de sokkal jobb a regenerációs készség és a gyökeresedési hajlam, ezért törzsültetvényekben erős metszéssel tartják fenn (rejuvenalizáció)."
+        explanation: "A juvenilis fázisban még nincs virág/termés, de nagyobb a regenerációs készség és a járulékos gyökérképzés hajlama, ezért törzsültetvényben erős metszéssel tartják fenn."
       },
       {
         id: "s4q6",
         type: "single",
-        prompt: "Hogyan segíthető elő a nemesítésben a magoncok maturációja (termőre fordulásának felgyorsítása)?",
+        prompt: "Hogyan gyorsítható fel a magoncok maturációja a gyümölcsnemesítésben?",
         options: [
-          "Minden évben tőkefejre történő erős visszametszéssel",
-          "Folyamatos növekedéssel csúcsrügyből, valamint a hajtáscsúcs termőkorú fákra vagy törpe alanyokra oltásával",
-          "Etiolálással és fóliatakarással",
-          "Vízhajtások indukciójával"
+          "Évenkénti tőkefejre történő erős visszametszéssel",
+          "Anyanövények fóliatakarásos etiolálásával",
+          "Vízhajtások indukciójával és hormonkezeléssel",
+          "Csúcsrügyes neveléssel és termő fára oltással"
         ],
-        correct: [1],
-        explanation: "A maturációt a visszametszés kerülése, a csúcsrügyből való folyamatos növekedés, valamint termő fákra vagy törpe alanyokra történő oltás gyorsítja (pl. 2–3 éven belül kóstolható termés)."
+        correct: [3],
+        explanation: "A maturációt (felnőttkori, termő állapot elérését) a csúcsrügyből való folyamatos növekedés, valamint a hajtáscsúcs termő fákra vagy törpe alanyokra oltása segíti elő."
       },
       {
         id: "s4q7",
         type: "single",
-        prompt: "Melyik kórokozócsoport NEM szisztémikus (nem terjed szisztematikusan a növény egészében)?",
+        prompt: "Melyik kórokozócsoport NEM szisztémikus a növényben?",
         options: [
           "Vírusok",
+          "A legtöbb gomba",
           "Viroidok",
-          "Mikoplazmák",
-          "A legtöbb gomba és baktérium"
+          "Mikoplazmák"
         ],
-        correct: [3],
-        explanation: "Szisztémikusak a vírusok, viroidok, mikoplazmák (és bizonyos baktériumok/nematódák); a gombák és baktériumok többsége nem szisztémikus."
+        correct: [1],
+        explanation: "A vírusok, viroidok és mikoplazmák szisztémikusak (terjednek a növényben), míg a gombák és baktériumok többsége nem szisztémikus."
       },
       {
         id: "s4q8",
         type: "order",
-        prompt: "Állítsa helyes hierarchikus sorrendbe a hazai vírusmentes gyümölcs-szaporítóanyag-termesztés rendszerének szintjeit (fent a kiinduló, legszigorúbb szint):",
+        prompt: "Állítsa helyes sorrendbe a vírusmentes gyümölcs-szaporítóanyag hazai rendszerének szintjeit (fent a kiinduló szint):",
         options: [
-          ["Bázis (üzemi) törzsültetvény", "Központi törzsültetvény (Prebázis)", "Certifikált faiskolák"],
-          ["Központi törzsültetvény (Prebázis)", "Üzemi törzsültetvény (Bázis)", "Certifikált faiskolák"],
-          ["Certifikált faiskolák", "Üzemi törzsültetvény (Bázis)", "Központi törzsültetvény (Prebázis)"]
+          ["Üzemi törzsültetvény (Bázis)", "Központi törzsültetvény (Prebázis)", "Certifikált faiskola"],
+          ["Certifikált faiskola", "Üzemi törzsültetvény (Bázis)", "Központi törzsültetvény (Prebázis)"],
+          ["Központi törzsültetvény (Prebázis)", "Üzemi törzsültetvény (Bázis)", "Certifikált faiskola"]
         ],
-        correct: [1],
-        explanation: "A lánc csúcsán a Központi Törzsültetvény (Prebázis állomány, izolációs háló és zsilipes rendszer alatt) áll, innen szaporítják az üzemi (Bázis) törzsültetvényeket, majd ezekből a certifikált faiskolák állítják elő az oltványokat."
+        correct: [2],
+        explanation: "A sorrend: 1. Központi törzsültetvény (Prebázis, izolációs háló alatt) → 2. Faiskolák üzemi törzsültetvényei (Bázis) → 3. Certifikált faiskolák."
       },
       {
         id: "s4q9",
         type: "single",
-        prompt: "Melyik állítás igaz a Központi Törzsültetvényre (Prebázis állomány)?",
+        prompt: "Melyik állítás igaz a hazai Központi Törzsültetvényre (Prebázis állomány)?",
         options: [
-          "Innen vásárolnak közvetlenül a lakossági kiskerttulajdonosok",
-          "Sűrű izolációs háló alatt, zsilipes beléptetéssel, a talajtól elkülönítve, kóddal ellátva tartják fenn a növényeket",
-          "Szabadföldön, izoláció nélkül, normál termő gyümölcsösként működik",
-          "Csak dísznövények számára létezik"
+          "Izolációs háló alatt, zsilipes beléptetéssel, talajtól elkülönítve tartják",
+          "Innen vásárolnak közvetlenül a kiskerti és nagyüzemi gyümölcstermesztők",
+          "Szabadföldön, hagyományos gyümölcsösként, terméshagyással működik",
+          "Csak díszfák és díszcserjék klónszelekciójára hozták létre"
         ],
-        correct: [1],
-        explanation: "A Prebázis állomány izolációs háló alatt (amely a levéltetveket sem engedi be), zsilipes fertőtlenítő beléptetéssel, talajtól elkülönítve található; a faiskolák nem innen, hanem a Bázis törzsültetvényből vásárolnak."
+        correct: [0],
+        explanation: "A Prebázis állomány sűrű izolációs háló alatt (amely a levéltetveket is kizárja), zsilipes fertőtlenítő rendszerrel, a talajtól elkülönítve áll; a faiskolák a Bázis ültetvényből vásárolnak."
       },
       {
         id: "s4q10",
         type: "single",
-        prompt: "Mi a Shirofugen tesztelés?",
+        prompt: "Melyik növénycsoport virológiai vizsgálatára használják a Shirofugen tesztet?",
         options: [
-          "Színreakción alapuló szerológiai laboratóriumi teszt",
-          "Csonthéjas alanyok biológiai vírustesztje, ahol a tesztnövényen a vírustünet elszíneződésben/reakcióban jelenik meg",
-          "A vetőmagok tisztaságának mérése",
-          "Almatermésűek fagyállósági vizsgálata"
+          "Almatermésű alanyokhoz",
+          "Csonthéjas alanyokhoz",
+          "Bogyós gyümölcsűekhez",
+          "Fenyőfélékhez"
         ],
         correct: [1],
-        explanation: "A Shirofugen tesztelés a csonthéjasok érzékeny indikátornövényes vírustesztje, amely rendkívül érzékenyen jelzi a vírusfertőzést."
+        explanation: "A Shirofugen tesztelés a csonthéjas alanyok érzékeny indikátornövényes biológiai vírustesztje."
       },
       {
         id: "s4q11",
         type: "single",
-        prompt: "Melyik virológiai módszer alapul ellenanyag-kötődésen és színreakción, ahol a szín erőssége a víruskoncentrációt jelzi?",
+        prompt: "Melyik virológiai módszer alapul ellenanyag-kötődésen és színreakción?",
         options: [
+          "Shirofugen teszt",
+          "TTC-próba",
           "ELISA teszt",
-          "TTC teszt",
-          "Szabadföldi főtesztelés",
-          "Röntgenográfia"
+          "Gélelektroforézis"
         ],
-        correct: [0],
-        explanation: "Az ELISA (enzyme-linked immunosorbent assay) szerológiai, színváltozáson alapuló módszer, amely akár gyors/szabadföldi formában is alkalmazható."
+        correct: [2],
+        explanation: "Az ELISA (enzyme-linked immunosorbent assay) ellenanyag-alapú színreakcióval mutatja ki a vírusfehérjéket és azok koncentrációját."
       },
       {
         id: "s4q12",
         type: "single",
-        prompt: "Mit igazol a KÉK színű címke az EU certifikációs rendszerében a narancssárga címkével szemben?",
+        prompt: "Mit igazol a narancssárga címke a kék címkével szemben az EU certifikációs rendszerében?",
         options: [
-          "A kék címke dísznövényt, a narancssárga gyümölcsfát jelöl",
-          "A kék címke NÉBIH által bevizsgált, vírusmentes (certifikált) növényt jelöl, míg a narancssárga (C.A.C.) esetén a szabályokat betartották, de nem történt tesztelés",
-          "A kék címke szabad fajtát, a narancssárga védett fajtát jelöl",
-          "A kék címke magoncot, a narancssárga klónalanyt jelöl"
+          "NÉBIH által vírustesztelt, garantáltan vírusmentes árut",
+          "Szabályosan termelt, de nem vírustesztelt árut",
+          "Kizárólag szabadalmi oltalom alatt álló új fajtát",
+          "Importból származó, karantén alatt álló tételt"
         ],
         correct: [1],
-        explanation: "A kék címke a NÉBIH által bevizsgált vírusmentes (certifikált) árut jelöli; a narancssárga címke azt mutatja, hogy a termelési szabályokat betartották, de hatósági vírustesztelés nem történt."
+        explanation: "A kék címke a NÉBIH által bevizsgált vírusmentes árut, míg a narancssárga azt jelöli, hogy a termelési szabályokat betartották, de vírustesztelés nem történt."
       },
       {
         id: "s4q13",
         type: "single",
-        prompt: "Hány évig tart a szabadalmi oltalom (®) fás növényeknél az UPOV egyezmény alapján?",
+        prompt: "Hány évig tart fás növényeknél az UPOV szerinti szabadalmi oltalom (®)?",
         options: [
-          "5 év (+1 év)",
-          "10 év (nem hosszabbítható)",
-          "18 év (további 3 évvel meghosszabbítható)",
-          "Korlátlan ideig"
+          "10 év (+2 év hosszabbítás)",
+          "15 év (nem hosszabbítható)",
+          "18 év (+3 év hosszabbítás)",
+          "25 év (+5 év hosszabbítás)"
         ],
         correct: [2],
-        explanation: "Az UPOV egyezmény alapján fás növényeknél a szabadalmi oltalom (®) tartama 18 év, amely további 3 évvel meghosszabbítható; ezt követően a fajta szabad fajtává válik."
+        explanation: "Fás növényeknél a szabadalmi oltalom (®) tartama 18 év, amely további 3 évvel meghosszabbítható; utána a fajta szabad fajtává válik."
       },
       {
         id: "s4q14",
         type: "single",
-        prompt: "Miben különbözik a ™ (trade mark) a ® (szabadalmi oltalom) védelemtől?",
+        prompt: "Mire vonatkozik a ™ (trade mark) védelem, és mennyi ideig tartható fenn?",
         options: [
-          "A ™ a fajta genetikáját védi, a ® csak a csomagolást",
-          "A ™ a kereskedelmi névre vonatkozik és korlátlan ideig fenntartható, míg a ® a fajta genetikáját védi meghatározott ideig",
-          "A ™ használatához nem kell a fajtajogosult engedélye",
-          "A kettő nem kombinálható ugyanazon fajtánál"
+          "A növény genetikájára, legfeljebb 18 évig",
+          "A kereskedelmi névre, korlátlan ideig",
+          "A szaporítási technológiára, 10 évig",
+          "A gyümölcs beltartalmára, 21 évig"
         ],
         correct: [1],
-        explanation: "A ® a növény genetikáját védi (fásaknál 18+3 év), a ™ a névre vonatkozó kereskedelmi áruvédjegy, amely korlátlan ideig fenntartható. Létezik kettős védelem is (pl. Sweetheart® Sumtare)."
+        explanation: "A ™ a kereskedelmi névre vonatkozó áruvédjegy, amely korlátlan ideig fenntartható (míg a ® a genetikát védi max. 18+3 évig)."
       },
       {
         id: "s4q15",
         type: "multi",
-        prompt: "Mely feltételek tartoznak az UPOV fajtaoltalom DUS követelményrendszerébe?",
+        prompt: "Mely három követelmény alkotja az UPOV fajtaoltalom DUS feltételrendszerét?",
         hint: "Három jó válasz lehetséges",
         options: [
-          "Differenciabilitás (megkülönböztethetőség)",
-          "Uniformitás (egyneműség)",
-          "Stabilitás",
+          "Differenciabilitás",
           "Domestikáció",
+          "Uniformitás",
+          "Uniparentalitás",
+          "Stabilitás",
           "Sterilitás"
         ],
-        correct: [0, 1, 2],
-        explanation: "A DUS rövidítés a Differenciabilitás, Uniformitás és Stabilitás követelményeit jelöli (emellett feltétel az újdonság és a szabályos fajtanév is)."
+        correct: [0, 2, 4],
+        explanation: "A DUS rövidítés a Differenciabilitás (megkülönböztethetőség), Uniformitás (egyneműség) és Stabilitás követelményeit jelenti."
       },
       {
         id: "s4q16",
         type: "single",
-        prompt: "Miért korlátozzák a gyümölcstermő növényeknél a vegetatív szaporulati fokozatok számát?",
+        prompt: "Miért korlátozzák a gyümölcsfáknál a vegetatív szaporulati fokozatok számát?",
         options: [
-          "Mert a díszcserjéknél is tilos a többszöri továbbszaporítás",
-          "A fajtaazonosság megőrzése, a szomatikus mutációk felhalmozódásának és a vírusfertőzés terjedésének megelőzése érdekében",
-          "Mert a második szaporulati foktól a növények már nem gyökeresednek",
-          "Csak a licencdíjak növelése érdekében"
+          "A fajtaazonosság romlása és az ellenőrizetlen fertőzések elkerülésére",
+          "Mert a második generációtól a fajták nem gyökeresednek meg",
+          "Mert a díszcserjéknél is csak egyetlen szaporulati fok engedélyezett",
+          "A faiskolai térállás és a sorhossz szabványosítása érdekében"
         ],
-        correct: [1],
-        explanation: "Az anyanövény öregedésével és a szaporulati fokozatok növekedésével nő a szomatikus variációk és a NÉBIH által nem ellenőrzött fertőzések kockázata (ezért áru-almafaoltványról nem szedhető oltóvessző)."
+        correct: [0],
+        explanation: "A szaporulati fokozatok növekedésével nő a fel nem ismert szomatikus mutációk és a NÉBIH által nem ellenőrzött vírusfertőzések kockázata."
       },
       {
         id: "s4q17",
         type: "single",
-        prompt: "Melyik a kakukktojás a fajtaazonosság faiskolai megőrzésének gyakorlati eszközei közül?",
+        prompt: "Melyik a kakukktojás a fajtaazonosság faiskolai megőrzésének eszközei közül?",
         options: [
-          "Helyszínrajz készítése a területről",
-          "Függő címke és földbe szúrt időtálló karó alkalmazása",
-          "Szedési napló és származási bizonyítvány vezetése",
-          "A fajták szándékos kevert ültetése a jobb megporzás érdekében"
+          "Helyszínrajz készítése",
+          "Időtálló karózás és függő címke",
+          "Szedési napló és származási bizonyítvány",
+          "Fajták kevert sorba telepítése"
         ],
         correct: [3],
-        explanation: "A fajtaazonosság megőrzéséhez a fajták és klónok egyértelmű elkülönítése, helyszínrajz, időtálló jelölés, szedési napló és származási bizonyítvány szükséges."
+        explanation: "A fajtaazonosság alapfeltétele a fajták és klónok egyértelmű elkülönítése, a helyszínrajz, időtálló jelölés, szedési napló és származási bizonyítvány."
       },
       {
         id: "s4q18",
         type: "single",
-        prompt: "Melyik kategória tartozik a Nemzeti Fajtajegyzék I. részébe?",
+        prompt: "Mely fajták szerepelnek a Nemzeti Fajtajegyzék III. részében?",
         options: [
-          "Államilag elismert fajták (árufajták és választékbővítő fajták)",
-          "Visszavont állami elismerésű fajták",
-          "Kizárólag C.A.C. minőségű szállítói fajták",
-          "Próbatermesztésre engedélyezett, vizsgálat alatt álló fajták"
+          "Államilag elismert árufajták és választékbővítő fajták",
+          "Próbatermesztésre engedélyezett, vizsgálat alatt álló fajták",
+          "Meghatározott ideig forgalmazható, visszavont elismerésű fajták",
+          "Szállítói jegyzékbe felvett C.A.C. minőségű fajták"
         ],
-        correct: [0],
-        explanation: "I. Nemzeti fajtajegyzék: államilag elismert árufajták és választékbővítő fajták. II. Egyedileg engedélyezettek (próbatermesztés stb.). III. Meghatározott ideig forgalmazhatók (visszavont elismerés)."
+        correct: [2],
+        explanation: "I. rész: államilag elismert áru- és választékbővítő fajták; II. rész: egyedileg engedélyezettek (pl. próbatermesztés); III. rész: meghatározott ideig forgalmazható (visszavont elismerésű) fajták."
       },
       {
         id: "s4q19",
         type: "single",
-        prompt: "Melyik, szabadföldi vírustesztelésnél (is) alkalmazott eljárást ábrázolja a séma?",
+        prompt: "Melyik, szabadföldi vírustesztelésnél is alkalmazott eljárást ábrázolja a rajz?",
         diagram: "t_szemzes",
         options: [
-          "T-szemzés",
           "Közönséges bujtás",
-          "Rétegezés",
-          "Fás dugványozás"
+          "T-szemzés",
+          "Fás dugványozás",
+          "Angolnyelves párosítás"
         ],
-        correct: [0],
-        explanation: "A T-szemzés nemcsak az oltványnevelés legfontosabb módja, hanem szabadföldi gyorstesztelésnél (pl. szilvahimlő / PPV kimutatására GF 31 indikátoron) is használják."
+        correct: [1],
+        explanation: "A T-szemzést az oltványnevelés mellett szabadföldi vírus-gyorstesztelésre is használják (pl. szilvahimlő/PPV kimutatása 'GF 31' indikátoron)."
       },
       {
         id: "s4q20",
         type: "single",
-        prompt: "Melyik szemzési mód látható az ábrán, amely a héj elválásától függetlenül bármikor elvégezhető?",
+        prompt: "Melyik szaporítási mód látható az alábbi ábrán?",
         diagram: "chip_szemzes",
         options: [
-          "Chip-szemzés",
           "Héj alá oltás",
           "Angolnyelves párosítás",
-          "Légbujtás"
+          "Légbujtás",
+          "Chip-szemzés"
         ],
-        correct: [0],
-        explanation: "A chip-szemzés (egyrügyes táskás lapozás) fás résszel együtt metszett szempajzsot illeszt, így akkor is elvégezhető, amikor az alany nem adja a héját."
+        correct: [3],
+        explanation: "Az ábra a chip-szemzést (egyrügyes táskás lapozást) mutatja, amely a héj elválásától függetlenül bármikor elvégezhető."
       }
     ]
   }
