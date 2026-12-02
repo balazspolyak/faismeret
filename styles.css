@@ -474,6 +474,16 @@ button {
   color: var(--accent);
 }
 
+.badge-v2 {
+  background: var(--primary-soft);
+  color: var(--primary);
+  border: 1px solid var(--primary-border);
+}
+
+.set-card-v2 {
+  border-top: 3px solid var(--primary);
+}
+
 .badge-score-good {
   background: var(--success-soft);
   color: var(--success);

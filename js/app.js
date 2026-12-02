@@ -20,7 +20,13 @@
     "set-11": "rootstock",
     "set-12": "rootstock",
     "set-13": "rootstock",
-    "set-14": "veg"
+    "set-14": "veg",
+    "set-v2-1": "v2",
+    "set-v2-2": "v2",
+    "set-v2-3": "v2",
+    "set-v2-4": "v2",
+    "set-v2-5": "v2",
+    "set-v2-6": "v2"
   };
 
   /* ------------------------------------------------------------------------
@@ -260,13 +266,20 @@
           scoreBadge = `<span class="badge ${cls}" title="Legjobb eredmény (${rec.attempts} próbálkozás)">Legjobb: ${rec.bestPct}%</span>`;
         }
 
-        const badgeClass = setObj.number === 0 ? "badge badge-sample" : "badge";
+        const isV2 = setObj.version === "v2";
+        const badgeClass =
+          setObj.number === 0
+            ? "badge badge-sample"
+            : isV2
+            ? "badge badge-v2"
+            : "badge";
+        const cardClass = isV2 ? "set-card set-card-v2" : "set-card";
         const sourcesHtml = (setObj.sources || [])
           .map((src) => `<span class="meta-pill">${escapeHtml(src)}</span>`)
           .join("");
 
         return `
-          <article class="set-card">
+          <article class="${cardClass}">
             <div class="set-card-head">
               <span class="${badgeClass}">${escapeHtml(setObj.badge)}</span>
               ${scoreBadge}
@@ -457,6 +470,7 @@
 
     const scopeLabels = {
       all: "Teljes tananyag",
+      v2: "V2 tesztsorok – teljes tananyag",
       basics: "Alapok, magtermesztés, klón & vírus",
       veg: "Dugványozás, bujtás, oltás & szemzés",
       rootstock: "Alanytáblázat & agrotechnika"
@@ -465,7 +479,8 @@
     return {
       id: "random-exam",
       number: 99,
-      badge: "Véletlen vizsga",
+      version: scope === "v2" ? "v2" : undefined,
+      badge: scope === "v2" ? "V2 • Véletlen vizsga" : "Véletlen vizsga",
       title: `Véletlen próbavizsga – ${scopeLabels[scope] || "Teljes tananyag"}`,
       subtitle: "20 véletlenszerűen összeállított, vegyes típusú kérdés a választott témakörből",
       sources: [scopeLabels[scope] || "Vegyes"],
@@ -480,7 +495,12 @@
   function renderQuizHeader() {
     const s = state.activeSet;
     el.quizBadge.textContent = s.badge;
-    el.quizBadge.className = s.number === 0 ? "badge badge-sample" : "badge";
+    el.quizBadge.className =
+      s.number === 0
+        ? "badge badge-sample"
+        : s.version === "v2"
+        ? "badge badge-v2"
+        : "badge";
     el.quizTitle.textContent = s.title;
     el.quizSubtitle.textContent = s.subtitle;
 

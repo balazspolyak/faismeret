@@ -4,8 +4,9 @@ Offline és GitHub Pages-en is azonnal futtatható, önálló HTML/CSS/JS tesztg
 
 **Élő oldal:** https://balazspolyak.github.io/faismeret/
 
-## Tartalom (15 feladatsor • 300 kérdés + 107 fogalom)
+## Tartalom (21 feladatsor • 420 kérdés + 112 fogalom)
 
+### Eredeti és V1 feladatsorok (15 feladatsor • 300 kérdés)
 - **0. Mintafeladatsor (Eredeti)** – Szaporítási módok (a példafeladatsor 20 kérdése interaktívan)
 - **1. Feladatsor** – Faiskolai alapok, üzemtan és szabályozás
 - **2. Feladatsor** – Ivaros szaporítás, magtermesztés és plantázsok
@@ -22,12 +23,22 @@ Offline és GitHub Pages-en is azonnal futtatható, önálló HTML/CSS/JS tesztg
 - **13. Feladatsor** – Komplex záróvizsga-szimuláció (Vegyes)
 - **14. Feladatsor** – Oltványnevelés, díszfa-oltás és alanyok (4. óra)
 
+### Új V2 tesztsorok – Teljes tananyag (6 feladatsor • 120 új kérdés)
+Minden V2 feladatsor **kizárólag új kérdéseket** tartalmaz az összes óra anyagából (1–4. óra, beleértve a kibővített `FAISKOLA 3 ÓRA` és `FAISKOLA - 4. ÓRA` dokumentumokat), az 51 vizsgatételből és az alanytáblázatból:
+- **V2 • 1. feladatsor** – V2 Komplex vizsgasor I. – Teljes tananyag
+- **V2 • 2. feladatsor** – V2 Komplex vizsgasor II. – Teljes tananyag
+- **V2 • 3. feladatsor** – V2 Komplex vizsgasor III. – Teljes tananyag
+- **V2 • 4. feladatsor** – V2 Komplex vizsgasor IV. – Teljes tananyag
+- **V2 • 5. feladatsor** – V2 Komplex vizsgasor V. – Teljes tananyag
+- **V2 • 6. feladatsor** – V2 Komplex vizsgasor VI. – Teljes tananyag
+
 ## Funkciók
 
 - **Vizsgamód és Gyakorlómód**: időmérés, 1–20 kérdésnavigátor, magyar egyetemi osztályzás (1–5), részletes magyarázat minden kérdéshez.
-- **Fogalomtár + Kikérdező mód**: 107 szakkifejezés témakör-szűréssel, ékezet-független kereséssel és önkikérdező (definíció-elrejtő) móddal.
+- **V2 szűrő és jelvény**: külön `V2 tesztsorok (6)` szűrőfül, kiemelt V2 kártya- és fejlécjelvény, valamint önálló V2 véletlen vizsgagenerálás.
+- **Fogalomtár + Kikérdező mód**: 112 szakkifejezés témakör-szűréssel, ékezet-független kereséssel és önkikérdező (definíció-elrejtő) móddal.
 - **Csak a hibásak újrapróbálása**: a kiértékelés után célzott ismétlés az elrontott kérdésekből.
-- **Véletlen vizsgasor generátor**: 20 kérdéses új próbavizsga a teljes 300 kérdéses bankból vagy választott témakörből.
+- **Véletlen vizsgasor generátor**: 20 kérdéses új próbavizsga a teljes 420 kérdéses bankból, a 120 kérdéses V2 bankból vagy választott témakörből.
 - **Ábrafelismerő feladatok**: 16 egyedi, feliratmentes sematikus botanikai SVG ábra.
 - **Megoldókulcs és Nyomtatás / PDF**: egy kattintással megjeleníthető megoldókulcs és nyomtatóbarát feladatlap-nézet.
 - **Helyi haladásmentés (`localStorage`)** és **világos / sötét téma**.

@@ -228,6 +228,12 @@ window.FAISKOLA_GLOSSARY = [
     definition: "Szerológiai virológiai vizsgálat (enzyme-linked immunosorbent assay): vírusfehérjéhez kötődő ellenanyag és színreakció segítségével mutatja ki a fertőzést és annak koncentrációját."
   },
   {
+    term: "Enáció",
+    category: "klon",
+    categoryLabel: "Klón, vírus & jog",
+    definition: "Vírusfertőzés (pl. gyűrűs levélfoltosodás) hatására a levelek fonákján, az erek mentén kialakuló kóros, levélszerű vagy tarajszerű szövetburjánzás, amely a nyári melegben leálló vírusaktivitás mellett is felismerhető marad."
+  },
+  {
     term: "Ivartalan (vegetatív) szaporítás",
     category: "klon",
     categoryLabel: "Klón, vírus & jog",
@@ -262,6 +268,12 @@ window.FAISKOLA_GLOSSARY = [
     category: "klon",
     categoryLabel: "Klón, vírus & jog",
     definition: "A NÉBIH által évente digitálisan közzétett jegyzék: I. államilag elismert áru- és választékbővítő fajták; II. egyedileg engedélyezett (pl. próbatermesztésű) fajták; III. meghatározott ideig forgalmazható (visszavont) fajták."
+  },
+  {
+    term: "Ortotróp és plagiotróp hajtás",
+    category: "klon",
+    categoryLabel: "Klón, vírus & jog",
+    definition: "Topofízishez kapcsolódó növekedési irányok: az ortotróp vezérhajtás függőleges, felfelé törő koronát ad; a plagiotróp oldalhajtásból nevelt dugvány (főleg fenyőknél) tartósan vízszintes, elterülő vagy csüngő marad."
   },
   {
     term: "Prebázis állomány (Központi Törzsültetvény)",
@@ -344,6 +356,12 @@ window.FAISKOLA_GLOSSARY = [
     definition: "Nyugalmi időszakban, lombtalan vesszőből vágott 15–30 cm-es (min. 2 rügyes) dugvány: alul rügy alatt egyenes, felül rügy felett ferde metszlappal. Raktározott szacharózra utalt; szabadföldön gyökeresedik."
   },
   {
+    term: "Felcsirkézés",
+    category: "autoveg",
+    categoryLabel: "Dugvány, bujtás & in vitro",
+    definition: "Szabadföldi fás dugványok és kiültetett téli kézben oltványok felső részének laza földdel (bakháttal) való takarása a kiszáradás és a kora tavaszi fagyok ellen, amit a kihajtás megindulásakor óvatosan lebontanak."
+  },
+  {
     term: "Fejbujtás",
     category: "autoveg",
     categoryLabel: "Dugvány, bujtás & in vitro",
@@ -386,10 +404,22 @@ window.FAISKOLA_GLOSSARY = [
     definition: "Steril izolált tenyésztésen (merisztéma-, szövet- és sejttenyésztés) alapuló gyors, de legdrágább szaporításmód; főleg kevés értékes/vírusmentes egyed felszaporítására és génbanki célra alkalmas."
   },
   {
+    term: "Preformált gyökér",
+    category: "autoveg",
+    categoryLabel: "Dugvány, bujtás & in vitro",
+    definition: "Az anyanövény szárában már a dugványozás előtt nyugalomban jelen lévő, előre kialakult gyökérkezdemény (pl. fűz, nyár, egyes alma klónalanyok), amely kedvező nedvesség hatására gyorsan megindul."
+  },
+  {
     term: "Szakított és kalapácsos dugvány",
     category: "autoveg",
     categoryLabel: "Dugvány, bujtás & in vitro",
     definition: "Nehezen gyökeresedő fajoknál használt fás dugványtípusok, amelyek alapi részén idősebb ágrészből származó talp (szakított) vagy teljes ágdarab (kalapácsos) marad a jobb gyökeresedésért."
+  },
+  {
+    term: "Totipotencia",
+    category: "autoveg",
+    categoryLabel: "Dugvány, bujtás & in vitro",
+    definition: "A növényi sejtek azon képessége, hogy differenciált állapotból újra osztódó szövetet (merisztémát), majd teljes hiányzó szerveket – gyökeret vagy hajtást – hozzanak létre; ez az autovegetatív szaporítás biológiai alapja."
   },
   {
     term: "Üvegesedés (vitrifikáció)",
