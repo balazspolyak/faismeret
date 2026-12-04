@@ -7,7 +7,7 @@ Offline és GitHub Pages-en is azonnal futtatható, önálló HTML/CSS/JS tesztg
 ## Tartalom (23 feladatsor • 546 kérdés + 112 fogalom)
 
 ### ★ Kiemelt és eredeti vizsgafeladatsorok (3 feladatsor • 146 kérdés)
-- **★ Kiemelt • Faiskola ZH 2025 (66 kérdés)** – A 2025-ös Faiskola ZH táblázat teljes feladatsora (zölddel jelölt jó megoldásokkal), az első helyen kiemelve
+- **★ Kiemelt • THE BIG BET (66 kérdés)** – A 2025-ös Faiskola ZH táblázat teljes feladatsora (zölddel jelölt jó megoldásokkal), az első helyen kiemelve
 - **0. Mintafeladatsor (Eredeti)** – Szaporítási módok (a példafeladatsor 20 kérdése interaktívan)
 - **Fotózott vizsgasor (60 kérdés)** – A Drive mappába feltöltött 7 fotózott vizsgalap teljes 1–60. kérdéses feladatsora ellenőrzött és javított megoldókulccsal
 

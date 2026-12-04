@@ -6,13 +6,13 @@ window.FAISKOLA_TEST_SETS.push(
     "id": "set-zh-2025",
     "number": -1,
     "featured": true,
-    "badge": "★ Kiemelt • ZH 2025",
-    "title": "Faiskola ZH 2025 – Teljes feladatsor (66 kérdés)",
+    "badge": "★ Kiemelt • THE BIG BET",
+    "title": "THE BIG BET",
     "subtitle": "A 2025-ös Faiskola ZH táblázat összes (66) kérdése, pontosan a táblázat zölddel jelölt megoldókulcsával",
     "sources": [
-      "Kiemelt ZH 2025",
-      "66 kérdés",
-      "Zöld megoldókulcs"
+      "THE BIG BET",
+      "ZH 2025",
+      "66 kérdés"
     ],
     "questions": [
       {
