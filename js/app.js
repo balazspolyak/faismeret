@@ -6,6 +6,7 @@
   const LETTERS = ["a", "b", "c", "d", "e", "f"];
 
   const CATEGORY_MAP = {
+    "set-zh-2025": "sample",
     "set-0": "sample",
     "set-photo-exam": "sample",
     "set-1": "basics",
@@ -267,15 +268,21 @@
           scoreBadge = `<span class="badge ${cls}" title="Legjobb eredmény (${rec.attempts} próbálkozás)">Legjobb: ${rec.bestPct}%</span>`;
         }
 
+        const isFeatured = Boolean(setObj.featured);
         const isV2 = setObj.version === "v2";
         const isSample = setObj.number === 0 || setObj.id === "set-photo-exam";
-        const badgeClass =
-          isSample
-            ? "badge badge-sample"
-            : isV2
-            ? "badge badge-v2"
-            : "badge";
-        const cardClass = isV2 ? "set-card set-card-v2" : "set-card";
+        const badgeClass = isFeatured
+          ? "badge badge-featured"
+          : isSample
+          ? "badge badge-sample"
+          : isV2
+          ? "badge badge-v2"
+          : "badge";
+        const cardClass = isFeatured
+          ? "set-card set-card-featured"
+          : isV2
+          ? "set-card set-card-v2"
+          : "set-card";
         const sourcesHtml = (setObj.sources || [])
           .map((src) => `<span class="meta-pill">${escapeHtml(src)}</span>`)
           .join("");
@@ -497,12 +504,13 @@
   function renderQuizHeader() {
     const s = state.activeSet;
     el.quizBadge.textContent = s.badge;
-    el.quizBadge.className =
-      s.number === 0 || s.id === "set-photo-exam"
-        ? "badge badge-sample"
-        : s.version === "v2"
-        ? "badge badge-v2"
-        : "badge";
+    el.quizBadge.className = s.featured
+      ? "badge badge-featured"
+      : s.number === 0 || s.id === "set-photo-exam"
+      ? "badge badge-sample"
+      : s.version === "v2"
+      ? "badge badge-v2"
+      : "badge";
     el.quizTitle.textContent = s.title;
     el.quizSubtitle.textContent = s.subtitle;
 

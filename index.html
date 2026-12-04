@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Faiskolai termesztés – Interaktív Feladatsorok és Fogalomtár (MATE)</title>
-  <meta name="description" content="Interaktív HTML tesztgyűjtemény és fogalomtár a MATE Kertészmérnök III. félév Faiskolai termesztés tananyagához: eredeti mintafeladatsor, 60 kérdéses fotózott vizsgafeladatsor, 14 tematikus feladatsor és 6 új V2 komplex feladatsor (összesen 22 feladatsor, 480 kérdés) + 112 fogalom." />
+  <meta name="description" content="Interaktív HTML tesztgyűjtemény és fogalomtár a MATE Kertészmérnök III. félév Faiskolai termesztés tananyagához: kiemelt 66 kérdéses Faiskola ZH 2025 feladatsor, eredeti mintafeladatsor, 60 kérdéses fotózott vizsgasor, 14 tematikus és 6 V2 feladatsor (23 feladatsor, 546 kérdés) + 112 fogalom." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -59,18 +59,18 @@
         <div>
           <h1>Faiskolai termesztés – Gyakorló feladatsorok</h1>
           <p>
-            Az eredeti mintafeladatsor, a <strong>60 kérdéses fotózott vizsgafeladatsor</strong> (ellenőrzött kulccsal),
-            14 tematikus feladatsor és <strong>6 új V2 teljes tananyagos vizsgasor</strong>
-            (1–4. előadás, 51 tétel és alanytáblázat), önálló 112 szavas Fogalomtárral.
+            Első helyen kiemelve a <strong>66 kérdéses Faiskola ZH 2025 feladatsor</strong> (a táblázat zöld megoldókulcsával),
+            mellette az eredeti mintafeladatsor, a 60 kérdéses fotózott vizsgasor, 14 tematikus feladatsor és
+            <strong>6 V2 teljes tananyagos vizsgasor</strong> + 112 szavas Fogalomtár.
           </p>
         </div>
         <div class="stats-strip" aria-label="Összesített statisztika">
           <div class="stat-item">
-            <div id="stat-total-sets" class="stat-value">22</div>
-            <div class="stat-label">Feladatsor (480 kérdés)</div>
+            <div id="stat-total-sets" class="stat-value">23</div>
+            <div class="stat-label">Feladatsor (546 kérdés)</div>
           </div>
           <div class="stat-item">
-            <div id="stat-completed" class="stat-value">0 / 22</div>
+            <div id="stat-completed" class="stat-value">0 / 23</div>
             <div class="stat-label">Teljesítve</div>
           </div>
           <div class="stat-item">
@@ -84,12 +84,12 @@
       <div class="random-banner">
         <div class="random-banner-text">
           <h2>Véletlen vizsgasor generálása</h2>
-          <p>Állíts össze egy friss, 20 kérdéses próbavizsgát a teljes 480 kérdéses adatbázisból, az új V2 bankból vagy egy választott témakörből.</p>
+          <p>Állíts össze egy friss, 20 kérdéses próbavizsgát a teljes 546 kérdéses adatbázisból, az új V2 bankból vagy egy választott témakörből.</p>
         </div>
         <div class="random-banner-controls">
           <label for="random-scope-select" class="sr-only">Témakör választása</label>
           <select id="random-scope-select" class="select-input">
-            <option value="all">Teljes tananyag (480 kérdés)</option>
+            <option value="all">Teljes tananyag (546 kérdés)</option>
             <option value="v2">V2 tesztsorok – teljes tananyag (120 kérdés)</option>
             <option value="basics">Alapok, magtermesztés, klón &amp; vírus</option>
             <option value="veg">Dugványozás, bujtás, oltás &amp; szemzés</option>
@@ -104,9 +104,9 @@
       <!-- Filter & Reset Toolbar -->
       <div class="library-toolbar">
         <div class="filter-tabs" role="tablist" aria-label="Témakör szűrő">
-          <button type="button" class="filter-tab active" data-filter="all">Összes (22)</button>
+          <button type="button" class="filter-tab active" data-filter="all">Összes (23)</button>
+          <button type="button" class="filter-tab" data-filter="sample">ZH 2025 &amp; Mintasorok (3)</button>
           <button type="button" class="filter-tab" data-filter="v2">V2 tesztsorok (6)</button>
-          <button type="button" class="filter-tab" data-filter="sample">Mintasor &amp; fotózott (2)</button>
           <button type="button" class="filter-tab" data-filter="basics">Alapok, mag &amp; vírus</button>
           <button type="button" class="filter-tab" data-filter="veg">Dugvány, bujtás &amp; oltás</button>
           <button type="button" class="filter-tab" data-filter="rootstock">Alanyok &amp; agrotechnika</button>
@@ -235,6 +235,7 @@
   <script defer src="js/sets-v2-a.js"></script>
   <script defer src="js/sets-v2-b.js"></script>
   <script defer src="js/set-photo-exam.js"></script>
+  <script defer src="js/set-zh-2025.js"></script>
   <script defer src="js/app.js"></script>
 </body>
 </html>

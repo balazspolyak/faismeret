@@ -4,9 +4,10 @@ Offline és GitHub Pages-en is azonnal futtatható, önálló HTML/CSS/JS tesztg
 
 **Élő oldal:** https://balazspolyak.github.io/faismeret/
 
-## Tartalom (22 feladatsor • 480 kérdés + 112 fogalom)
+## Tartalom (23 feladatsor • 546 kérdés + 112 fogalom)
 
-### Eredeti mintafeladatsor és Fotózott vizsgafeladatsor (2 feladatsor • 80 kérdés)
+### ★ Kiemelt és eredeti vizsgafeladatsorok (3 feladatsor • 146 kérdés)
+- **★ Kiemelt • Faiskola ZH 2025 (66 kérdés)** – A 2025-ös Faiskola ZH táblázat teljes feladatsora (zölddel jelölt jó megoldásokkal), az első helyen kiemelve
 - **0. Mintafeladatsor (Eredeti)** – Szaporítási módok (a példafeladatsor 20 kérdése interaktívan)
 - **Fotózott vizsgasor (60 kérdés)** – A Drive mappába feltöltött 7 fotózott vizsgalap teljes 1–60. kérdéses feladatsora ellenőrzött és javított megoldókulccsal
 
@@ -41,7 +42,7 @@ Minden V2 feladatsor **kizárólag új kérdéseket** tartalmaz az összes óra 
 - **V2 szűrő és jelvény**: külön `V2 tesztsorok (6)` szűrőfül, kiemelt V2 kártya- és fejlécjelvény, valamint önálló V2 véletlen vizsgagenerálás.
 - **Fogalomtár + Kikérdező mód**: 112 szakkifejezés témakör-szűréssel, ékezet-független kereséssel és önkikérdező (definíció-elrejtő) móddal.
 - **Csak a hibásak újrapróbálása**: a kiértékelés után célzott ismétlés az elrontott kérdésekből.
-- **Véletlen vizsgasor generátor**: 20 kérdéses új próbavizsga a teljes 480 kérdéses bankból, a 120 kérdéses V2 bankból vagy választott témakörből.
+- **Véletlen vizsgasor generátor**: 20 kérdéses új próbavizsga a teljes 546 kérdéses bankból, a 120 kérdéses V2 bankból vagy választott témakörből.
 - **Ábrafelismerő feladatok**: 18 egyedi, feliratmentes sematikus botanikai SVG ábra.
 - **Megoldókulcs és Nyomtatás / PDF**: egy kattintással megjeleníthető megoldókulcs és nyomtatóbarát feladatlap-nézet.
 - **Helyi haladásmentés (`localStorage`)** és **világos / sötét téma**.
