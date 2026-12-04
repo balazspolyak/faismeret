@@ -4,10 +4,13 @@ Offline és GitHub Pages-en is azonnal futtatható, önálló HTML/CSS/JS tesztg
 
 **Élő oldal:** https://balazspolyak.github.io/faismeret/
 
-## Tartalom (21 feladatsor • 420 kérdés + 112 fogalom)
+## Tartalom (22 feladatsor • 480 kérdés + 112 fogalom)
 
-### Eredeti és V1 feladatsorok (15 feladatsor • 300 kérdés)
+### Eredeti mintafeladatsor és Fotózott vizsgafeladatsor (2 feladatsor • 80 kérdés)
 - **0. Mintafeladatsor (Eredeti)** – Szaporítási módok (a példafeladatsor 20 kérdése interaktívan)
+- **Fotózott vizsgasor (60 kérdés)** – A Drive mappába feltöltött 7 fotózott vizsgalap teljes 1–60. kérdéses feladatsora ellenőrzött és javított megoldókulccsal
+
+### V1 tematikus feladatsorok (14 feladatsor • 280 kérdés)
 - **1. Feladatsor** – Faiskolai alapok, üzemtan és szabályozás
 - **2. Feladatsor** – Ivaros szaporítás, magtermesztés és plantázsok
 - **3. Feladatsor** – Magvizsgálat, magnyugalom, rétegezés és magcsemete-nevelés
@@ -34,11 +37,11 @@ Minden V2 feladatsor **kizárólag új kérdéseket** tartalmaz az összes óra 
 
 ## Funkciók
 
-- **Vizsgamód és Gyakorlómód**: időmérés, 1–20 kérdésnavigátor, magyar egyetemi osztályzás (1–5), részletes magyarázat minden kérdéshez.
+- **Vizsgamód és Gyakorlómód**: időmérés, kérdésnavigátor, magyar egyetemi osztályzás (1–5), részletes magyarázat minden kérdéshez.
 - **V2 szűrő és jelvény**: külön `V2 tesztsorok (6)` szűrőfül, kiemelt V2 kártya- és fejlécjelvény, valamint önálló V2 véletlen vizsgagenerálás.
 - **Fogalomtár + Kikérdező mód**: 112 szakkifejezés témakör-szűréssel, ékezet-független kereséssel és önkikérdező (definíció-elrejtő) móddal.
 - **Csak a hibásak újrapróbálása**: a kiértékelés után célzott ismétlés az elrontott kérdésekből.
-- **Véletlen vizsgasor generátor**: 20 kérdéses új próbavizsga a teljes 420 kérdéses bankból, a 120 kérdéses V2 bankból vagy választott témakörből.
-- **Ábrafelismerő feladatok**: 16 egyedi, feliratmentes sematikus botanikai SVG ábra.
+- **Véletlen vizsgasor generátor**: 20 kérdéses új próbavizsga a teljes 480 kérdéses bankból, a 120 kérdéses V2 bankból vagy választott témakörből.
+- **Ábrafelismerő feladatok**: 18 egyedi, feliratmentes sematikus botanikai SVG ábra.
 - **Megoldókulcs és Nyomtatás / PDF**: egy kattintással megjeleníthető megoldókulcs és nyomtatóbarát feladatlap-nézet.
 - **Helyi haladásmentés (`localStorage`)** és **világos / sötét téma**.

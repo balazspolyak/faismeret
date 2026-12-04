@@ -659,6 +659,8 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: 0.32rem;
+  max-height: 112px;
+  overflow-y: auto;
 }
 
 .q-dot {
@@ -987,6 +989,10 @@ button {
   gap: 0.65rem;
 }
 
+.order-grid.cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .order-col {
   text-align: left;
   border: 1px solid var(--border);
@@ -1264,12 +1270,19 @@ button {
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
+@media (max-width: 960px) {
+  .order-grid.cols-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 720px) {
   .hero {
     grid-template-columns: 1fr;
   }
 
-  .order-grid {
+  .order-grid,
+  .order-grid.cols-4 {
     grid-template-columns: 1fr;
   }
 
@@ -1280,6 +1293,11 @@ button {
   .topbar-inner {
     padding: 0.65rem 0.9rem;
     gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  #nav-back-btn {
+    display: none;
   }
 
   .brand-sub {

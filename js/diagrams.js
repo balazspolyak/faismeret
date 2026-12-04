@@ -274,5 +274,69 @@ window.FAISKOLA_DIAGRAMS = {
       <line x1="270" y1="28" x2="294" y2="24" stroke="currentColor" stroke-width="1.5"/>
       <text x="270" y="118" text-anchor="middle" font-size="10" fill="currentColor" opacity="0.65">2.</text>
     </svg>`
+  },
+
+  athidalas: {
+    svg: `<svg viewBox="0 0 360 128" class="diagram-svg" role="img" aria-label="Törzssérülés oltásos kezelésének sematikus ábrája">
+      <!-- 1. Girdled trunk (bark chewed around middle) -->
+      <line x1="36" y1="108" x2="108" y2="108" stroke="currentColor" stroke-width="1.4"/>
+      <path d="M56 18 L56 50 L61 52 L61 76 L56 78 L56 108" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M84 18 L84 50 L79 52 L79 76 L84 78 L84 108" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <line x1="56" y1="50" x2="84" y2="50" stroke="currentColor" stroke-width="1.2"/>
+      <line x1="56" y1="78" x2="84" y2="78" stroke="currentColor" stroke-width="1.2"/>
+      <line x1="65" y1="54" x2="65" y2="74" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2,2" opacity="0.7"/>
+      <line x1="74" y1="54" x2="74" y2="74" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2,2" opacity="0.7"/>
+      <text x="70" y="122" text-anchor="middle" font-size="10" fill="currentColor" opacity="0.65">1.</text>
+
+      <!-- 2. Cleaned wound + vertical bark slits + 2 prepared shoots -->
+      <line x1="138" y1="108" x2="226" y2="108" stroke="currentColor" stroke-width="1.4"/>
+      <path d="M156 18 L156 50 L160 50 L160 78 L156 78 L156 108" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M184 18 L184 50 L180 50 L180 78 L184 78 L184 108" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <line x1="156" y1="50" x2="184" y2="50" stroke="currentColor" stroke-width="1.3"/>
+      <line x1="156" y1="78" x2="184" y2="78" stroke="currentColor" stroke-width="1.3"/>
+      <line x1="164" y1="36" x2="164" y2="48" stroke="currentColor" stroke-width="1.4"/>
+      <line x1="176" y1="36" x2="176" y2="48" stroke="currentColor" stroke-width="1.4"/>
+      <line x1="164" y1="80" x2="164" y2="92" stroke="currentColor" stroke-width="1.4"/>
+      <line x1="176" y1="80" x2="176" y2="92" stroke="currentColor" stroke-width="1.4"/>
+      <!-- 2 bridging scion shoots tapered at both ends -->
+      <path d="M204 34 L208 42 L208 86 L204 94 L202 86 L202 42 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M216 34 L220 42 L220 86 L216 94 L214 86 L214 42 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <text x="182" y="122" text-anchor="middle" font-size="10" fill="currentColor" opacity="0.65">2.</text>
+
+      <!-- 3. Trunk with bridging scions inserted above and below the wound -->
+      <line x1="252" y1="108" x2="328" y2="108" stroke="currentColor" stroke-width="1.4"/>
+      <path d="M276 18 L276 50 L280 50 L280 78 L276 78 L276 108" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M304 18 L304 50 L300 50 L300 78 L304 78 L304 108" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <line x1="276" y1="50" x2="304" y2="50" stroke="currentColor" stroke-width="1.2"/>
+      <line x1="276" y1="78" x2="304" y2="78" stroke="currentColor" stroke-width="1.2"/>
+      <!-- 3 arched bridge scions -->
+      <path d="M282 38 C270 54 270 74 282 90" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M290 36 C288 54 288 74 290 92" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M298 38 C310 54 310 74 298 90" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      <text x="290" y="122" text-anchor="middle" font-size="10" fill="currentColor" opacity="0.65">3.</text>
+    </svg>`
+  },
+
+  kozonseges_parositas: {
+    svg: `<svg viewBox="0 0 360 128" class="diagram-svg" role="img" aria-label="Azonos vastagságú alany és nemes ferde metszlapos illesztésének sematikus ábrája">
+      <!-- 1. Scion with simple oblique basal cut (no tongue) -->
+      <path d="M98 16 L112 16 L112 64 L98 92 Z" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <ellipse cx="105" cy="78" rx="4.5" ry="13" transform="rotate(26 105 78)" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="2,2"/>
+      <path d="M112 34 C119 31 119 38 112 40" fill="currentColor"/>
+      <text x="105" y="120" text-anchor="middle" font-size="10" fill="currentColor" opacity="0.65">1.</text>
+
+      <!-- 2. Equal-diameter stock with matching oblique top cut (no tongue) -->
+      <path d="M174 64 L188 36 L188 108 L174 108 Z" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <ellipse cx="181" cy="50" rx="4.5" ry="13" transform="rotate(26 181 50)" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="2,2"/>
+      <path d="M174 82 C167 79 167 86 174 88" fill="currentColor"/>
+      <text x="181" y="120" text-anchor="middle" font-size="10" fill="currentColor" opacity="0.65">2.</text>
+
+      <!-- 3. Joined together -->
+      <rect x="252" y="16" width="14" height="92" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <line x1="252" y1="74" x2="266" y2="46" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M266 32 C273 29 273 36 266 38" fill="currentColor"/>
+      <path d="M252 84 C245 81 245 88 252 90" fill="currentColor"/>
+      <text x="259" y="120" text-anchor="middle" font-size="10" fill="currentColor" opacity="0.65">3.</text>
+    </svg>`
   }
 };

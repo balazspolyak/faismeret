@@ -7,6 +7,7 @@
 
   const CATEGORY_MAP = {
     "set-0": "sample",
+    "set-photo-exam": "sample",
     "set-1": "basics",
     "set-2": "basics",
     "set-3": "basics",
@@ -267,8 +268,9 @@
         }
 
         const isV2 = setObj.version === "v2";
+        const isSample = setObj.number === 0 || setObj.id === "set-photo-exam";
         const badgeClass =
-          setObj.number === 0
+          isSample
             ? "badge badge-sample"
             : isV2
             ? "badge badge-v2"
@@ -496,7 +498,7 @@
     const s = state.activeSet;
     el.quizBadge.textContent = s.badge;
     el.quizBadge.className =
-      s.number === 0
+      s.number === 0 || s.id === "set-photo-exam"
         ? "badge badge-sample"
         : s.version === "v2"
         ? "badge badge-v2"
@@ -688,8 +690,9 @@
 
         let optionsHtml = "";
         if (q.type === "order") {
+          const orderGridClass = q.options.length === 4 ? "order-grid cols-4" : "order-grid";
           optionsHtml = `
-            <div class="order-grid" role="group" aria-label="${idx + 1}. kérdés sorrend-opciók">
+            <div class="${orderGridClass}" role="group" aria-label="${idx + 1}. kérdés sorrend-opciók">
               ${q.options
                 .map((colItems, optIdx) => {
                   const isSel = sel.has(optIdx);
